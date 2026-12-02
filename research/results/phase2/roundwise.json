@@ -1,0 +1,2220 @@
+{
+  "executed": 1048576,
+  "generated_pairs": 1048576,
+  "pair_round_observations": 12582912,
+  "statistical_cells": 192,
+  "round_start": 0,
+  "round_counts": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    16,
+    20,
+    24
+  ],
+  "rounds_share_plaintexts": true,
+  "generator_q": 0,
+  "rows": [
+    {
+      "j": 0,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65494,
+        32696,
+        32603,
+        32789,
+        32752,
+        32665,
+        32648,
+        32703,
+        32809,
+        32772
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "4450bf9cc667fe1bfb1fee16ab9c951af41db2b6c9f5bffadb967ed5aa41ab0f",
+      "first_plain": "369f462f32ccc4b5b5ce6bad31d57cc3",
+      "first_tweak": "23b9e1b878aedd629057eb8a2b9c8589",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.115400923,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65494,
+          "n": 65536,
+          "rate": 0.999359130859375,
+          "effect": 0.499359130859375,
+          "log10_upper": -14191.919894679751,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32696,
+          "n": 65536,
+          "rate": 0.4989013671875,
+          "effect": -0.0010986328125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32603,
+          "n": 65536,
+          "rate": 0.4974822998046875,
+          "effect": -0.0025177001953125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32789,
+          "n": 65536,
+          "rate": 0.5003204345703125,
+          "effect": 0.0003204345703125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32752,
+          "n": 65536,
+          "rate": 0.499755859375,
+          "effect": -0.000244140625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32665,
+          "n": 65536,
+          "rate": 0.4984283447265625,
+          "effect": -0.0015716552734375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32648,
+          "n": 65536,
+          "rate": 0.4981689453125,
+          "effect": -0.0018310546875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32703,
+          "n": 65536,
+          "rate": 0.4990081787109375,
+          "effect": -0.0009918212890625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32809,
+          "n": 65536,
+          "rate": 0.5006256103515625,
+          "effect": 0.0006256103515625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32772,
+          "n": 65536,
+          "rate": 0.50006103515625,
+          "effect": 6.103515625e-05,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 1,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65515,
+        32868,
+        33166,
+        32911,
+        32705,
+        32755,
+        32935,
+        32652,
+        32691,
+        32828
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "b9dc9c3b7297795165c9541cfc826794ec1f25877a9178d86a713cd2e0b19168",
+      "first_plain": "e42496ba3a3b71296853343c1e9e44a3",
+      "first_tweak": "728a6bc7aee2af1e481dd975b6314e02",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.12696558,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65515,
+          "n": 65536,
+          "rate": 0.9996795654296875,
+          "effect": 0.4996795654296875,
+          "log10_upper": -14210.14272838601,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32868,
+          "n": 65536,
+          "rate": 0.50152587890625,
+          "effect": 0.00152587890625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 33166,
+          "n": 65536,
+          "rate": 0.506072998046875,
+          "effect": 0.006072998046875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32911,
+          "n": 65536,
+          "rate": 0.5021820068359375,
+          "effect": 0.0021820068359375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32705,
+          "n": 65536,
+          "rate": 0.4990386962890625,
+          "effect": -0.0009613037109375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32755,
+          "n": 65536,
+          "rate": 0.4998016357421875,
+          "effect": -0.0001983642578125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32935,
+          "n": 65536,
+          "rate": 0.5025482177734375,
+          "effect": 0.0025482177734375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32652,
+          "n": 65536,
+          "rate": 0.49822998046875,
+          "effect": -0.00177001953125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32691,
+          "n": 65536,
+          "rate": 0.4988250732421875,
+          "effect": -0.0011749267578125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32828,
+          "n": 65536,
+          "rate": 0.50091552734375,
+          "effect": 0.00091552734375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 2,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65497,
+        32813,
+        32785,
+        33140,
+        32821,
+        32911,
+        32887,
+        32882,
+        32621,
+        32603
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "6fdcfc0e3631f64980a1422e7154dada28c8361bb4220ed5a64ed5905adc696a",
+      "first_plain": "ba66f178624acaebc834db1fcf9dd8ed",
+      "first_tweak": "672c19f21425c200d07ae0bcde499ed8",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.110000939,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65497,
+          "n": 65536,
+          "rate": 0.9994049072265625,
+          "effect": 0.4994049072265625,
+          "log10_upper": -14194.522440942537,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32813,
+          "n": 65536,
+          "rate": 0.5006866455078125,
+          "effect": 0.0006866455078125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32785,
+          "n": 65536,
+          "rate": 0.5002593994140625,
+          "effect": 0.0002593994140625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 33140,
+          "n": 65536,
+          "rate": 0.50567626953125,
+          "effect": 0.00567626953125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32821,
+          "n": 65536,
+          "rate": 0.5008087158203125,
+          "effect": 0.0008087158203125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32911,
+          "n": 65536,
+          "rate": 0.5021820068359375,
+          "effect": 0.0021820068359375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32887,
+          "n": 65536,
+          "rate": 0.5018157958984375,
+          "effect": 0.0018157958984375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32882,
+          "n": 65536,
+          "rate": 0.501739501953125,
+          "effect": 0.001739501953125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32621,
+          "n": 65536,
+          "rate": 0.4977569580078125,
+          "effect": -0.0022430419921875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32603,
+          "n": 65536,
+          "rate": 0.4974822998046875,
+          "effect": -0.0025177001953125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 3,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65501,
+        32630,
+        32654,
+        32343,
+        32664,
+        32639,
+        32549,
+        32598,
+        32844,
+        32916
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "ae89433ca978216f4f5cd0d2e795c0e292a1b3d8e904db6de29c78df0442cb61",
+      "first_plain": "b62e960000641304efaea04e9209f5f5",
+      "first_tweak": "ba5f3b80b2c48c9a34a7042ac3b5921c",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.143256934,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65501,
+          "n": 65536,
+          "rate": 0.9994659423828125,
+          "effect": 0.4994659423828125,
+          "log10_upper": -14197.992873727491,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32630,
+          "n": 65536,
+          "rate": 0.497894287109375,
+          "effect": -0.002105712890625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32654,
+          "n": 65536,
+          "rate": 0.498260498046875,
+          "effect": -0.001739501953125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32343,
+          "n": 65536,
+          "rate": 0.4935150146484375,
+          "effect": -0.0064849853515625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32664,
+          "n": 65536,
+          "rate": 0.4984130859375,
+          "effect": -0.0015869140625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32639,
+          "n": 65536,
+          "rate": 0.4980316162109375,
+          "effect": -0.0019683837890625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32549,
+          "n": 65536,
+          "rate": 0.4966583251953125,
+          "effect": -0.0033416748046875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32598,
+          "n": 65536,
+          "rate": 0.497406005859375,
+          "effect": -0.002593994140625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32844,
+          "n": 65536,
+          "rate": 0.50115966796875,
+          "effect": 0.00115966796875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32916,
+          "n": 65536,
+          "rate": 0.50225830078125,
+          "effect": 0.00225830078125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 4,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65510,
+        32829,
+        32848,
+        32979,
+        32970,
+        32594,
+        32938,
+        32685,
+        32718,
+        32953
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "f623ccfa5cce5682a0f2cb79e457b4c9ee930cb181c4e582fba21354f601e15f",
+      "first_plain": "9e5f8c63bbaffdbc3f316a994d4e4fd4",
+      "first_tweak": "19878892344a19e5a925f2610e54a2d6",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.146048555,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65510,
+          "n": 65536,
+          "rate": 0.999603271484375,
+          "effect": 0.499603271484375,
+          "log10_upper": -14205.802898166687,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32829,
+          "n": 65536,
+          "rate": 0.5009307861328125,
+          "effect": 0.0009307861328125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32848,
+          "n": 65536,
+          "rate": 0.501220703125,
+          "effect": 0.001220703125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32979,
+          "n": 65536,
+          "rate": 0.5032196044921875,
+          "effect": 0.0032196044921875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32970,
+          "n": 65536,
+          "rate": 0.503082275390625,
+          "effect": 0.003082275390625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32594,
+          "n": 65536,
+          "rate": 0.497344970703125,
+          "effect": -0.002655029296875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32938,
+          "n": 65536,
+          "rate": 0.502593994140625,
+          "effect": 0.002593994140625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32685,
+          "n": 65536,
+          "rate": 0.4987335205078125,
+          "effect": -0.0012664794921875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32718,
+          "n": 65536,
+          "rate": 0.499237060546875,
+          "effect": -0.000762939453125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32953,
+          "n": 65536,
+          "rate": 0.5028228759765625,
+          "effect": 0.0028228759765625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 5,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65506,
+        32709,
+        32851,
+        32725,
+        32684,
+        32785,
+        32725,
+        32990,
+        32848,
+        32894
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "78ea7fd30f252e1174dd9c4dfc4c0c75b8dec95331686d1654aa98f2b7c87323",
+      "first_plain": "5f17ae1f03f6fab74e8c0ebb16c0a285",
+      "first_tweak": "265627cab7d30597767c9572c7972c65",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.127681877,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65506,
+          "n": 65536,
+          "rate": 0.999542236328125,
+          "effect": 0.499542236328125,
+          "log10_upper": -14202.331511121396,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32709,
+          "n": 65536,
+          "rate": 0.4990997314453125,
+          "effect": -0.0009002685546875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32851,
+          "n": 65536,
+          "rate": 0.5012664794921875,
+          "effect": 0.0012664794921875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32725,
+          "n": 65536,
+          "rate": 0.4993438720703125,
+          "effect": -0.0006561279296875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32684,
+          "n": 65536,
+          "rate": 0.49871826171875,
+          "effect": -0.00128173828125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32785,
+          "n": 65536,
+          "rate": 0.5002593994140625,
+          "effect": 0.0002593994140625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32725,
+          "n": 65536,
+          "rate": 0.4993438720703125,
+          "effect": -0.0006561279296875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32990,
+          "n": 65536,
+          "rate": 0.503387451171875,
+          "effect": 0.003387451171875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32848,
+          "n": 65536,
+          "rate": 0.501220703125,
+          "effect": 0.001220703125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32894,
+          "n": 65536,
+          "rate": 0.501922607421875,
+          "effect": 0.001922607421875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 6,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65488,
+        32637,
+        32785,
+        32797,
+        32728,
+        32800,
+        32889,
+        32832,
+        32702,
+        32606
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "dc758e498a9e143d2f99bd1d4d6c0534b1f76a8b43144a3fafdf67295e7d8805",
+      "first_plain": "328abf20ed0b0959bfa0427cb8144809",
+      "first_tweak": "e8b531654894e1c6bb6f28e86bb8a080",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.13386873,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65488,
+          "n": 65536,
+          "rate": 0.999267578125,
+          "effect": 0.499267578125,
+          "log10_upper": -14186.715517849434,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32637,
+          "n": 65536,
+          "rate": 0.4980010986328125,
+          "effect": -0.0019989013671875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32785,
+          "n": 65536,
+          "rate": 0.5002593994140625,
+          "effect": 0.0002593994140625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32797,
+          "n": 65536,
+          "rate": 0.5004425048828125,
+          "effect": 0.0004425048828125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32728,
+          "n": 65536,
+          "rate": 0.4993896484375,
+          "effect": -0.0006103515625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32800,
+          "n": 65536,
+          "rate": 0.50048828125,
+          "effect": 0.00048828125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32889,
+          "n": 65536,
+          "rate": 0.5018463134765625,
+          "effect": 0.0018463134765625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32832,
+          "n": 65536,
+          "rate": 0.5009765625,
+          "effect": 0.0009765625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32702,
+          "n": 65536,
+          "rate": 0.498992919921875,
+          "effect": -0.001007080078125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32606,
+          "n": 65536,
+          "rate": 0.497528076171875,
+          "effect": -0.002471923828125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 7,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65502,
+        32812,
+        32873,
+        32909,
+        32704,
+        32771,
+        32984,
+        32761,
+        32784,
+        32760
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "6498dd649c056c27bde387c3a6043409ddf6be268a0576d66c6ee7ad2172760b",
+      "first_plain": "5dee3087bdaa64475dfb40c1762fe09f",
+      "first_tweak": "d47e170444c7eb371a264f9ed9c30401",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.126421648,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65502,
+          "n": 65536,
+          "rate": 0.999481201171875,
+          "effect": 0.499481201171875,
+          "log10_upper": -14198.86054819181,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32812,
+          "n": 65536,
+          "rate": 0.50067138671875,
+          "effect": 0.00067138671875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32873,
+          "n": 65536,
+          "rate": 0.5016021728515625,
+          "effect": 0.0016021728515625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32909,
+          "n": 65536,
+          "rate": 0.5021514892578125,
+          "effect": 0.0021514892578125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32704,
+          "n": 65536,
+          "rate": 0.4990234375,
+          "effect": -0.0009765625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32771,
+          "n": 65536,
+          "rate": 0.5000457763671875,
+          "effect": 4.57763671875e-05,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32984,
+          "n": 65536,
+          "rate": 0.5032958984375,
+          "effect": 0.0032958984375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32761,
+          "n": 65536,
+          "rate": 0.4998931884765625,
+          "effect": -0.0001068115234375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32784,
+          "n": 65536,
+          "rate": 0.500244140625,
+          "effect": 0.000244140625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32760,
+          "n": 65536,
+          "rate": 0.4998779296875,
+          "effect": -0.0001220703125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 8,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65502,
+        32708,
+        32771,
+        32701,
+        32691,
+        32541,
+        32768,
+        32688,
+        32682,
+        32815
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "ef8553deda48e6740d4349403603a92ae07956d80b100ca24d503f8ffb812ac1",
+      "first_plain": "6499ee59d8e814b9cbb1c9b7f2f5f0e1",
+      "first_tweak": "c23d6f9261b16e192b983a3637583c32",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.137090676,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65502,
+          "n": 65536,
+          "rate": 0.999481201171875,
+          "effect": 0.499481201171875,
+          "log10_upper": -14198.86054819181,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32708,
+          "n": 65536,
+          "rate": 0.49908447265625,
+          "effect": -0.00091552734375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32771,
+          "n": 65536,
+          "rate": 0.5000457763671875,
+          "effect": 4.57763671875e-05,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32701,
+          "n": 65536,
+          "rate": 0.4989776611328125,
+          "effect": -0.0010223388671875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32691,
+          "n": 65536,
+          "rate": 0.4988250732421875,
+          "effect": -0.0011749267578125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32541,
+          "n": 65536,
+          "rate": 0.4965362548828125,
+          "effect": -0.0034637451171875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32768,
+          "n": 65536,
+          "rate": 0.5,
+          "effect": 0.0,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32688,
+          "n": 65536,
+          "rate": 0.498779296875,
+          "effect": -0.001220703125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32682,
+          "n": 65536,
+          "rate": 0.498687744140625,
+          "effect": -0.001312255859375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32815,
+          "n": 65536,
+          "rate": 0.5007171630859375,
+          "effect": 0.0007171630859375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 9,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65502,
+        32898,
+        32866,
+        32570,
+        32637,
+        32815,
+        32737,
+        32884,
+        32783,
+        32636
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "2ac73ca8d1260fb3b79ee2285143597b8015a54d93cee729b060b48267715d20",
+      "first_plain": "c7559bb1b1348e2943a5a3ee25264f0a",
+      "first_tweak": "0db68a1c2c4468a84187621aa773ab06",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.139879221,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65502,
+          "n": 65536,
+          "rate": 0.999481201171875,
+          "effect": 0.499481201171875,
+          "log10_upper": -14198.86054819181,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32898,
+          "n": 65536,
+          "rate": 0.501983642578125,
+          "effect": 0.001983642578125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32866,
+          "n": 65536,
+          "rate": 0.501495361328125,
+          "effect": 0.001495361328125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32570,
+          "n": 65536,
+          "rate": 0.496978759765625,
+          "effect": -0.003021240234375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32637,
+          "n": 65536,
+          "rate": 0.4980010986328125,
+          "effect": -0.0019989013671875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32815,
+          "n": 65536,
+          "rate": 0.5007171630859375,
+          "effect": 0.0007171630859375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32737,
+          "n": 65536,
+          "rate": 0.4995269775390625,
+          "effect": -0.0004730224609375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32884,
+          "n": 65536,
+          "rate": 0.50177001953125,
+          "effect": 0.00177001953125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32783,
+          "n": 65536,
+          "rate": 0.5002288818359375,
+          "effect": 0.0002288818359375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32636,
+          "n": 65536,
+          "rate": 0.49798583984375,
+          "effect": -0.00201416015625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 10,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65497,
+        32699,
+        33090,
+        32745,
+        32709,
+        32978,
+        32678,
+        32697,
+        32569,
+        32802
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "ea7851f7c977b1eaf5a9c28506e03c442f9fc7d81c31675b55771157bc5f87ed",
+      "first_plain": "dade461583783a2449af3b52bd2c2ab8",
+      "first_tweak": "d33916f6fef6009528020c7efbdadcec",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.106995053,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65497,
+          "n": 65536,
+          "rate": 0.9994049072265625,
+          "effect": 0.4994049072265625,
+          "log10_upper": -14194.522440942537,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32699,
+          "n": 65536,
+          "rate": 0.4989471435546875,
+          "effect": -0.0010528564453125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 33090,
+          "n": 65536,
+          "rate": 0.504913330078125,
+          "effect": 0.004913330078125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32745,
+          "n": 65536,
+          "rate": 0.4996490478515625,
+          "effect": -0.0003509521484375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32709,
+          "n": 65536,
+          "rate": 0.4990997314453125,
+          "effect": -0.0009002685546875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32978,
+          "n": 65536,
+          "rate": 0.503204345703125,
+          "effect": 0.003204345703125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32678,
+          "n": 65536,
+          "rate": 0.498626708984375,
+          "effect": -0.001373291015625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32697,
+          "n": 65536,
+          "rate": 0.4989166259765625,
+          "effect": -0.0010833740234375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32569,
+          "n": 65536,
+          "rate": 0.4969635009765625,
+          "effect": -0.0030364990234375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32802,
+          "n": 65536,
+          "rate": 0.500518798828125,
+          "effect": 0.000518798828125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 11,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65492,
+        32652,
+        32759,
+        32894,
+        32768,
+        32571,
+        32595,
+        32986,
+        32832,
+        32637
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "4b05a73f6a1782a4cbf493e1330aa79b98b22254fa830cafd6c58448ee42237e",
+      "first_plain": "6a1b1ac26f11a67923c6832010cd6a61",
+      "first_tweak": "35d4cde58ec10db5be54ba3b5993d4dd",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.105797981,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65492,
+          "n": 65536,
+          "rate": 0.99932861328125,
+          "effect": 0.49932861328125,
+          "log10_upper": -14190.184996374053,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32652,
+          "n": 65536,
+          "rate": 0.49822998046875,
+          "effect": -0.00177001953125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32759,
+          "n": 65536,
+          "rate": 0.4998626708984375,
+          "effect": -0.0001373291015625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32894,
+          "n": 65536,
+          "rate": 0.501922607421875,
+          "effect": 0.001922607421875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32768,
+          "n": 65536,
+          "rate": 0.5,
+          "effect": 0.0,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32571,
+          "n": 65536,
+          "rate": 0.4969940185546875,
+          "effect": -0.0030059814453125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32595,
+          "n": 65536,
+          "rate": 0.4973602294921875,
+          "effect": -0.0026397705078125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32986,
+          "n": 65536,
+          "rate": 0.503326416015625,
+          "effect": 0.003326416015625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32832,
+          "n": 65536,
+          "rate": 0.5009765625,
+          "effect": 0.0009765625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32637,
+          "n": 65536,
+          "rate": 0.4980010986328125,
+          "effect": -0.0019989013671875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 12,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65504,
+        32829,
+        32918,
+        32716,
+        32841,
+        32741,
+        32917,
+        32744,
+        32864,
+        32780
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "dacf67269032d5fd37e09b6f8e803362df8fa033ba4798ee32af1dacd7e265da",
+      "first_plain": "c98bd680afe1051305cc2a4804cce354",
+      "first_tweak": "9440cac27bf7bc9e68b62baf2a568219",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.106572578,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65504,
+          "n": 65536,
+          "rate": 0.99951171875,
+          "effect": 0.49951171875,
+          "log10_upper": -14200.595976642138,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32829,
+          "n": 65536,
+          "rate": 0.5009307861328125,
+          "effect": 0.0009307861328125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32918,
+          "n": 65536,
+          "rate": 0.502288818359375,
+          "effect": 0.002288818359375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32716,
+          "n": 65536,
+          "rate": 0.49920654296875,
+          "effect": -0.00079345703125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32841,
+          "n": 65536,
+          "rate": 0.5011138916015625,
+          "effect": 0.0011138916015625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32741,
+          "n": 65536,
+          "rate": 0.4995880126953125,
+          "effect": -0.0004119873046875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32917,
+          "n": 65536,
+          "rate": 0.5022735595703125,
+          "effect": 0.0022735595703125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32744,
+          "n": 65536,
+          "rate": 0.4996337890625,
+          "effect": -0.0003662109375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32864,
+          "n": 65536,
+          "rate": 0.50146484375,
+          "effect": 0.00146484375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32780,
+          "n": 65536,
+          "rate": 0.50018310546875,
+          "effect": 0.00018310546875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 13,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65501,
+        32901,
+        32581,
+        32829,
+        32638,
+        32786,
+        32840,
+        32832,
+        32847,
+        32699
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "72f8bcf8e6494a8a5e2b057c4eb3e3e53fde3f7480cfedecbaa2d55061fbf11a",
+      "first_plain": "36c81af2dea5e17c4e98a1004f9e4ce8",
+      "first_tweak": "abfd44ede7c34f701c74bd0c5c20d3ae",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.10527042,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65501,
+          "n": 65536,
+          "rate": 0.9994659423828125,
+          "effect": 0.4994659423828125,
+          "log10_upper": -14197.992873727491,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32901,
+          "n": 65536,
+          "rate": 0.5020294189453125,
+          "effect": 0.0020294189453125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32581,
+          "n": 65536,
+          "rate": 0.4971466064453125,
+          "effect": -0.0028533935546875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32829,
+          "n": 65536,
+          "rate": 0.5009307861328125,
+          "effect": 0.0009307861328125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32638,
+          "n": 65536,
+          "rate": 0.498016357421875,
+          "effect": -0.001983642578125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32786,
+          "n": 65536,
+          "rate": 0.500274658203125,
+          "effect": 0.000274658203125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32840,
+          "n": 65536,
+          "rate": 0.5010986328125,
+          "effect": 0.0010986328125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32832,
+          "n": 65536,
+          "rate": 0.5009765625,
+          "effect": 0.0009765625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32847,
+          "n": 65536,
+          "rate": 0.5012054443359375,
+          "effect": 0.0012054443359375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32699,
+          "n": 65536,
+          "rate": 0.4989471435546875,
+          "effect": -0.0010528564453125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 14,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65504,
+        32998,
+        32774,
+        32764,
+        32882,
+        32645,
+        32795,
+        32905,
+        32878,
+        32845
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "2a1c8aee415248b3dc283a6b75d82581e8f36c4052285a650cab18ef5dc1be1f",
+      "first_plain": "34478dd63d2f8fa09515d90208e42ac3",
+      "first_tweak": "3b234cd9ffbe7034996941e90e351d60",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.123389449,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65504,
+          "n": 65536,
+          "rate": 0.99951171875,
+          "effect": 0.49951171875,
+          "log10_upper": -14200.595976642138,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32998,
+          "n": 65536,
+          "rate": 0.503509521484375,
+          "effect": 0.003509521484375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32774,
+          "n": 65536,
+          "rate": 0.500091552734375,
+          "effect": 9.1552734375e-05,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32764,
+          "n": 65536,
+          "rate": 0.49993896484375,
+          "effect": -6.103515625e-05,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32882,
+          "n": 65536,
+          "rate": 0.501739501953125,
+          "effect": 0.001739501953125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32645,
+          "n": 65536,
+          "rate": 0.4981231689453125,
+          "effect": -0.0018768310546875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32795,
+          "n": 65536,
+          "rate": 0.5004119873046875,
+          "effect": 0.0004119873046875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32905,
+          "n": 65536,
+          "rate": 0.5020904541015625,
+          "effect": 0.0020904541015625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32878,
+          "n": 65536,
+          "rate": 0.501678466796875,
+          "effect": 0.001678466796875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32845,
+          "n": 65536,
+          "rate": 0.5011749267578125,
+          "effect": 0.0011749267578125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    },
+    {
+      "j": 15,
+      "executed": 65536,
+      "raw_counts": [
+        0,
+        0,
+        65505,
+        32808,
+        32799,
+        32663,
+        32578,
+        32819,
+        32861,
+        32751,
+        32847,
+        32801
+      ],
+      "identity_mismatches": 0,
+      "duplicate_or_reversed_pairs": 0,
+      "audit_scope": "canonical pairs within this key/difference/chunk; duplicates retained in index-sampled counts",
+      "input_sha256": "2810c200fc2b069008e60d1455a1f0f9f12ded0729c7d431c4e35efea05e5d43",
+      "first_plain": "04b0a1e164ead71db449113472d58b08",
+      "first_tweak": "38f0db5b0867b23effe6c08ba8938eda",
+      "public24_diagnostic_queries": 1,
+      "audit_bytes": 2097152,
+      "elapsed_seconds": 0.109564409,
+      "effects": [
+        {
+          "q": 2,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 3,
+          "k": 0,
+          "n": 65536,
+          "rate": 0.0,
+          "effect": -0.5,
+          "log10_upper": -14228.377251781387,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 4,
+          "k": 65505,
+          "n": 65536,
+          "rate": 0.9995269775390625,
+          "effect": 0.4995269775390625,
+          "log10_upper": -14201.463730628151,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 5,
+          "k": 32808,
+          "n": 65536,
+          "rate": 0.5006103515625,
+          "effect": 0.0006103515625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 6,
+          "k": 32799,
+          "n": 65536,
+          "rate": 0.5004730224609375,
+          "effect": 0.0004730224609375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 7,
+          "k": 32663,
+          "n": 65536,
+          "rate": 0.4983978271484375,
+          "effect": -0.0016021728515625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 8,
+          "k": 32578,
+          "n": 65536,
+          "rate": 0.497100830078125,
+          "effect": -0.002899169921875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 10,
+          "k": 32819,
+          "n": 65536,
+          "rate": 0.5007781982421875,
+          "effect": 0.0007781982421875,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 12,
+          "k": 32861,
+          "n": 65536,
+          "rate": 0.5014190673828125,
+          "effect": 0.0014190673828125,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 16,
+          "k": 32751,
+          "n": 65536,
+          "rate": 0.4997406005859375,
+          "effect": -0.0002593994140625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 20,
+          "k": 32847,
+          "n": 65536,
+          "rate": 0.5012054443359375,
+          "effect": 0.0012054443359375,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        },
+        {
+          "q": 24,
+          "k": 32801,
+          "n": 65536,
+          "rate": 0.5005035400390625,
+          "effect": 0.0005035400390625,
+          "log10_upper": 0,
+          "assumption": "independent Bernoulli approximation; ideal fixed-tweak permutation null is 2^127/(2^128-1)"
+        }
+      ]
+    }
+  ],
+  "exact_q4_probability": "32751/32768",
+  "outcome": "finite-sample counts; no p-value gate; 3r R bit1 equals 4r L bit1",
+  "duplicate_or_reversed_pairs": 0
+}

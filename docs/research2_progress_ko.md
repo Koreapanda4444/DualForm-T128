@@ -12,8 +12,8 @@
 | 40 | feat: implement exact carry-state probability analysis | 분석·검증 완료 | deb0079578f71043cff8123bf77956af7ceef1e2 | 17895696 exhaustive small-width evaluations matched integer DP; independent C32-bit marginal and exact 32751/32768 matched | push 후 해당 SHA CI 확인 |
 | 41 | docs: derive three-round subkey recovery | 분석·검증 완료 | cab37c3d94b7a3bbed45db6cf4199ded3f17c9a5 | Algebraic E-G-E derivation and nibble uniqueness; fixed 16 public queries; <=4096 comparisons plus inverse/linear work scoped | push 후 해당 SHA CI 확인 |
 | 42 | test: reproduce three-round recovery from external transcripts | 분석·검증 완료 | dc5b6c9f8555358628c6483b11461f7027d33b87 | Actual C schedule: 1024 keys, 16384 attack queries +4096 verification queries, SK0-SK2 all recovered; key-free interface and tamper rejection tested | push 후 해당 SHA CI 확인 |
-| 43 | docs: explain the four-round output bias | 분석·검증 완료 | 현재 제목의 Git 이력 | Fixed-key plaintext-uniform independence proved via bijective shears and R0 masking; exact marginal 32751/32768 independently composed | push 후 해당 SHA CI 확인 |
-| 44 | test: validate the exact bias and roundwise observations | 대기 | — | — | — |
+| 43 | docs: explain the four-round output bias | 분석·검증 완료 | 54f9d3f01d7f38be72daf43a9ee72bec34e6fb9b | Fixed-key plaintext-uniform independence proved via bijective shears and R0 masking; exact marginal 32751/32768 independently composed | push 후 해당 SHA CI 확인 |
+| 44 | test: validate the exact bias and roundwise observations | 분석·검증 완료 | 현재 제목의 Git 이력 | C roundwise 1048576 generated pairs /12582912 pair-round observations /192 cells; independent generator/count replay; 3rR/4rL identity and exact probability checks | push 후 해당 SHA CI 확인 |
 | 45 | feat: add exact bit-vector models for reduced rounds | 대기 | — | — | — |
 | 46 | feat: evaluate fourth-round peeling candidates | 대기 | — | — | — |
 | 47 | feat: search transcript-consistent subkeys within fixed budgets | 대기 | — | — | — |
