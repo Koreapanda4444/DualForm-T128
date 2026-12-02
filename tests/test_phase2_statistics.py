@@ -5,13 +5,13 @@ from support import ref,sample2
 from observations import worker
 class A:build_dir='build';config='Release'
 a=A();rs=[3,5,8,24];n=32;j=1
-for mode,ib,ob,v in [('diff',35,71,2),('linear',0,0,0),('cdiff',35,71,2),('clin',16,108,0),('chosen',0,0,2),('ctweak',0,71,2)]:
+for mode,ib,ob,v in [('diff',35,71,2),('linear',0,0,0),('cdiff',35,71,2),('clin',16,108,0),('chosen',0,0,0),('chosen',0,0,1),('chosen',0,0,2),('chosen',0,0,3),('ctweak',0,71,2)]:
  label='worker-check/discovery';k=sample2(label+'/key',j,0,0,32);t=sample2(label+'/tweak',j,0,0,16);base=ref.schedule(k,t)
  cols=128 if mode in ('diff','chosen') else 1024 if mode=='linear' else 1;counts=[0]*(len(rs)*cols)
  for i in range(n):
   p=sample2(label+'/plain',j,0,(v<<32)|i,16);sk=base
   if mode in ('chosen','ctweak'):
-   t=sample2(label+'/tweak',j,0,(v<<32)|i,16);l,r=struct.unpack('<QQ',t);aa,bb=(1,1);t2=struct.pack('<QQ',l^aa,r^bb)
+   t=sample2(label+'/tweak',j,0,(v<<32)|i,16);l,r=struct.unpack('<QQ',t);aa,bb=[(1,0),(0,1),(1,1),(1<<63,1<<63)][v];t2=struct.pack('<QQ',l^aa,r^bb)
    l,r=struct.unpack('<QQ',p);p2=struct.pack('<QQ',l^bb,r^aa);sk=ref.schedule(k,t);sk2=ref.schedule(k,t2)
   else:
    p2=bytearray(p);p2[ib//8]^=1<<(ib%8);sk2=base

@@ -19,8 +19,8 @@
 | 47 | feat: search transcript-consistent subkeys within fixed budgets | 분석·검증 완료 | a8021c91859e032693c2c6b3c8983ceeb1795e3a | 20 exact actual-transcript queries: q3 SAT4 with Python+C held-out replay; q4 timeout4; q5/6/8 memory_limit12; per-query limits and model hashes retained | push 후 해당 SHA CI 확인 |
 | 48 | feat: screen bounded differential and linear candidates | 분석·검증 완료 | 48a9d1ad1c7cf473f3fabd6eb6e343f9ba5fa003 | 2097152 differential pairs,14680064 pair-rounds,458752 cells; full32x32 linear masks and28672 cells; four q5 candidates frozen; all raw counts compressed with hashes | push 후 해당 SHA CI 확인 |
 | 49 | test: validate selected candidates on independent datasets | 분석·검증 완료 | ec724a82afdbe1085a31fa027183bb1962dd0a7a | Four frozen q5 candidates verified on8 new keys; two frozen holdout candidates tested on16 new keys x262144 pairs each; all32 corrected holdout cells significant with signs retained | push 후 해당 SHA CI 확인 |
-| 50 | docs: analyze actual tweak and subkey relations | 분석·검증 완료 | 현재 제목의 Git 이력 | Prefix key-pair bijection/inverse documented and tested; original-tweak derived words, free-key overapproximation and SHAKE assumptions distinguished | push 후 해당 SHA CI 확인 |
-| 51 | feat: evaluate registered chosen-tweak experiments | 대기 | — | — | — |
+| 50 | docs: analyze actual tweak and subkey relations | 분석·검증 완료 | 2acf9c8bdc4c3b905fa2f2867b4139a6ef10d92c | Prefix key-pair bijection/inverse documented and tested; original-tweak derived words, free-key overapproximation and SHAKE assumptions distinguished | push 후 해당 SHA CI 확인 |
+| 51 | feat: evaluate registered chosen-tweak experiments | 분석·검증 완료 | 현재 제목의 Git 이력 | Actual SHAKE schedule:524288 generated pairs,3670016 shared pair-rounds,224 settings/28672 bit cells; all four tweak deltas independently replayed; no eligible eight-key candidates | push 후 해당 SHA CI 확인 |
 | 52 | docs: assess further structural attack paths | 대기 | — | — | — |
 | 53 | test: evaluate selected higher-order relations | 대기 | — | — | — |
 | 54 | docs: quantify verified attack costs and coverage | 대기 | — | — | — |

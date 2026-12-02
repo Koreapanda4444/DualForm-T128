@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "experiment_id": "chosen-tweak",
+  "file": "chosen-tweak.json.gz",
+  "encoding": "gzip(mtime=0) of canonical UTF-8 JSON",
+  "sha256": "7bbd802b2e840b9491d2498ab97199ca97e5f06d8d9137f3d9da196c85daf14d",
+  "uncompressed_sha256": "27ab260eb970daa74559f66c47d344258259cf150a785f3c96b4e1245f7dbdf1",
+  "bytes": 42469,
+  "uncompressed_bytes": 160713,
+  "binding": {
+    "core_hash": "cc9004a4733fd01b5c87e67f6df04a97f841746f8c5e7fdfafdd9a3aeb42799a",
+    "spec_hash": "fbd7c71566c547d6f8948febac628236b0bfe01f1d9d33d8481a73f96c42b5fb",
+    "definition_hash": "3520a858eebbfc99d0a49799cf7074aceff9f8a4cd55dc01e7df68ccbc89f2a4",
+    "input_rule": "SHAKE256(ASCII(DualForm-T128/research2/)+ASCII(label)+00+LE64(j)+LE32(q)+LE64(i),n)",
+    "profile": "standard"
+  },
+  "reconstruction": "gzip decompress; raw_counts ordered by frozen definitions.json rounds and output bit or Cartesian masks; rate=k/n, effect=k/n-1/2; signs retained"
+}
