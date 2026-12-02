@@ -1,0 +1,179 @@
+{
+  "candidates": [
+    {
+      "record": {
+        "kind": "differential",
+        "q": 5,
+        "round_start": 0,
+        "input_bit": 26,
+        "output_bit": 17,
+        "oracle": "fixed-key fixed-tweak CPA",
+        "direction": "absolute effect for ranking; signed per-key counts retained"
+      },
+      "score": 5.1875,
+      "mean_z": 5.703125,
+      "by_key": [
+        {
+          "j": 0,
+          "k": 2214,
+          "n": 4096,
+          "z": 5.1875,
+          "effect": 0.04052734375
+        },
+        {
+          "j": 1,
+          "k": 2215,
+          "n": 4096,
+          "z": 5.21875,
+          "effect": 0.040771484375
+        },
+        {
+          "j": 2,
+          "k": 2227,
+          "n": 4096,
+          "z": 5.59375,
+          "effect": 0.043701171875
+        },
+        {
+          "j": 3,
+          "k": 2266,
+          "n": 4096,
+          "z": 6.8125,
+          "effect": 0.05322265625
+        }
+      ]
+    },
+    {
+      "record": {
+        "kind": "differential",
+        "q": 5,
+        "round_start": 0,
+        "input_bit": 27,
+        "output_bit": 28,
+        "oracle": "fixed-key fixed-tweak CPA",
+        "direction": "absolute effect for ranking; signed per-key counts retained"
+      },
+      "score": 5.125,
+      "mean_z": 5.9453125,
+      "by_key": [
+        {
+          "j": 0,
+          "k": 2230,
+          "n": 4096,
+          "z": 5.6875,
+          "effect": 0.04443359375
+        },
+        {
+          "j": 1,
+          "k": 2235,
+          "n": 4096,
+          "z": 5.84375,
+          "effect": 0.045654296875
+        },
+        {
+          "j": 2,
+          "k": 2212,
+          "n": 4096,
+          "z": 5.125,
+          "effect": 0.0400390625
+        },
+        {
+          "j": 3,
+          "k": 2276,
+          "n": 4096,
+          "z": 7.125,
+          "effect": 0.0556640625
+        }
+      ]
+    },
+    {
+      "record": {
+        "kind": "differential",
+        "q": 5,
+        "round_start": 0,
+        "input_bit": 23,
+        "output_bit": 23,
+        "oracle": "fixed-key fixed-tweak CPA",
+        "direction": "absolute effect for ranking; signed per-key counts retained"
+      },
+      "score": 3.15625,
+      "mean_z": 4.59375,
+      "by_key": [
+        {
+          "j": 0,
+          "k": 1868,
+          "n": 4096,
+          "z": 5.625,
+          "effect": -0.0439453125
+        },
+        {
+          "j": 1,
+          "k": 1874,
+          "n": 4096,
+          "z": 5.4375,
+          "effect": -0.04248046875
+        },
+        {
+          "j": 2,
+          "k": 1915,
+          "n": 4096,
+          "z": 4.15625,
+          "effect": -0.032470703125
+        },
+        {
+          "j": 3,
+          "k": 1947,
+          "n": 4096,
+          "z": 3.15625,
+          "effect": -0.024658203125
+        }
+      ]
+    },
+    {
+      "record": {
+        "kind": "differential",
+        "q": 5,
+        "round_start": 0,
+        "input_bit": 27,
+        "output_bit": 27,
+        "oracle": "fixed-key fixed-tweak CPA",
+        "direction": "absolute effect for ranking; signed per-key counts retained"
+      },
+      "score": 3.0625,
+      "mean_z": 4.140625,
+      "by_key": [
+        {
+          "j": 0,
+          "k": 1924,
+          "n": 4096,
+          "z": 3.875,
+          "effect": -0.0302734375
+        },
+        {
+          "j": 1,
+          "k": 1878,
+          "n": 4096,
+          "z": 5.3125,
+          "effect": -0.04150390625
+        },
+        {
+          "j": 2,
+          "k": 1950,
+          "n": 4096,
+          "z": 3.0625,
+          "effect": -0.02392578125
+        },
+        {
+          "j": 3,
+          "k": 1910,
+          "n": 4096,
+          "z": 4.3125,
+          "effect": -0.03369140625
+        }
+      ]
+    }
+  ],
+  "rule": "min-key z>=2; then score, mean-z, longer-q, record lexicographic; new slots q>=5; at most4",
+  "discovery_only": true,
+  "selection_hash": "8d0d077d33743cd993bcfe65c5fb32330dc2a60d541b4e3175969cc33be81cde"
+}
