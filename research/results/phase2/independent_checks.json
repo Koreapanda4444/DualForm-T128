@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "execution_status": "completed",
+  "profile": "standard",
+  "elapsed_seconds": 197.83294419800018,
+  "budget_seconds": 7200,
+  "core_hash": "cc9004a4733fd01b5c87e67f6df04a97f841746f8c5e7fdfafdd9a3aeb42799a",
+  "implemented_experiments": [
+    "input-contract",
+    "components",
+    "carry",
+    "recovery3",
+    "roundwise",
+    "models",
+    "peeling",
+    "solver",
+    "screening",
+    "validation",
+    "chosen-tweak",
+    "integral",
+    "integral-extra"
+  ],
+  "independent_standard_counts_match": true,
+  "tests": [
+    "Sbox delta8 output-bit0 identity",
+    "exact Fraction32751/32768",
+    "four SMT SAT witness C+Python replay and tamper rejection",
+    "6144 selected holdout pair software cross-checks; not new statistical evidence"
+  ],
+  "test_source_hashes": {
+    "tests/test_phase2_findings.py": "13e9c638eb9a15f2f8156aaf05fbb35f7472d9bd11a7cdca52565ad88a98b292",
+    "tests/check_phase2_reproduction.py": "0969abc1a3e97b78a830aa646cec27abbd3073ee55e84292bfd09cc0706c1db8"
+  },
+  "solver_states": [
+    {
+      "q": 3,
+      "fixture": 0,
+      "result": "sat"
+    },
+    {
+      "q": 3,
+      "fixture": 1,
+      "result": "sat"
+    },
+    {
+      "q": 3,
+      "fixture": 2,
+      "result": "sat"
+    },
+    {
+      "q": 3,
+      "fixture": 3,
+      "result": "sat"
+    },
+    {
+      "q": 4,
+      "fixture": 0,
+      "result": "timeout"
+    },
+    {
+      "q": 4,
+      "fixture": 1,
+      "result": "timeout"
+    },
+    {
+      "q": 4,
+      "fixture": 2,
+      "result": "timeout"
+    },
+    {
+      "q": 4,
+      "fixture": 3,
+      "result": "timeout"
+    },
+    {
+      "q": 5,
+      "fixture": 0,
+      "result": "memory_limit"
+    },
+    {
+      "q": 5,
+      "fixture": 1,
+      "result": "memory_limit"
+    },
+    {
+      "q": 5,
+      "fixture": 2,
+      "result": "memory_limit"
+    },
+    {
+      "q": 5,
+      "fixture": 3,
+      "result": "memory_limit"
+    },
+    {
+      "q": 6,
+      "fixture": 0,
+      "result": "memory_limit"
+    },
+    {
+      "q": 6,
+      "fixture": 1,
+      "result": "memory_limit"
+    },
+    {
+      "q": 6,
+      "fixture": 2,
+      "result": "memory_limit"
+    },
+    {
+      "q": 6,
+      "fixture": 3,
+      "result": "memory_limit"
+    },
+    {
+      "q": 8,
+      "fixture": 0,
+      "result": "memory_limit"
+    },
+    {
+      "q": 8,
+      "fixture": 1,
+      "result": "memory_limit"
+    },
+    {
+      "q": 8,
+      "fixture": 2,
+      "result": "memory_limit"
+    },
+    {
+      "q": 8,
+      "fixture": 3,
+      "result": "memory_limit"
+    }
+  ]
+}
