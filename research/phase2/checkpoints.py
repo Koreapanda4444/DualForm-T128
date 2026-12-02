@@ -1,0 +1,73 @@
+import concurrent.futures
+import json
+import os
+from pathlib import Path
+import time
+from support import binding,sha,write_json,ROOT,CORE_FILES
+import hashlib
+import subprocess
+
+class BudgetExhausted(Exception):pass
+
+class Session:
+    def __init__(self,out,profile,budget,resume=False,workers=None):
+        self.out=Path(out);self.out.mkdir(parents=True,exist_ok=True)
+        self.profile=profile;self.budget=budget;self.start=time.monotonic();self.workers=workers or min(4,os.cpu_count() or 1)
+        self.bind=binding(profile);self.stop=False
+        p=self.out/'checkpoint.json'
+        if resume:
+            self.checkpoint=json.loads(p.read_text());assert self.checkpoint['binding']==self.bind,'checkpoint binding mismatch'
+        else:
+            if p.exists():raise ValueError('checkpoint already exists; use --resume or a new output directory')
+            self.checkpoint=dict(schema_version=1,binding=self.bind,completed_chunks={},elapsed_seconds=0)
+        self.prior=self.checkpoint['elapsed_seconds'];self.save()
+    def remaining(self):return max(0,self.budget-self.prior-(time.monotonic()-self.start))
+    def save(self):
+        self.checkpoint['elapsed_seconds']=self.prior+(time.monotonic()-self.start) if hasattr(self,'prior') else 0
+        write_json(self.out/'checkpoint.json',self.checkpoint)
+    def identity(self,experiment,parameters):return sha(dict(experiment=experiment,parameters=parameters,binding=self.bind))
+    def cached(self,tid):
+        row=self.checkpoint['completed_chunks'].get(tid)
+        if row is None:return None
+        p=self.out/row['path'];assert hashlib.sha256(p.read_bytes()).hexdigest()==row['sha256'],'chunk changed'
+        return json.loads(p.read_text())['data']
+    def commit(self,tid,experiment,params,data,elapsed):
+        assert tid not in self.checkpoint['completed_chunks'],'duplicate committed chunk'
+        git=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip() if (ROOT/'.git').exists() else 'archive-checkout'
+        p=self.out/'chunks'/(tid+'.json')
+        record=dict(schema_version=1,experiment_id=experiment,experiment_definition_hash=sha(params),git_commit=git,
+            source_hashes={str(x.relative_to(ROOT)):hashlib.sha256(x.read_bytes()).hexdigest() for x in CORE_FILES},
+            spec_hash=self.bind['spec_hash'],attack_model='fixed-key fixed-tweak CPA unless explicitly specified',schedule_model='actual SHAKE prefix',
+            round_start=0,round_count=params.get('rounds'),input_rule=self.bind['input_rule'],dataset_partition=params.get('partition','deterministic'),
+            requested=params.get('n'),executed=data.get('executed'),completed_chunks=[tid],oracle_queries=data.get('oracle_queries',0),
+            verification_queries=data.get('verification_queries',0),memory_usage='bounded workers; process measurements recorded by experiment when available',
+            elapsed_seconds=elapsed,budget_seconds=self.budget,execution_status='completed',scientific_outcome=data.get('outcome','measured'),limitation=data.get('limitation'),data=data)
+        write_json(p,record)
+        self.checkpoint['completed_chunks'][tid]=dict(path=str(p.relative_to(self.out)),sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+        self.save()
+    def task(self,experiment,params,fn):
+        tid=self.identity(experiment,params);old=self.cached(tid)
+        if old is not None:return old
+        if self.stop or not self.remaining():raise BudgetExhausted()
+        start=time.monotonic();data=fn()
+        self.commit(tid,experiment,params,data,time.monotonic()-start);return data
+    def parallel(self,experiment,parameters,fn):
+        rows={};pending=[]
+        for i,p in enumerate(parameters):
+            tid=self.identity(experiment,p);old=self.cached(tid)
+            if old is not None:rows[i]=old
+            else:pending.append((i,tid,p))
+        with concurrent.futures.ThreadPoolExecutor(max_workers=self.workers) as pool:
+            active={};it=iter(pending)
+            while True:
+                while len(active)<self.workers and self.remaining() and not self.stop:
+                    job=next(it,None)
+                    if job is None:break
+                    i,tid,p=job;start=time.monotonic();active[pool.submit(fn,p)]=(i,tid,p,start)
+                if not active:break
+                done,_=concurrent.futures.wait(active,return_when=concurrent.futures.FIRST_COMPLETED)
+                for future in done:
+                    i,tid,p,start=active.pop(future);data=future.result()
+                    self.commit(tid,experiment,p,data,time.monotonic()-start);rows[i]=data
+        if len(rows)!=len(parameters):raise BudgetExhausted()
+        return [rows[i] for i in range(len(parameters))]
