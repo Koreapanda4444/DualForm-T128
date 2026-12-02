@@ -10,8 +10,8 @@
 | 38 | test: validate research accounting and statistical controls | 분석·검증 완료 | af4a700e4f62a98e288ad97300507283aa8dcef7 | Checkpoint binding/tamper checks, resumed counts, parallel chunks, zero budgets and all fixed statistical-unit families tested | push 후 해당 SHA CI 확인 |
 | 39 | feat: derive substitution and linear-layer properties | 분석·검증 완료 | 18dcfdbd5d39948f290c85b91c751ff9a7686e43 | Independent ordered-pair DDT, Hadamard LAT, ANF truth tables and Gaussian inverse checks; DDT max4, Walsh max8, rank64, bit branch4 | push 후 해당 SHA CI 확인 |
 | 40 | feat: implement exact carry-state probability analysis | 분석·검증 완료 | deb0079578f71043cff8123bf77956af7ceef1e2 | 17895696 exhaustive small-width evaluations matched integer DP; independent C32-bit marginal and exact 32751/32768 matched | push 후 해당 SHA CI 확인 |
-| 41 | docs: derive three-round subkey recovery | 분석·검증 완료 | 현재 제목의 Git 이력 | Algebraic E-G-E derivation and nibble uniqueness; fixed 16 public queries; <=4096 comparisons plus inverse/linear work scoped | push 후 해당 SHA CI 확인 |
-| 42 | test: reproduce three-round recovery from external transcripts | 대기 | — | — | — |
+| 41 | docs: derive three-round subkey recovery | 분석·검증 완료 | cab37c3d94b7a3bbed45db6cf4199ded3f17c9a5 | Algebraic E-G-E derivation and nibble uniqueness; fixed 16 public queries; <=4096 comparisons plus inverse/linear work scoped | push 후 해당 SHA CI 확인 |
+| 42 | test: reproduce three-round recovery from external transcripts | 분석·검증 완료 | 현재 제목의 Git 이력 | Actual C schedule: 1024 keys, 16384 attack queries +4096 verification queries, SK0-SK2 all recovered; key-free interface and tamper rejection tested | push 후 해당 SHA CI 확인 |
 | 43 | docs: explain the four-round output bias | 대기 | — | — | — |
 | 44 | test: validate the exact bias and roundwise observations | 대기 | — | — | — |
 | 45 | feat: add exact bit-vector models for reduced rounds | 대기 | — | — | — |

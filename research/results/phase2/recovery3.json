@@ -1,0 +1,115 @@
+{
+  "executed": 1024,
+  "oracle_queries": 16384,
+  "verification_queries": 4096,
+  "failures": 0,
+  "round_start": 0,
+  "round_count": 3,
+  "attack_model": "nonadaptive chosen plaintext; fixed key/tweak",
+  "schedule_model": "actual SHAKE",
+  "recovered": "SK0,SK1,SK2 only",
+  "sbox_comparisons": {
+    "min": 784,
+    "max": 850,
+    "sum": 826936
+  },
+  "elapsed_seconds": 3.6121863950007764,
+  "witness": {
+    "fixture_index": 0,
+    "transcript": [
+      {
+        "plain": "00000000000000000000000000000000",
+        "cipher": "f58aa64b17a26da02177df23f8a1746a"
+      },
+      {
+        "plain": "00000000000000001111111111111111",
+        "cipher": "73894d4b719b86464984b22816d3d866"
+      },
+      {
+        "plain": "00000000000000002222222222222222",
+        "cipher": "31a81990c09491555937a5e0b415057f"
+      },
+      {
+        "plain": "00000000000000003333333333333333",
+        "cipher": "173f1507fd3b7baabc4e5305a6df7f94"
+      },
+      {
+        "plain": "00000000000000004444444444444444",
+        "cipher": "8b1f0be919fc57e7f9fa3398614a51d5"
+      },
+      {
+        "plain": "00000000000000005555555555555555",
+        "cipher": "837164ca0cb7c91cff0172431ec09ddb"
+      },
+      {
+        "plain": "00000000000000006666666666666666",
+        "cipher": "ba7f9c2f7fcae9b8d73ab2bb4ec7bda5"
+      },
+      {
+        "plain": "00000000000000007777777777777777",
+        "cipher": "6bd6c993287f9e802a40899f4c25534c"
+      },
+      {
+        "plain": "00000000000000008888888888888888",
+        "cipher": "3854e487b3c8c5ba627697f4128a516e"
+      },
+      {
+        "plain": "00000000000000009999999999999999",
+        "cipher": "2f3b932a85ac08676a24fb9ef1ae8b1b"
+      },
+      {
+        "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+        "cipher": "da9d0c89009760b2a45c2ff3d2376505"
+      },
+      {
+        "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+        "cipher": "b5272852278889d4318015badb347732"
+      },
+      {
+        "plain": "0000000000000000cccccccccccccccc",
+        "cipher": "3cd2efd2b57914de19aba02c6c231e76"
+      },
+      {
+        "plain": "0000000000000000dddddddddddddddd",
+        "cipher": "270f3e015928d065e8b141fcba5df568"
+      },
+      {
+        "plain": "0000000000000000eeeeeeeeeeeeeeee",
+        "cipher": "bb1838e9e9dd1be1eb5bd516beb79753"
+      },
+      {
+        "plain": "0000000000000000ffffffffffffffff",
+        "cipher": "bc79f03821371cd1288501db880a31c4"
+      }
+    ],
+    "recovered_subkeys": [
+      "d98c84f307de7108",
+      "8cb5f22a913cb184",
+      "6a2b266dbb5c0d5d"
+    ],
+    "verification": [
+      {
+        "plain": "d9774b3541f7f026edcd918c666e8e56",
+        "cipher": "4673354e95492fd75adf2a6e55fb9be9"
+      },
+      {
+        "plain": "6e963e55a25df19004b69bbf64b45bdb",
+        "cipher": "c003143984c4e7d62a5e69bb91eeeebf"
+      },
+      {
+        "plain": "31f0e1bc677b9f8664739526125102ea",
+        "cipher": "6953d20b4594f4ab03160ed3e3d95752"
+      },
+      {
+        "plain": "7b52a224a7fd70341db206b0cbdfbaa6",
+        "cipher": "92a8881c6e74ca526ab591341352fb2c"
+      }
+    ]
+  },
+  "attack_input_fields": [
+    "plaintext",
+    "ciphertext"
+  ],
+  "independent_replay_status": "C oracle and Python formula matched on training and 4 new plaintexts per key",
+  "limitation": "not master-key or remaining-round recovery"
+}
