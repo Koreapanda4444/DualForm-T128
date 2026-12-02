@@ -1,0 +1,30 @@
+# 2차 연구 진행표
+
+기준: b72a3d0557c626dbc2850a4cb4db43b803532f72. 계획 번호와 실제 커밋 순번은 다릅니다. 실행·공격 성공·탐색 미결을 구분합니다.
+
+| 계획 | 제목 | 상태 | SHA | 마지막 검사 | push·CI |
+| --- | --- | --- | --- | --- | --- |
+| 35 | docs: define second-stage cryptanalysis scope | 분석·검증 완료 | 현재 제목의 Git 이력 | Remote main equals baseline; 24 planned stages, fixed core hash and attack scopes registered | push 후 해당 SHA CI 확인 |
+| 36 | test: reproduce the first research baseline | 대기 | — | — | — |
+| 37 | feat: add registered research experiments and checkpoints | 대기 | — | — | — |
+| 38 | test: validate research accounting and statistical controls | 대기 | — | — | — |
+| 39 | feat: derive substitution and linear-layer properties | 대기 | — | — | — |
+| 40 | feat: implement exact carry-state probability analysis | 대기 | — | — | — |
+| 41 | docs: derive three-round subkey recovery | 대기 | — | — | — |
+| 42 | test: reproduce three-round recovery from external transcripts | 대기 | — | — | — |
+| 43 | docs: explain the four-round output bias | 대기 | — | — | — |
+| 44 | test: validate the exact bias and roundwise observations | 대기 | — | — | — |
+| 45 | feat: add exact bit-vector models for reduced rounds | 대기 | — | — | — |
+| 46 | feat: evaluate fourth-round peeling candidates | 대기 | — | — | — |
+| 47 | feat: search transcript-consistent subkeys within fixed budgets | 대기 | — | — | — |
+| 48 | feat: screen bounded differential and linear candidates | 대기 | — | — | — |
+| 49 | test: validate selected candidates on independent datasets | 대기 | — | — | — |
+| 50 | docs: analyze actual tweak and subkey relations | 대기 | — | — | — |
+| 51 | feat: evaluate registered chosen-tweak experiments | 대기 | — | — | — |
+| 52 | docs: assess further structural attack paths | 대기 | — | — | — |
+| 53 | test: evaluate selected higher-order relations | 대기 | — | — | — |
+| 54 | docs: quantify verified attack costs and coverage | 대기 | — | — | — |
+| 55 | test: cross-check new findings and counterexamples | 대기 | — | — | — |
+| 56 | test: verify reproducible research and production isolation | 대기 | — | — | — |
+| 57 | docs: publish second-stage cryptanalysis results | 대기 | — | — | — |
+| 58 | docs: finalize the research decision and handoff | 대기 | — | — | — |
