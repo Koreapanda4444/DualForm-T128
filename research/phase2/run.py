@@ -26,7 +26,8 @@ def main():
     p.add_argument('--build-dir',type=Path,required=True);p.add_argument('--config',default='Release')
     p.add_argument('--profile',choices=['smoke','standard'],default='standard');p.add_argument('--budget-seconds',type=float)
     p.add_argument('--output',type=Path);p.add_argument('--resume',type=Path);p.add_argument('--only',nargs='+',choices=list(HANDLERS))
-    p.add_argument('--workers',type=int,default=4)
+    p.add_argument('--workers',type=int,default=min(4,__import__('os').cpu_count() or 1))
+    p.add_argument('--candidate-file',type=Path)
     a=p.parse_args();out=a.resume or a.output
     if out is None:p.error('--output or --resume required')
     if a.resume:
