@@ -16,10 +16,18 @@ with tempfile.TemporaryDirectory() as temp:
     assert t.task('accounting-test',p,work)['raw_counts']==[1,2] and len(calls)==1
     rows=t.parallel('parallel-test',[dict(n=1,i=i) for i in range(8)],lambda p:dict(executed=1,value=p['i']))
     assert [r['value'] for r in rows]==list(range(8))
-    path=Path(temp)/'checkpoint.json';c=json.loads(path.read_text());c['binding']['core_hash']='bad';path.write_text(json.dumps(c))
-    try:Session(temp,'smoke',120,resume=True)
+    path=Path(temp)/'checkpoint.json';c=json.loads(path.read_text());
+    for field in ('core_hash','definition_hash','input_rule'):
+        bad=json.loads(json.dumps(c));bad['binding'][field]='bad';path.write_text(json.dumps(bad))
+        try:Session(temp,'smoke',120,resume=True)
+        except AssertionError:pass
+        else:raise AssertionError('wrong binding resumed: '+field)
+    path.write_text(json.dumps(c))
+    chunk=Path(temp)/next(iter(c['completed_chunks'].values()))['path'];chunk.write_text(chunk.read_text()+' ')
+    t=Session(temp,'smoke',120,resume=True)
+    try:t.task('accounting-test',p,work)
     except AssertionError:pass
-    else:raise AssertionError('wrong core resumed')
+    else:raise AssertionError('tampered raw chunk accepted')
 with tempfile.TemporaryDirectory() as temp:
     s=Session(temp,'smoke',0)
     try:s.task('zero',{},lambda:dict(executed=1))

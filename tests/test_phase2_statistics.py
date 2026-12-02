@@ -3,8 +3,8 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'research/phase2'))
 from support import ref,sample2
 from observations import worker
-class A:build_dir='build';config='Release'
-a=A();rs=[3,5,8,24];n=32;j=1
+import argparse
+parser=argparse.ArgumentParser();parser.add_argument('--build-dir',default='build');parser.add_argument('--config',default='Release');a=parser.parse_args();rs=[3,5,8,24];n=32;j=1
 for mode,ib,ob,v in [('diff',35,71,2),('linear',0,0,0),('cdiff',35,71,2),('clin',16,108,0),('chosen',0,0,0),('chosen',0,0,1),('chosen',0,0,2),('chosen',0,0,3),('ctweak',0,71,2)]:
  label='worker-check/discovery';k=sample2(label+'/key',j,0,0,32);t=sample2(label+'/tweak',j,0,0,16);base=ref.schedule(k,t)
  cols=128 if mode in ('diff','chosen') else 1024 if mode=='linear' else 1;counts=[0]*(len(rs)*cols)

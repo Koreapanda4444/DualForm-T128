@@ -33,15 +33,19 @@ class Session:
         return json.loads(p.read_text())['data']
     def commit(self,tid,experiment,params,data,elapsed):
         assert tid not in self.checkpoint['completed_chunks'],'duplicate committed chunk'
+        if isinstance(params.get('n'),int) and isinstance(data.get('executed'),int):assert data['executed']==params['n'],'partial chunk cannot be committed as completed'
         git=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip() if (ROOT/'.git').exists() else 'archive-checkout'
         p=self.out/'chunks'/(tid+'.json')
+        model='non-oracle mathematical/model analysis' if experiment in ('components','carry','models','input-contract') else 'chosen-tweak CPA' if experiment.startswith('chosen') else 'fixed-key fixed-tweak CPA'
+        schedule=data.get('schedule_model','component-only; no schedule hypothesis' if experiment in ('components','carry','input-contract') else 'actual SHAKE oracle; model details in data' if experiment in ('models','solver','peeling') else 'actual SHAKE prefix')
         record=dict(schema_version=1,experiment_id=experiment,experiment_definition_hash=sha(params),git_commit=git,
             source_hashes={str(x.relative_to(ROOT)):hashlib.sha256(x.read_bytes()).hexdigest() for x in CORE_FILES},
-            spec_hash=self.bind['spec_hash'],attack_model='fixed-key fixed-tweak CPA unless explicitly specified',schedule_model='actual SHAKE prefix',
-            round_start=0,round_count=params.get('rounds'),input_rule=self.bind['input_rule'],dataset_partition=params.get('partition','deterministic'),
+            research_source_hashes={str(x.relative_to(ROOT)).replace('\\','/'):hashlib.sha256(x.read_bytes()).hexdigest() for x in (ROOT/'research/phase2').iterdir() if x.is_file()},
+            spec_hash=self.bind['spec_hash'],attack_model=model,schedule_model=schedule,
+            round_start=0,round_count=params.get('rounds') if isinstance(params.get('rounds'),int) else None,round_counts=params.get('rounds') if isinstance(params.get('rounds'),list) else None,input_rule=self.bind['input_rule'],dataset_partition=params.get('partition','deterministic'),
             requested=params.get('n'),executed=data.get('executed'),completed_chunks=[tid],oracle_queries=data.get('oracle_queries',0),
             verification_queries=data.get('verification_queries',0),memory_usage='bounded workers; process measurements recorded by experiment when available',
-            elapsed_seconds=elapsed,budget_seconds=self.budget,execution_status='completed',scientific_outcome=data.get('outcome','measured'),limitation=data.get('limitation'),data=data)
+            elapsed_seconds=elapsed,budget_seconds=self.budget,execution_status='completed',scientific_outcome=data.get('scientific_outcome',data.get('outcome','measured')),limitation=data.get('limitation'),data=data)
         write_json(p,record)
         self.checkpoint['completed_chunks'][tid]=dict(path=str(p.relative_to(self.out)),sha256=hashlib.sha256(p.read_bytes()).hexdigest())
         self.save()

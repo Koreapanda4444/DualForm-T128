@@ -1,0 +1,10 @@
+{
+  "core_git_blobs_unchanged": true,
+  "public_header_unchanged": true,
+  "production_research_symbols_absent": true,
+  "release_ctest": 26,
+  "sanitizer_ctest": 25,
+  "local_lsan": "not available under ptrace; ASan+UBSan ran with detect_leaks=0; remote CI keeps LSan enabled",
+  "option_combinations": "library-only without Python, research-only, bench-only, required-Python failure",
+  "smoke_status": "completed including pinned Z3 models and3r SAT"
+}

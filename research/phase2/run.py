@@ -42,7 +42,10 @@ def main():
         for name in doc['selected']:
             print('running '+name,flush=True)
             doc['experiments'][name]=HANDLERS[name](s,a);s.save();write_json(out/'summary.json',doc)
-        doc['execution_status']='completed'
+        blocked=[name for name,value in doc['experiments'].items() if value.get('execution_status')=='blocked_dependency']
+        doc['blocked_experiments']=blocked
+        doc['execution_status']='incomplete' if blocked else 'completed'
+        doc['command_status']='completed'
     except BudgetExhausted:doc['limitation']='wall-clock budget or requested interruption; completed chunks retained'
     except Exception as e:
         doc['execution_status']='error';doc['error']=f'{type(e).__name__}: {e}';raise
