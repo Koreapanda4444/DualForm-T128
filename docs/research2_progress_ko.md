@@ -8,8 +8,8 @@
 | 36 | test: reproduce the first research baseline | 분석·검증 완료 | 6504a94b1eb9db2c5817fdee400b66bc968e6d09 | CTest20/20; 25600 prefixes; full counts identical; core cc9004a unchanged on GCC14/OpenSSL3.5.9 | push 후 해당 SHA CI 확인 |
 | 37 | feat: add registered research experiments and checkpoints | 분석·검증 완료 | eddf43d30ae21b47a5eb73c6b16a7836294212ad | Frozen finite experiment definitions; atomic chunk hashes; input domains distinct; resume retained one completed chunk without duplication | push 후 해당 SHA CI 확인 |
 | 38 | test: validate research accounting and statistical controls | 분석·검증 완료 | af4a700e4f62a98e288ad97300507283aa8dcef7 | Checkpoint binding/tamper checks, resumed counts, parallel chunks, zero budgets and all fixed statistical-unit families tested | push 후 해당 SHA CI 확인 |
-| 39 | feat: derive substitution and linear-layer properties | 분석·검증 완료 | 현재 제목의 Git 이력 | Independent ordered-pair DDT, Hadamard LAT, ANF truth tables and Gaussian inverse checks; DDT max4, Walsh max8, rank64, bit branch4 | push 후 해당 SHA CI 확인 |
-| 40 | feat: implement exact carry-state probability analysis | 대기 | — | — | — |
+| 39 | feat: derive substitution and linear-layer properties | 분석·검증 완료 | 18dcfdbd5d39948f290c85b91c751ff9a7686e43 | Independent ordered-pair DDT, Hadamard LAT, ANF truth tables and Gaussian inverse checks; DDT max4, Walsh max8, rank64, bit branch4 | push 후 해당 SHA CI 확인 |
+| 40 | feat: implement exact carry-state probability analysis | 분석·검증 완료 | 현재 제목의 Git 이력 | 17895696 exhaustive small-width evaluations matched integer DP; independent C32-bit marginal and exact 32751/32768 matched | push 후 해당 SHA CI 확인 |
 | 41 | docs: derive three-round subkey recovery | 대기 | — | — | — |
 | 42 | test: reproduce three-round recovery from external transcripts | 대기 | — | — | — |
 | 43 | docs: explain the four-round output bias | 대기 | — | — | — |

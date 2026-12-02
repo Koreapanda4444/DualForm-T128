@@ -1,0 +1,43 @@
+{
+  "executed": 17895696,
+  "exhaustive_cases": 5460,
+  "max_width": 6,
+  "denominator": 281474976710656,
+  "raw_nibble_counts": [
+    281200098803712,
+    137438953472,
+    0,
+    68719476736,
+    0,
+    0,
+    0,
+    34359738368,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    34359738368
+  ],
+  "exact_nibble_probabilities": {
+    "0": "1023/1024",
+    "1": "1/2048",
+    "3": "1/4096",
+    "7": "1/8192",
+    "15": "1/8192"
+  },
+  "sbox_bit2_flip": {
+    "0": "0",
+    "1": "1/2",
+    "3": "1/2",
+    "7": "1/2",
+    "15": "3/4"
+  },
+  "exact_four_round_flip": "32751/32768",
+  "exact_fraction_decimal": 0.999481201171875,
+  "independent_c_replay": true,
+  "ignored_upper_bits": "bits24..31 cannot affect lower sum bits; integrating them multiplies numerator and denominator by 4^8",
+  "outcome": "exact local addition marginal and S-box composition; full-cipher independence proved separately"
+}
