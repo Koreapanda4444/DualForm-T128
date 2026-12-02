@@ -6,8 +6,8 @@
 | --- | --- | --- | --- | --- | --- |
 | 35 | docs: define second-stage cryptanalysis scope | 분석·검증 완료 | dcc67198a85068d3c9229f3b25f5a5a8c472fd46 | Remote main equals baseline; 24 planned stages, fixed core hash and attack scopes registered | push 후 해당 SHA CI 확인 |
 | 36 | test: reproduce the first research baseline | 분석·검증 완료 | 6504a94b1eb9db2c5817fdee400b66bc968e6d09 | CTest20/20; 25600 prefixes; full counts identical; core cc9004a unchanged on GCC14/OpenSSL3.5.9 | push 후 해당 SHA CI 확인 |
-| 37 | feat: add registered research experiments and checkpoints | 분석·검증 완료 | 현재 제목의 Git 이력 | Frozen finite experiment definitions; atomic chunk hashes; input domains distinct; resume retained one completed chunk without duplication | push 후 해당 SHA CI 확인 |
-| 38 | test: validate research accounting and statistical controls | 대기 | — | — | — |
+| 37 | feat: add registered research experiments and checkpoints | 분석·검증 완료 | eddf43d30ae21b47a5eb73c6b16a7836294212ad | Frozen finite experiment definitions; atomic chunk hashes; input domains distinct; resume retained one completed chunk without duplication | push 후 해당 SHA CI 확인 |
+| 38 | test: validate research accounting and statistical controls | 분석·검증 완료 | 현재 제목의 Git 이력 | Checkpoint binding/tamper checks, resumed counts, parallel chunks, zero budgets and all fixed statistical-unit families tested | push 후 해당 SHA CI 확인 |
 | 39 | feat: derive substitution and linear-layer properties | 대기 | — | — | — |
 | 40 | feat: implement exact carry-state probability analysis | 대기 | — | — | — |
 | 41 | docs: derive three-round subkey recovery | 대기 | — | — | — |
