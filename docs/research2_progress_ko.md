@@ -14,8 +14,8 @@
 | 42 | test: reproduce three-round recovery from external transcripts | 분석·검증 완료 | dc5b6c9f8555358628c6483b11461f7027d33b87 | Actual C schedule: 1024 keys, 16384 attack queries +4096 verification queries, SK0-SK2 all recovered; key-free interface and tamper rejection tested | push 후 해당 SHA CI 확인 |
 | 43 | docs: explain the four-round output bias | 분석·검증 완료 | 54f9d3f01d7f38be72daf43a9ee72bec34e6fb9b | Fixed-key plaintext-uniform independence proved via bijective shears and R0 masking; exact marginal 32751/32768 independently composed | push 후 해당 SHA CI 확인 |
 | 44 | test: validate the exact bias and roundwise observations | 분석·검증 완료 | e5f9a3792cec9aedefefe0a1d0819cb3fc2fb1b6 | C roundwise 1048576 generated pairs /12582912 pair-round observations /192 cells; independent generator/count replay; 3rR/4rL identity and exact probability checks | push 후 해당 SHA CI 확인 |
-| 45 | feat: add exact bit-vector models for reduced rounds | 분석·검증 완료 | 현재 제목의 Git 이력 | Z3 5.4.1 fixed-width E/G/Feistel:64 function cases+20 C prefix cases; generic and exact 5-round impossible-difference models UNSAT, not independently proof-checked | push 후 해당 SHA CI 확인 |
-| 46 | feat: evaluate fourth-round peeling candidates | 대기 | — | — | — |
+| 45 | feat: add exact bit-vector models for reduced rounds | 분석·검증 완료 | 8517be8ed69e8e8c5f83ee8b5e9c066848d93140 | Z3 5.4.1 fixed-width E/G/Feistel:64 function cases+20 C prefix cases; generic and exact 5-round impossible-difference models UNSAT, not independently proof-checked | push 후 해당 SHA CI 확인 |
+| 46 | feat: evaluate fourth-round peeling candidates | 분석·검증 완료 | 현재 제목의 Git 이력 | 4096 natural SK3 candidates searched, 0 survivors; true-key peeling unit passed but is not an attack; measured per-candidate cost and 2^64-work extrapolation recorded | push 후 해당 SHA CI 확인 |
 | 47 | feat: search transcript-consistent subkeys within fixed budgets | 대기 | — | — | — |
 | 48 | feat: screen bounded differential and linear candidates | 대기 | — | — | — |
 | 49 | test: validate selected candidates on independent datasets | 대기 | — | — | — |
