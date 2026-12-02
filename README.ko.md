@@ -26,11 +26,28 @@ cmake --build build --config Release --target check-configurations
 
 [CI](https://github.com/Koreapanda4444/DualForm-T128/actions)는 Linux GCC/Clang, Windows MSVC x64, macOS AppleClang 및 Linux ASan+UBSan을 검사합니다. 실제 run별 상태와 로컬 LeakSanitizer 환경 제한·기계어 검토 범위는 검증/진행 문서에 구분합니다.
 
-## 연구 완료와 한계
+## 1차 연구 기준
 
 고정 차분 1,572,864쌍과 관련 tweak 655,360쌍을 정해진 범위까지 모두 실행했습니다. **2라운드 SK0·SK1 복구**와 **4라운드 통계 구별 편향**을 재현했습니다. 마스터키 또는 24라운드 공격으로 해석하지 않습니다. 전체 라운드 안전성 증명·광범위 공격 분석·보편적인 상수시간 증명은 미해결이며 실제 기밀 보호용 사용을 승인하지 않습니다.
 
 SHAKE 컨텍스트 재사용은 출력·공격 counts를 보존했으나 일관된 전체 성능 이득을 확인하지 못해 채택하지 않았습니다. 실험 기록과 소스 해시는 이력 및 결과 JSON에 남깁니다.
+
+## 2차 암호분석
+
+[최종 보고](docs/research2_report_ko.md) · [증명 노트](docs/research2_proofs_ko.md) · [공격 비용](docs/research2_costs_ko.md) · [진행표](docs/research2_progress_ko.md)
+
+공개 코어와 API를 유지하며 실제 스케줄1,024조합의 **16질의 3라운드 서브키 복구**, 균등 평문 조건의 **4라운드 정확한 확률32751/32768**, 새 검증·보류 자료의 **5라운드 차분 구별자2개**를 확인했습니다. 각 후보의 새16키 보류 반전율은 약54.28~54.93%입니다. 마스터키 복구가 아닙니다.
+
+standard는 등록한 유한 표본을 약198초에 완료했고,20개의 제한된 solver 질의도 실행했습니다. 3라운드는 검증된 SAT였고 더 긴 prefix는 시간·메모리 제한으로 미결입니다. 별도 등록한 3라운드 integral 관측도 새 자료에서 재현했습니다. 현재 후보를 유지하면서 더 긴 공격 확장을 분석하며 전체24라운드 안전성은 미확립입니다.
+
+```sh
+python3 -m pip install -r research/phase2/requirements.txt
+cmake --build build --config Release --target research2-smoke
+python3 research/phase2/run.py --build-dir build --config Release --profile standard --budget-seconds 7200 --output build/research2
+python3 research/phase2/run.py --build-dir build --config Release --resume build/research2
+```
+
+Z3는 검증한 버전을 고정한 선택적 연구 의존성이며 공개 라이브러리는 요구하지 않습니다. 중단 시 완료 chunk를 보존하고 표본 미완료를 표시합니다. 재개는 코어·실험 정의·입력 도메인이 다르면 거부합니다. 원시 counts·유리수·witness는 최종 보고에 연결합니다.
 
 ## 의존성과 라이선스
 

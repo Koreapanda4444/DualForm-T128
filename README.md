@@ -26,11 +26,28 @@ For library-only builds, use `-DBUILD_TESTING=OFF`; research and benchmark optio
 
 Linux GCC/Clang, Windows MSVC x64, macOS AppleClang and Linux ASan+UBSan are covered by [CI](https://github.com/Koreapanda4444/DualForm-T128/actions). Local LeakSanitizer environment limitations and the scope of machine-code review are recorded in the validation document.
 
-## Research status
+## First research baseline
 
 The complete bounded experiment ran 1,572,864 fixed-difference pairs and 655,360 related-tweak pairs. Two-round SK0/SK1 recovery and a four-round statistical distinguisher were reproduced. These are not master-key recovery or 24-round breaks. Full-round security, broad attack coverage and a universal constant-time proof remain unresolved. This baseline is not approved for protecting real secrets.
 
 The SHAKE-context reuse experiment preserved all outputs but did not show a consistent overall performance benefit, so it was not adopted. Its measurements and source hashes remain in the history and result artifacts.
+
+## Second-stage cryptanalysis
+
+[Full report](docs/research2_report_ko.md) · [Proofs](docs/research2_proofs_ko.md) · [Attack costs](docs/research2_costs_ko.md) · [Progress](docs/research2_progress_ko.md)
+
+The follow-up preserves the production core and API. It verifies 16-query recovery of three prefix subkeys over 1,024 actual-schedule fixtures, proves the four-round bit-flip probability 32751/32768 under the stated uniform-plaintext distribution, and confirms two five-round differential distinguishers on separate validation and holdout datasets. The 16-key holdout rates are about 54.28–54.93%. This extends the observed distinguisher range, not master-key recovery.
+
+The standard run executed all registered finite datasets in about 198 seconds, including 20 bounded solver queries. Three-round queries returned verified SAT witnesses; longer queries reached time or memory limits. Those limits remain unresolved searches. A separately registered three-round integral observation was also replayed on new inputs. The current decision retains the candidate for further targeted analysis; full 24-round security remains unestablished.
+
+```sh
+python3 -m pip install -r research/phase2/requirements.txt
+cmake --build build --config Release --target research2-smoke
+python3 research/phase2/run.py --build-dir build --config Release --profile standard --budget-seconds 7200 --output build/research2
+python3 research/phase2/run.py --build-dir build --config Release --resume build/research2
+```
+
+Z3 is an optional research dependency, pinned to the tested version. It is not required by the public library. An interrupted run retains completed chunks and reports incomplete datasets; resume rejects incompatible core/definition/input bindings. Raw counts, exact fractions and witnesses are linked from the report.
 
 ## Dependencies and license
 
