@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "source_data_hash": "a9c5d2f9e1e1e151687e4859a883e30879419e0ef2f08bb88b53a38d9862fcb3",
+  "hypotheses": [
+    {
+      "id": "integral-nibble7-q3-whole-xor-zero",
+      "round_start": 0,
+      "q": 3,
+      "active_nibble": 7,
+      "observable": "whole128 output XOR equals0 over16-value cube",
+      "new_keys": 8,
+      "new_bases_per_key": 64,
+      "partition": "integral-extra/validation",
+      "claim": "finite-sample whole-XOR-zero rate; not a universal integral property"
+    }
+  ]
+}
