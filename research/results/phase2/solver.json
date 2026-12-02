@@ -1,0 +1,2369 @@
+{
+  "executed": 20,
+  "requested": 20,
+  "query_results": [
+    {
+      "result": "sat",
+      "q": 3,
+      "round_start": 0,
+      "fixture": 0,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "37ef7831695bdef5682fd2e85302582ae7e0bb07d411b69aef7b28cfa2e9a568",
+      "elapsed_seconds": 1.0356183840000313,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": "algebraic recovery from the same external transcript; no verifier key",
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 1,
+      "candidate": [
+        "56522e42bf4f965d",
+        "341b9079103477d6",
+        "e913c1003b4bd797"
+      ],
+      "python_training_replay": true,
+      "uniqueness": "not enumerated; up to four tuples permitted, one sufficient unless ambiguity is investigated",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 4,
+      "process_elapsed_seconds": 1.8844059080000761,
+      "query_file": "solver/q3-j0/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "5048baef600cb1ad8a9bf13db5f82064"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "43ab2d5f0f76baa7a578438bad48e630"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "24a6131f6601f86d8e93d7b44f370f10"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "173d334ea622d0d39e82b226acc072ed"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "d46858aad1e1acc2caaa2d8974a5bb4a"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "d17ad6bfccb423aca6757b8d074a2604"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "a94695d7dbd391c28025af057b6f5ee9"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "b93459d9de248daee0a1b66db1d5d64c"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "0dd664ba817bb62b72c26505dd32d649"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "3dfeadcbf9c10362ae358d01aa650b14"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "29c858a0e2da4dee52a132c35a9956f3"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "8dea0827f94f489316deea0954ddc4c8"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "35c9153085f7f9a0be451ffef666d5e3"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "08e6d22d8d1311c6b665ede3fe491f79"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "41435cff789a7cc96131b7e97f200048"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "50a3cb1b3bc796aa6b4bfacbd6b7304e"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "68395f1d296359b0e84f72f4fcf95d22",
+          "cipher": "6778fdfd4ce38a2cb7b384063e431c0e"
+        },
+        {
+          "plain": "34bd4f8c731893cfe7e925442e6fd981",
+          "cipher": "978a34393513833eec12049674f4e5a7"
+        },
+        {
+          "plain": "dbfeb6fa0e8de71ee5fb0e50207effec",
+          "cipher": "0f10c6c26ffd0ac201137024f358d320"
+        },
+        {
+          "plain": "1d3e5f4b5e7dfb84a9d706ca3c42a7b3",
+          "cipher": "1e1e89d2e2bfdd2230e7714f04542f0c"
+        }
+      ],
+      "independent_replay_status": "Python+C matched training and four withheld plaintexts",
+      "matches_actual_subkeys": true,
+      "scientific_outcome": "actual prefix subkeys recovered",
+      "withheld_verification_passed": true
+    },
+    {
+      "result": "sat",
+      "q": 3,
+      "round_start": 0,
+      "fixture": 1,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "67531c18615e4c53ea64e94fd77cf4e7749daba2cc102f288a0d0b938715c405",
+      "elapsed_seconds": 0.9447120390000237,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": "algebraic recovery from the same external transcript; no verifier key",
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 1,
+      "candidate": [
+        "ec1e717ce45ed823",
+        "d5783e15cc291332",
+        "613c81f836a10ed4"
+      ],
+      "python_training_replay": true,
+      "uniqueness": "not enumerated; up to four tuples permitted, one sufficient unless ambiguity is investigated",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 4,
+      "process_elapsed_seconds": 1.6929605699999684,
+      "query_file": "solver/q3-j1/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "ffac5b9715ffdd7514078630cbbbb2e8"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "f868333f30ec76f96d0ef3c2cfb69ee2"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "cbf48e1569562e71fc64fc2d0a459538"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "a6abb0ad6ebd925994f172308ff7d8ce"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "076f07f38fadf23ca37b711f559b4516"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "a724409cbb2e50afd7288e771a304870"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "583c18597b6b0341ad59a8114f92d4de"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "73eac181ca96bb4c44a0ef83d91a75cb"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "9fca22f7239f5ba03ea88563465c95ff"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "25569b8064cf7d408c9d577c4df5ed4f"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "31bc646ad1fc292b92c2dd647f0e8b65"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "054a5abe9bd5f3692558e426b625837b"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "5099845c13bf543a943d81639c15b75d"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "4f15b5c7e39eb8863900f08143d31451"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "6d32dfdc8200c75a03a2b1f894c01c53"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "addae8183762f9d8270d6bcbe8766451"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "c0d2afc62131d22f416dff5a95e7baad",
+          "cipher": "c282c20f7625403b0ae7f44967c4b036"
+        },
+        {
+          "plain": "de95797f7d89ce3f0b874d6e1740a1a4",
+          "cipher": "bb040422406c0516021728804ac89a41"
+        },
+        {
+          "plain": "6b4a0e95add65a422fd01af3ab0f7480",
+          "cipher": "b1453afda2e32cc18addca14ff5d392f"
+        },
+        {
+          "plain": "5c47ceb767c840fe54de53337d010fa3",
+          "cipher": "d356c0ffd085eda553bce6f641ce9449"
+        }
+      ],
+      "independent_replay_status": "Python+C matched training and four withheld plaintexts",
+      "matches_actual_subkeys": true,
+      "scientific_outcome": "actual prefix subkeys recovered",
+      "withheld_verification_passed": true
+    },
+    {
+      "result": "sat",
+      "q": 3,
+      "round_start": 0,
+      "fixture": 2,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "ae0a137999c099a12c2f5c140ea00250439e0cd30fad47163856c18de979c7bd",
+      "elapsed_seconds": 1.038822874999937,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": "algebraic recovery from the same external transcript; no verifier key",
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 1,
+      "candidate": [
+        "492fa1129a9fd6b8",
+        "423e18e2d9c798ed",
+        "cd08970b0ca3ee76"
+      ],
+      "python_training_replay": true,
+      "uniqueness": "not enumerated; up to four tuples permitted, one sufficient unless ambiguity is investigated",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 4,
+      "process_elapsed_seconds": 1.7954781959999764,
+      "query_file": "solver/q3-j2/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "2c94276f165a2e772c85e1b8a509eccf"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "534b7fe7345f008231a6f023a9b5be0f"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "7e1365decdd9403ee83429f7c8d8a29f"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "8ed94c696d2b2e4ae12b422c44bbfdcd"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "8402921d54ffc4074187cb567fb2ca74"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "ebe9bac0044861b223198d477f7d95ce"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "72345a5d998d0df8ce725f6d2d9cd102"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "52889ef588f4b06c6836478b3eed8776"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "a5009bea598dfeaff0128e4672639ac7"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "26ebe22d1eb096fd7fd1b75922d67255"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "48bf0b9bc4e0faab45540e6dbd23c229"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "24da5070c657d7b55706d6128d074505"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "9396785c723ab857d5d7ff68a7b163ab"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "8ad44125ce3e00476d11992c04cdbb8f"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "7bb6e66c95456471ac43ff64c0d671de"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "93f0b27be433518ba1575aba48229538"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "0c1d1138fdb5e278d7466b7911104f2b",
+          "cipher": "ed423b912294a2affb81709efedd877b"
+        },
+        {
+          "plain": "9982fc850411616bafd5914ef26df40f",
+          "cipher": "ea7dd451b87b17f28e79af1f46ed4bd2"
+        },
+        {
+          "plain": "653a2e29c89960533fb3c4cac08ccd30",
+          "cipher": "1bc3f26546c9ec722bf3f3647201e035"
+        },
+        {
+          "plain": "b9cdf3ad1f59f681a7002368baabb9b7",
+          "cipher": "65a9e09c89721a74749f4f6fbf49488b"
+        }
+      ],
+      "independent_replay_status": "Python+C matched training and four withheld plaintexts",
+      "matches_actual_subkeys": true,
+      "scientific_outcome": "actual prefix subkeys recovered",
+      "withheld_verification_passed": true
+    },
+    {
+      "result": "sat",
+      "q": 3,
+      "round_start": 0,
+      "fixture": 3,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "2c3c4f6a45eb63ab517b647086b5e2535b797a014ca51dd6c2b4128d08033f33",
+      "elapsed_seconds": 0.990928834999977,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": "algebraic recovery from the same external transcript; no verifier key",
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 1,
+      "candidate": [
+        "c91b4bcfb20600d5",
+        "997a1d5085d33838",
+        "2720305301d64dc1"
+      ],
+      "python_training_replay": true,
+      "uniqueness": "not enumerated; up to four tuples permitted, one sufficient unless ambiguity is investigated",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 4,
+      "process_elapsed_seconds": 1.8078404059999684,
+      "query_file": "solver/q3-j3/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "69110d3b218eb563b9e4f55823a82d21"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "29d3a42e2086a3fe66d1b97a275aaf98"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "b852f220ebb6451c623b758ba8aebc74"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "bcf2d4ed981c9accf6bd2e6dc1ef907c"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "28cc1b0ca2d10992fd922c8d05a7e16b"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "b5ed9e822808eb64ff91431aacc7d763"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "a8d995558055e79b3f987619aa884ea6"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "88187bc98b8919a088c68e96fe179609"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "57dc4443574bd2bbe6d7d2aeb4efad27"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "1ef9f85d718c20276c1ce268d06d0587"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "e1202dc44c66693f3c517af2b3986f5b"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "c3efa7b6f7565a6a6680d1f4d2485d37"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "5aa86a3f7bf747623cf3602064a53fca"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "a067bfbad25f30038325dc98f35d96d8"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "303026886034a50162150c26af1b26c1"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "20291ab80a3b62078d6bd99c23bed381"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "58bf96f46dc37fb995b5d088dfa31b90",
+          "cipher": "e09fe56f323c6a90987a9a8f5203ad7c"
+        },
+        {
+          "plain": "f9b160cfbe69a809b9eb10ce70734650",
+          "cipher": "9cdcc9e9e64df44e01d64940ecafe95b"
+        },
+        {
+          "plain": "1597fec740fe8bfb08e658d84beb01ce",
+          "cipher": "898803bdfdabddbcdf755ac957f77e70"
+        },
+        {
+          "plain": "6ee60b6d841ccbb97a688832d976bb54",
+          "cipher": "e8737de7bfad7a2a311c3c1d786e98da"
+        }
+      ],
+      "independent_replay_status": "Python+C matched training and four withheld plaintexts",
+      "matches_actual_subkeys": true,
+      "scientific_outcome": "actual prefix subkeys recovered",
+      "withheld_verification_passed": true
+    },
+    {
+      "result": "timeout",
+      "q": 4,
+      "round_start": 0,
+      "fixture": 0,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "add753bc2de3d57e1aef71e3797678346de94d27837d5abf323519ab01157e60",
+      "elapsed_seconds": 120.22134722900012,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "timeout",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 121.21166966699991,
+      "query_file": "solver/q4-j0/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "8a9bf13db5f820647b8b591bd9ca6ddc"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "a578438bad48e630c91298434f4cfa56"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "8e93d7b44f370f10cad86507bcb609b6"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "9e82b226acc072ed35fda6880981d425"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "caaa2d8974a5bb4a890813423a6c7c34"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "a6757b8d074a2604adc2e8765172737d"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "8025af057b6f5ee9cc6e5f36cdcd9386"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "e0a1b66db1d5d64c2dc9f2b020a93feb"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "72c26505dd32d6493cd0fd08955a71ec"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "ae358d01aa650b1473d34becc58665db"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "52a132c35a9956f365bff41679dce85a"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "16deea0954ddc4c8c06160f6be8f0fe4"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "be451ffef666d5e335ee0c62e6d71645"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "b665ede3fe491f798c15e1af90e575ab"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "6131b7e97f20004891b61e4ad47bd21e"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "6b4bfacbd6b7304e5e0d3aff108d246b"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "06dfdca7f9115d30081a0da0379476f2",
+          "cipher": "fe7456a991c541407563f6d7cf31f7a7"
+        },
+        {
+          "plain": "b8b3fed173d573bcfbeaa828ab1893a6",
+          "cipher": "3bd0970c47b270020d63f851b0920a4d"
+        },
+        {
+          "plain": "20849a1d5b6ecaa22cdcffbfc6b15e28",
+          "cipher": "fcc11680adf6376d220fce45e822ca1c"
+        },
+        {
+          "plain": "78d7420fae32009c4aee82ea4fc068c2",
+          "cipher": "ff02304145da64d836ee8ab449f2ec03"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "timeout",
+      "q": 4,
+      "round_start": 0,
+      "fixture": 1,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "abb499a6601c6de1251f5f29942ad35844fd8b34578451b491f6cee58c6181e3",
+      "elapsed_seconds": 120.24299201800011,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "timeout",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 121.28797609699996,
+      "query_file": "solver/q4-j1/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "14078630cbbbb2e85cb2ed68b5247c35"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "6d0ef3c2cfb69ee2aa34f65e429ec226"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "fc64fc2d0a459538eb5aed379eea5b2f"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "94f172308ff7d8ce1977cc20d0e126f8"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "a37b711f559b4516b19ebbe42ab01583"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "d7288e771a304870b9896dc236d602ae"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "ad59a8114f92d4de837b09353f5effe4"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "44a0ef83d91a75cbe7e0dde21727c0ed"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "3ea88563465c95fff5a18e4f8917d919"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "8c9d577c4df5ed4f954cb74f09990b12"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "92c2dd647f0e8b65a5a7068120df80b4"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "2558e426b625837b19be0d44f7b5d732"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "943d81639c15b75d5e0bae37de841448"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "3900f08143d314519a9c5aa2ebbe9722"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "03a2b1f894c01c53a30f05aff1865c0f"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "270d6bcbe87664514d74992f51937e1a"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "80a9df29df264f3fe68ea417e1b711b2",
+          "cipher": "ca319df1e9cc565dfd8fa4b50853a147"
+        },
+        {
+          "plain": "585584be3f7e0e0f2ec4fdc175f3e428",
+          "cipher": "e50be04ae5fe64d1729049b0c56eefe3"
+        },
+        {
+          "plain": "f4cac293983b6d6407ebf5d7ffbfae07",
+          "cipher": "3918e79503b1ca85dc6aef935cefedf5"
+        },
+        {
+          "plain": "8d22e20bc37c837cd4ef9b9b87cd28da",
+          "cipher": "bff952cbf397a0fe6d66fe0781bb08e1"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "timeout",
+      "q": 4,
+      "round_start": 0,
+      "fixture": 2,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "52b63f039cb7dff3cceacfe6698aa506ab0262ffd5f07b43f2e4d9cf0579ac68",
+      "elapsed_seconds": 123.39265278899995,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "timeout",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 124.39387154400004,
+      "query_file": "solver/q4-j2/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "2c85e1b8a509eccf28a3d6d766549c97"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "31a6f023a9b5be0fa8c239cf89337030"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "e83429f7c8d8a29f609f0da09938ed59"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "e12b422c44bbfdcdcbd2ae7bdb39e4a3"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "4187cb567fb2ca740ef8f3cb65a6c0d8"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "23198d477f7d95ceac914ebab511581d"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "ce725f6d2d9cd102b97900b9c9f89bf3"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "6836478b3eed8776d16b327ea80f1807"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "f0128e4672639ac732415f8d5e3b78ed"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "7fd1b75922d67255df8ce1360806883c"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "45540e6dbd23c2292b1d5ac0a80c8cbb"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "5706d6128d074505257da16c9795fda3"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "d5d7ff68a7b163ab3754706233371a46"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "6d11992c04cdbb8ff8c0ada867bd6469"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "ac43ff64c0d671deddb7cfc70d2d926b"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "a1575aba4822953877d85b780352851e"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "415e9413b7777e3548b152924a92097c",
+          "cipher": "91a6ac22e453a7024d302ebbe42d979c"
+        },
+        {
+          "plain": "8429fea28e68b85a1435919040047245",
+          "cipher": "c37fac1e3c0e7533a2f12cc685685eef"
+        },
+        {
+          "plain": "8663227fbb17ed2470b757746b905a1a",
+          "cipher": "a3537e87883e99cbbb0e62e59d5ac5a6"
+        },
+        {
+          "plain": "a85c9974b2793efd1e134198ae16aa85",
+          "cipher": "24f277b3306e7a4597f3b3bda317ebc0"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "timeout",
+      "q": 4,
+      "round_start": 0,
+      "fixture": 3,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "15fda8fdb30d10cb03afc71cd9576eb380f58cc0b9da1c2ca13336385f40948b",
+      "elapsed_seconds": 120.23461432299985,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "timeout",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 121.34027603900006,
+      "query_file": "solver/q4-j3/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "b9e4f55823a82d2146d641fc1e305191"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "66d1b97a275aaf9895aaa4b9e858ea57"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "623b758ba8aebc74402af8f115768361"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "f6bd2e6dc1ef907ced200ef79eb11fc5"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "fd922c8d05a7e16b9af8babde093f05b"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "ff91431aacc7d763697e0deb4c127888"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "3f987619aa884ea686e0dc94a65c75c0"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "88c68e96fe179609d35b0b47d12e2555"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "e6d7d2aeb4efad2701ed06fc4033624b"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "6c1ce268d06d0587ae8f3ef48e7ce246"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "3c517af2b3986f5be2d8ab72adbde482"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "6680d1f4d2485d370b59f91b4a532a4d"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "3cf3602064a53fca76bd5803ed3d8041"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "8325dc98f35d96d8cdc44172bc143a64"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "62150c26af1b26c125bafe36d35ea6d1"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "8d6bd99c23bed381c3f0bfa30a1329bd"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "2f74621325510b412b673b498e018056",
+          "cipher": "3da103d5c539fb938be52c57eaf05cb8"
+        },
+        {
+          "plain": "43c6822931cf11b1801ea903ad645c98",
+          "cipher": "af0ca7ebc4cc161801f70550f288b828"
+        },
+        {
+          "plain": "85394a311a9aeb66e585003b46f05cd9",
+          "cipher": "649eaa9d214d59023fde812d29826578"
+        },
+        {
+          "plain": "9a56cb4ba89c475332f966f1132c3457",
+          "cipher": "7b7884055495731da3b5006b2c21cd37"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 5,
+      "round_start": 0,
+      "fixture": 0,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "8235635cca8b6bdb63c110cbd24cbbf85ae927a76fe42be65cd59b5297c6b02d",
+      "elapsed_seconds": 12.237875370999973,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 13.960661043000073,
+      "query_file": "solver/q5-j0/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "7b8b591bd9ca6ddcea4e12be6a56a88a"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "c91298434f4cfa56da8fdf48136c360c"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "cad86507bcb609b6ecf238d9b5643bac"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "35fda6880981d4253432bd86c3fdd767"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "890813423a6c7c34781b95ed074b8571"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "adc2e8765172737d45fd45100777ad8e"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "cc6e5f36cdcd93869cff4ba39baa87e1"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "2dc9f2b020a93febbd81da62a8c3b677"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "3cd0fd08955a71ec1ddb54d0549b9bf9"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "73d34becc58665db5de3d02772b0fcca"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "65bff41679dce85ada30696c2747f41d"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "c06160f6be8f0fe4cc9007437322882c"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "35ee0c62e6d716452866ad1eb28a449e"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "8c15e1af90e575aba3541fb2e6be214f"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "91b61e4ad47bd21eeef0ab8d46d40895"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "5e0d3aff108d246b7832191e236e5b21"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "a15d67b4eff8981a049336085aa8a2e3",
+          "cipher": "4cc2746288d14c958c18b639ade46e68"
+        },
+        {
+          "plain": "ae1af42de867b086f83cf740084a9240",
+          "cipher": "1e413e3bc73222aed2397f0a4eca9245"
+        },
+        {
+          "plain": "d506535c04541087a39be4c7fc98a618",
+          "cipher": "58db45bd7736872b15ce16842d66e116"
+        },
+        {
+          "plain": "8c979e1a9e53f91a435d005ef268cdad",
+          "cipher": "9d5034238aad53b4631292ca06968c3e"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 5,
+      "round_start": 0,
+      "fixture": 1,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "d0b70cb96c0c8a0b70d16c82bade1c362774b76d2ada61e15cddac69105733a8",
+      "elapsed_seconds": 13.000070626000024,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 14.574926645999994,
+      "query_file": "solver/q5-j1/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "5cb2ed68b5247c350e8973e33ab4258a"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "aa34f65e429ec226e3327fcd50a879a9"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "eb5aed379eea5b2f4e23a50ff055309c"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "1977cc20d0e126f800976f121a4376d0"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "b19ebbe42ab0158369fd3f54d39b50e9"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "b9896dc236d602ae2d8c35ae23701d1e"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "837b09353f5effe4db475071904c2877"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "e7e0dde21727c0ed5679de5e522f6df2"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "f5a18e4f8917d919dd3a9d6427cbcc57"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "954cb74f09990b129a231a9ddd42639b"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "a5a7068120df80b48171fdeb4c51cfac"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "19be0d44f7b5d7322dc80df1cb10a3e1"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "5e0bae37de841448a9cd03a6c5d6b80c"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "9a9c5aa2ebbe9722f3c73248cc4997ad"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "a30f05aff1865c0f67afec49b9003491"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "4d74992f51937e1a3109bdafd1f89288"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "1d6e955bff3fc06fcff513c191068e51",
+          "cipher": "ecd05a205928e2be14953587bdb52ced"
+        },
+        {
+          "plain": "03cdc4e5a9d8cae9f5a35ea98be87176",
+          "cipher": "1539d9c977696f377ca1e382961baadb"
+        },
+        {
+          "plain": "dac600ee9b66c24901b311808c5ea228",
+          "cipher": "a060cc35317f22d0902b957a380ef04b"
+        },
+        {
+          "plain": "0aa457588a3c0525556bd454c76b7a12",
+          "cipher": "c9353b35a939e32803af10210d81346e"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 5,
+      "round_start": 0,
+      "fixture": 2,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "4dbe4345fab23e97d2a0dc9e2f40114bef2540a6ffd968c69790d5892525e378",
+      "elapsed_seconds": 13.136896610000122,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 14.66738430700002,
+      "query_file": "solver/q5-j2/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "28a3d6d766549c97988af30f057bd332"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "a8c239cf89337030011b597112e8074a"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "609f0da09938ed59a24edd5fa75d28c7"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "cbd2ae7bdb39e4a375d82276598b319b"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "0ef8f3cb65a6c0d8919edfa2fa1ee578"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "ac914ebab511581dfa81dcec3a36e680"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "b97900b9c9f89bf39ed19bb9d7b23029"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "d16b327ea80f1807fcc3340932c1d9fe"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "32415f8d5e3b78ed4f693206ccaa8721"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "df8ce1360806883c2f2d6e7ce43c1552"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "2b1d5ac0a80c8cbb7dbef8fd777ce03c"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "257da16c9795fda3a808ccedcd3adad0"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "3754706233371a46a5073206939aee99"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "f8c0ada867bd6469cdd7059ea32e6aa0"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "ddb7cfc70d2d926bff917bb325536615"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "77d85b780352851ec0741a3bdaa105a5"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "35bdef83672ee266853af84657fdb75c",
+          "cipher": "7437712d8957c78bdd2c1322efdaea92"
+        },
+        {
+          "plain": "83fc1fb8e6d55c0c76c1cb4f758e4f6c",
+          "cipher": "a33cd37fb80a4b151febd9f573925287"
+        },
+        {
+          "plain": "6e5cd0564bc8c6939245f11cbe472712",
+          "cipher": "4ef12dd83ef99eebcf9ad8677f5fee9b"
+        },
+        {
+          "plain": "6e9dc48b22ac1efa8076272b335b140d",
+          "cipher": "81e20fae234f31cb4a98c59c38120b98"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 5,
+      "round_start": 0,
+      "fixture": 3,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "ed890ea44099afbdc5107c5e6007e9cdc3d418f494f8bcf5b80a8c51bafa32ef",
+      "elapsed_seconds": 13.255006282000068,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 14.967671155000062,
+      "query_file": "solver/q5-j3/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "46d641fc1e305191441886e51b87c728"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "95aaa4b9e858ea57df1ef95f4b9195f4"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "402af8f11576836132bbc1252f0701a6"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "ed200ef79eb11fc5fb6adaa54e43c7c8"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "9af8babde093f05b5d6173ebf2bd089e"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "697e0deb4c127888a304fa4450a821ed"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "86e0dc94a65c75c076380809cab709f4"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "d35b0b47d12e25553d9221eaf3ecfaf1"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "01ed06fc4033624b87480c2b0fdee955"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "ae8f3ef48e7ce2462f0b48c985e1d400"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "e2d8ab72adbde48244a4576aa07631cf"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "0b59f91b4a532a4dfbfa1346d7736c9a"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "76bd5803ed3d80418090031118a0ed51"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "cdc44172bc143a64df04a340fd986502"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "25bafe36d35ea6d1c362261c33985f34"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "c3f0bfa30a1329bd9e783d40c603778d"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "dc2401db1039f8d22d3ee50ead463e0c",
+          "cipher": "dc703573aa49abbdc0c630f89a940c7d"
+        },
+        {
+          "plain": "f538856e5381902bb061e162d5ee6e1c",
+          "cipher": "171d5afe79ef238023482645a5ffa44c"
+        },
+        {
+          "plain": "4b5b0cead68cb445ebbbcdf25153911a",
+          "cipher": "5703bf2eb6fdd1eb78d92b98a1ab2efc"
+        },
+        {
+          "plain": "d4fa38012e0babf314438873027bef50",
+          "cipher": "f840aa7a1d993fbe10ca63f0c5640e25"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 6,
+      "round_start": 0,
+      "fixture": 0,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "5c22cb61291167a173b18e23c2b3b1261d06f2b7bfd73853e9347f93fc957edb",
+      "elapsed_seconds": 10.110799151000037,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 11.966939751000155,
+      "query_file": "solver/q6-j0/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "ea4e12be6a56a88a89daa9121b8baed7"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "da8fdf48136c360c1be35a826aa3e51a"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "ecf238d9b5643bacbd7aa4e86b017b7b"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "3432bd86c3fdd7674e4d88348c7b8b8a"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "781b95ed074b857119efe149c6a99d31"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "45fd45100777ad8e74db4aa3550973e3"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "9cff4ba39baa87e1ef9e937856d5fed4"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "bd81da62a8c3b67738cff7d14c5bfe45"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "1ddb54d0549b9bf9dac4aa7e27bc7c4c"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "5de3d02772b0fcca77c8dbec5e891fe8"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "da30696c2747f41dba793e83d8ebcc44"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "cc9007437322882ca7835d693ff94d39"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "2866ad1eb28a449e65f9756605df0101"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "a3541fb2e6be214f0a8289ab9d777f3b"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "eef0ab8d46d4089594e50b8ed2d7ba97"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "7832191e236e5b219fe7a453a80079bb"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "bddf69be2d5a21baa463d49d43fc4f2b",
+          "cipher": "14f998d17fc2ab163b1948248112fc74"
+        },
+        {
+          "plain": "83de34d1d52b13ef148971b7fa40da5a",
+          "cipher": "4e9c93eb25116f247a3de61925166e9f"
+        },
+        {
+          "plain": "1f3640792fe97469c2cdad828f312cd9",
+          "cipher": "1db520ba4302e3c5368dd3826eb57aec"
+        },
+        {
+          "plain": "ab6066499f4ff1e13f865174578650f6",
+          "cipher": "ee868f5034c0be051c35687492700a9a"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 6,
+      "round_start": 0,
+      "fixture": 1,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "bcafcfdb9dc08715f61852fb7fbbfdfe62d9bf685ea41a78a58ce8a49db14d77",
+      "elapsed_seconds": 9.350973740999962,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 11.113108468000064,
+      "query_file": "solver/q6-j1/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "0e8973e33ab4258af9e475a1d6fc601c"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "e3327fcd50a879a99823653e2e01a412"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "4e23a50ff055309ced57d6b1f036e4aa"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "00976f121a4376d0a121b09e39e5ba2a"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "69fd3f54d39b50e9ac01aaed0cf348cb"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "2d8c35ae23701d1e63675c1e73cee206"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "db475071904c2877e1f3c74de801f351"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "5679de5e522f6df24ad8d90302b37f9a"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "dd3a9d6427cbcc5729d3d381fe95000d"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "9a231a9ddd42639bb78d8f32d060b09b"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "8171fdeb4c51cfac449f74beaee043f3"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "2dc80df1cb10a3e1d7a8fbfd231ef4ea"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "a9cd03a6c5d6b80c6bca40a0ac087623"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "f3c73248cc4997add6855f4f714bcfc3"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "67afec49b9003491b0fd5faa671039d0"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "3109bdafd1f89288052fa4878ef785ff"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "7965d5983bdedefe0e5d8c8808b8360a",
+          "cipher": "4ee9aefbe7ea22082a3ab7d94083a1e4"
+        },
+        {
+          "plain": "6d9a754ceb09965128ee976f1018fa75",
+          "cipher": "795b14df070777a909c505e3636aea73"
+        },
+        {
+          "plain": "ca3e2f66fe6717e724fe449c3f0fed5c",
+          "cipher": "cc8ff724892251a274eaa2cec2da316a"
+        },
+        {
+          "plain": "4d1e020c1336ee74e3d7c20da8447aa3",
+          "cipher": "2abd4989f12e7d0ed8082c9e13ffc79d"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 6,
+      "round_start": 0,
+      "fixture": 2,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "2b466b812ff4e087a349ac4eea52972d4d29c7755d21b6f1662dbd81230a5c84",
+      "elapsed_seconds": 9.243651315999841,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 11.01836104999984,
+      "query_file": "solver/q6-j2/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "988af30f057bd3324f456962d6f1b224"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "011b597112e8074a1ca3b2e0d9f9311d"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "a24edd5fa75d28c77d2536f7470609ef"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "75d82276598b319b1a2a34269314cc1a"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "919edfa2fa1ee578eeb42fdf5d6d84d9"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "fa81dcec3a36e68039e786c21c5d2d13"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "9ed19bb9d7b230293cbf4801fbe8c0b8"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "fcc3340932c1d9fe3ec76511435f2623"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "4f693206ccaa872179f11e023facbd4b"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "2f2d6e7ce43c1552823c698d9b65ee87"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "7dbef8fd777ce03c7bd4756de1495383"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "a808ccedcd3adad04bed2382d427d5ac"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "a5073206939aee99a409fd1e8a0bb611"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "cdd7059ea32e6aa05eaba2afe92ca1e3"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "ff917bb3255366154a75821666da164c"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "c0741a3bdaa105a53597433b1d23f0e4"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "94a50ec06d8f11719baabc843c6cd0c5",
+          "cipher": "4bc22027fead9af56202c7adc239959d"
+        },
+        {
+          "plain": "972c759d18daea817e8d33fab6c84ba6",
+          "cipher": "c8eae0f4d5b04bd2199062c0a84d5ff0"
+        },
+        {
+          "plain": "8283af8d4998eb29e1254942a7183e94",
+          "cipher": "e9476b045c1297d987869193e9d323c7"
+        },
+        {
+          "plain": "22e3f465a0eab48d0304c65e25b4b18d",
+          "cipher": "652cb90d166859929fd59c0cd0f65429"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 6,
+      "round_start": 0,
+      "fixture": 3,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "7f5653cb74f736e1110eb42ebf6c5cc3fa0640caa804240276c34c7edc5db53a",
+      "elapsed_seconds": 9.131530935,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 10.808346202999928,
+      "query_file": "solver/q6-j3/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "441886e51b87c728adf7f0193adaf564"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "df1ef95f4b9195f47a0dd1deb74b3736"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "32bbc1252f0701a60172c5a3ce1b4fed"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "fb6adaa54e43c7c86faca9eea532c061"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "5d6173ebf2bd089e7964237e8da218ca"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "a304fa4450a821ed870b2f536b75577a"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "76380809cab709f44ea33aa27ca422af"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "3d9221eaf3ecfaf148db80a5ae50178f"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "87480c2b0fdee955d6993c383a895c73"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "2f0b48c985e1d400629101883fd60416"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "44a4576aa07631cf026000303c5fc7f6"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "fbfa1346d7736c9a7ac091b876945ef9"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "8090031118a0ed512c46a53e7047afce"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "df04a340fd98650239abad8676245f31"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "c362261c33985f3487681bb4ed503997"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "9e783d40c603778d929b15711e4b2606"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "b682067b4a3a0bce0d91e142195548d6",
+          "cipher": "d744d64388a2d0102e5a7034c1d74e55"
+        },
+        {
+          "plain": "a02763dc273684010c4a0e541fae1d75",
+          "cipher": "f3c7c0ba5526d4dcf25f54e595dbd426"
+        },
+        {
+          "plain": "86edce06377def16d990cf0cb1dd7cf2",
+          "cipher": "0c03e18423498ea5fbe822f32ac25afb"
+        },
+        {
+          "plain": "5231d78bcc101157e31e840ab97e372e",
+          "cipher": "3271ae980f67fd10b631981d8bd23912"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 8,
+      "round_start": 0,
+      "fixture": 0,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "39be0946fd0c20aa78b8ee0de135dfa29176ca4b02b80457115c6156c7edfc5f",
+      "elapsed_seconds": 17.67820898900004,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 21.012156968,
+      "query_file": "solver/q8-j0/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "3a9e80bbfa1ad86bb2334231ff0f4e5b"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "9833dd750c2280f0e39b5bfcf228a40f"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "76932574815012c97b5665c11504abde"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "3103760d36f33ca6e058847e949448c4"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "2ee886568b5217ad6a6504a7f1472dc9"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "5afc4d9295eed97d33903adcf2e6ebcd"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "27d0b5d8488d75cd1a7e628ff48ce9ed"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "9a2a05e8b9d07f01ed9e46ba1372704a"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "1e694e7044480d8380ee72810d646c8c"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "0da8a764707f08a5ccd19fa6c81bd758"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "8da571e3d7244edc2f303bdb5ab1c5f3"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "a0bd7d639c08df69ef2e5bc908f0236a"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "62ca8c819decfff3e5d1927e50045cf8"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "4971814c1dca2d0bd551ae75b06514ca"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "260947ad2b208deadd602d886c7b765d"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "d5cb9a69cd9c1934f80b12a2efc8c9da"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "9d024f060314685795873f39b6ca3ffd",
+          "cipher": "815b689b68fdfcf0d23d4a537d96749b"
+        },
+        {
+          "plain": "c217603fe46d0719b3c19ff44bbef975",
+          "cipher": "347804774393c648d477f2c0a18a3b1d"
+        },
+        {
+          "plain": "57bb8d264ae1eb43a2ae3fd7a6cd88cc",
+          "cipher": "980bd1c516e95157dc8f640f009ffe95"
+        },
+        {
+          "plain": "ed9abdabdea249dcd45d0156bbd4c8f2",
+          "cipher": "4a331fe9ad201a051ed483db2f774d31"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 8,
+      "round_start": 0,
+      "fixture": 1,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "9399b8b991d376c39303311535a723cd25c82becb394cc5641c0f710db95bf03",
+      "elapsed_seconds": 17.092688480000106,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 20.523763168000187,
+      "query_file": "solver/q8-j1/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "a767f09150412a20e75efa02c766111c"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "4e26b1768ba62833d2da14c0a94cac11"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "514e924bf9275d4b46b4409d3ec5f45e"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "cd283f52bf2b58c563ce39e174b6ca72"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "a02ba004abc38aefdfac13d199a65996"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "7320d7ca05b190e0a561c7be4aee1b7e"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "29bcecc51a83618166731581efd690da"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "a20b0efd6266a062e0a38be697c8598d"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "d523a1a99f0ec8da70a081c80a0e3925"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "2e2ba94c062a4080623d04bb0be18038"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "ab142a989c5220ee65801c214cd1face"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "f611280be3a3988ba803bd004f2987e6"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "b417b4c272ed967828babb34c6543ae9"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "fc2211075621db60418ec863fea044c4"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "04a631180a5ba9d8feefaba9823bf24f"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "5cf0b37f302477757e4a75164549b262"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "75cfa4cf8f878b46dd0ceff4e6bee8fc",
+          "cipher": "ceac43a3ec9a0b34a333c29a54e402f3"
+        },
+        {
+          "plain": "db045a14b7ec8ce31d71bbc2b0a4e949",
+          "cipher": "ebb7c589821f9cf9719b61c6ce845df7"
+        },
+        {
+          "plain": "2d4d1cf49eec54af0eca1da4fd25d7ff",
+          "cipher": "80a47897873e9da210419fb51114f1bf"
+        },
+        {
+          "plain": "72042a5ca9dff2ca7b7de2294373e697",
+          "cipher": "73d85f8617f26fef29d49c6dece3e73d"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 8,
+      "round_start": 0,
+      "fixture": 2,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "e3db6f89538d960f9b2d433c20b627e7cee49d24a01b7cb1dc13c9d5145c2609",
+      "elapsed_seconds": 17.614427837999983,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 20.845255855000005,
+      "query_file": "solver/q8-j2/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "3500d3466c4a8ae7650b647b24b10bbc"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "e527565fb337f1f818d8248386b4b7f9"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "775a72cbf5c1fbd6b79ee0d11079eeda"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "f964fe62642bc16f3fda63f6218bf279"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "723152737d4075fd92c53d3a17e990f7"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "2ce8ad364d6800480c8ef4e3c4bfa6de"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "32649258004d3d404c2be18ed553c96a"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "f0da6f33f66e4f939c9529879c5466db"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "d1b7ea92e65e80aef60ea5ecc533ac35"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "313970d1ee04fd6be13438ed009609ae"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "fc0b9e478fe14a0783250479aaa56c21"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "134dd446f92c91a317eb1608822e6235"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "6017d191a77f33a2165cd6d15b9c1246"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "dcf2454789b334e37770ad09119d0c7c"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "64d22a4dd9ab4b14d968a2154b446e65"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "bc9d89f249fb04fd89b56b9b1e523dae"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "04a4d54fae603e2058a560899fe96037",
+          "cipher": "c93a7333d323e26578e19fbd0cf1d6fe"
+        },
+        {
+          "plain": "2a7238ee868220dfeebb9356f0e5e2a2",
+          "cipher": "aa8baf3115b1418e3369361d32e1219c"
+        },
+        {
+          "plain": "69273f27b23ad8371e5f6375cc7d48b5",
+          "cipher": "e459ad56456ddd67aeb165c07c1053b5"
+        },
+        {
+          "plain": "6291fb1641ef4c225be6bfdb7a2b2fae",
+          "cipher": "9c534fd20c31cb0b4cd444077761d30a"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    },
+    {
+      "result": "memory_limit",
+      "q": 8,
+      "round_start": 0,
+      "fixture": 3,
+      "solver_name": "Z3",
+      "version": "5.4.1",
+      "parameters": {
+        "timeout_ms": 120000,
+        "max_memory_mb": 640,
+        "threads": 1,
+        "random_seed": 0
+      },
+      "query_hash": "556b46c281270fdb6d3d390945bf99f75e0ea891ecf02daf8603d0eff63fb0de",
+      "elapsed_seconds": 16.84942490200001,
+      "schedule_model": "free independent 64-bit subkeys; actual schedule is included but not constrained",
+      "guidance": null,
+      "attack_input_fields": [
+        "external plaintext",
+        "external ciphertext",
+        "q",
+        "public model"
+      ],
+      "candidate_count": 0,
+      "reason": "max. memory exceeded",
+      "executed": 16,
+      "oracle_queries": 16,
+      "verification_queries": 0,
+      "process_elapsed_seconds": 20.099853936000045,
+      "query_file": "solver/q8-j3/query.smt2",
+      "transcript": [
+        {
+          "plain": "00000000000000000000000000000000",
+          "cipher": "d23eadfb3196cab083ce065ee7635bae"
+        },
+        {
+          "plain": "00000000000000001111111111111111",
+          "cipher": "46110af7c9734339f2f1608780c36b12"
+        },
+        {
+          "plain": "00000000000000002222222222222222",
+          "cipher": "fc22c9d4ffeb4743f453285814efcc67"
+        },
+        {
+          "plain": "00000000000000003333333333333333",
+          "cipher": "0e96ca4066398e3cdeb0a2f983accefa"
+        },
+        {
+          "plain": "00000000000000004444444444444444",
+          "cipher": "76053c597b0f234163e4e667fd0d8fa8"
+        },
+        {
+          "plain": "00000000000000005555555555555555",
+          "cipher": "1473d2a082773683c4239ebed582da40"
+        },
+        {
+          "plain": "00000000000000006666666666666666",
+          "cipher": "3cba61c99fde7c759bd396bf5fd19292"
+        },
+        {
+          "plain": "00000000000000007777777777777777",
+          "cipher": "3dd1abf877cee5b7d5dff23f6fb2012c"
+        },
+        {
+          "plain": "00000000000000008888888888888888",
+          "cipher": "1016afd983b9b6c2da8dd845af0dc3a2"
+        },
+        {
+          "plain": "00000000000000009999999999999999",
+          "cipher": "f671b2a52bbd792395da38ab31c5872f"
+        },
+        {
+          "plain": "0000000000000000aaaaaaaaaaaaaaaa",
+          "cipher": "99ea41f5a7db6903164b85aa4650d4e7"
+        },
+        {
+          "plain": "0000000000000000bbbbbbbbbbbbbbbb",
+          "cipher": "2c519e9b620cd795fae644ac3ac9e35d"
+        },
+        {
+          "plain": "0000000000000000cccccccccccccccc",
+          "cipher": "04c6319fd1562807deaf3672c2d169e7"
+        },
+        {
+          "plain": "0000000000000000dddddddddddddddd",
+          "cipher": "184e1b031acb1a41c966498acb53f6ff"
+        },
+        {
+          "plain": "0000000000000000eeeeeeeeeeeeeeee",
+          "cipher": "b41c530db5e30bf2d3670a342177d0a7"
+        },
+        {
+          "plain": "0000000000000000ffffffffffffffff",
+          "cipher": "72700a8070b292e2f9bbc14b8b410097"
+        }
+      ],
+      "verification_transcript": [
+        {
+          "plain": "8510a5f782f8c0eaa63ac72bc5e1766b",
+          "cipher": "cc911f5bb2ba6eba392acfb4ab637aa6"
+        },
+        {
+          "plain": "660381df98da6d897133d347c30134f5",
+          "cipher": "bf208325c61c671c4e88d6f8c2cfb897"
+        },
+        {
+          "plain": "4392ec115b0b2db03919c5b4892ab541",
+          "cipher": "001cf4cee3c9fc7ea03abebc1535d186"
+        },
+        {
+          "plain": "aaaddfc86f12d534c6ab8cd6b836c2ef",
+          "cipher": "8f15dbdf79bf2e0195f2210ebd05d067"
+        }
+      ],
+      "scientific_outcome": "bounded free-subkey search unresolved"
+    }
+  ],
+  "solver_query_seconds_sum": 646.8032427330002,
+  "workers": 4,
+  "memory_budget": "4GiB aggregate; each of at most4 Z3 processes limited to640MiB; worker Python overhead additional",
+  "scientific_outcome": "per-query states retained; no master-key schedule relation assumed",
+  "limitation": "SAT does not prove actual-master-key preimage; timeout does not imply security",
+  "current_invocation_wall_seconds": 172.15440099299997,
+  "wall_clock_source": "outer Session monotonic wall clock; no sum/worker estimate"
+}
