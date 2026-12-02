@@ -1,0 +1,18 @@
+{
+  "executed": 84,
+  "z3_version": "5.4.1",
+  "exact_constant_replays": 20,
+  "round_function_checks": 64,
+  "impossible_five": {
+    "result": "unsat",
+    "model": "64-bit Feistel difference overapproximation with proved bijectivity constraints",
+    "implication": "UNSAT of this overapproximation implies no exact E/G schedule realizes the target",
+    "query_hash": "410c39d89c44882961162c7e19128e2d09ae03d038332ec6d74932c044c5e428",
+    "proof_checker": "not used; not unsat_proof_checked",
+    "exact_model_result": "unsat",
+    "exact_query_hash": "66041b2af9957e25c9887f192e25bf03eabbc2a3df834643b739c27f3dc623bd",
+    "exact_model_note": "exact 64-bit E/G constraints plus independently proved bijectivity lemmas; unrestricted same keys for both encryptions"
+  },
+  "outcome": "exact arithmetic semantics validated separately from abstract bijective proof",
+  "limitation": "known-key constant checks are model diagnostics, not key-recovery attacks"
+}
