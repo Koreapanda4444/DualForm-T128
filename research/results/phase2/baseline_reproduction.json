@@ -1,0 +1,43 @@
+{
+  "baseline_commit": "b72a3d0557c626dbc2850a4cb4db43b803532f72",
+  "core_unchanged": true,
+  "manifest": {
+    "core_sha256": "cc9004a4733fd01b5c87e67f6df04a97f841746f8c5e7fdfafdd9a3aeb42799a",
+    "source_sha256": {
+      "include/dualform.h": "7199df6315876ae096a65c9ef19de22286cc05aff83168225ade19b6ca4a37be",
+      "src/df_memory.h": "040d1efc173a2e7fb10e828ea907dd557431442f42a395e07ef3c3b1adc0b552",
+      "src/dualform.c": "0c27f22c0e736a3ae7732f1ba6ddca730ed483561f4559c9ea27fecb3f8ce4b8",
+      "src/dualform_core.c": "1e8127741baa3f4d2e0e614d2772d563244a7ed121d33ee5616bcdae3d121fc0",
+      "src/dualform_internal.h": "12e156839e5974c21f35779e7559120b4bfc9eecf50fed47bd525021f1727448",
+      "src/shake256.c": "aa091fa81675a14cf21268cd8d1074dfbe7b04d41bd6f2b606f69a6996faa1c4",
+      "src/shake256.h": "e94c211a5400f6d25973ba81a677e0528e2249313c50360ffd888bce821d9503"
+    },
+    "spec_sha256": "840b0fbb9f1052a9f3dff61ef909352bc356359fcf41dbe9919647b97ebc1c8a",
+    "tools_sha256": "a730f63c4a53699a0beb01b4e67f0f1c7f3d488598805a25568ba1c1edccea89",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+    "compiler_path": "/usr/bin/gcc",
+    "openssl": "3.5.9",
+    "flags": "-O3 -DNDEBUG"
+  },
+  "commands": [
+    "ctest --test-dir build --output-on-failure",
+    "cmake --build build --target check-differential research-full",
+    "python3 tests/compare_research.py research/results/final-full.json build/research-full.json"
+  ],
+  "ctest_passed": 20,
+  "prefixes_compared": 25600,
+  "full_status": "completed",
+  "counts_identical": true,
+  "executed": {
+    "input-reproduction": 1024,
+    "round-inversion": 10007,
+    "two-round-subkey-recovery": 1024,
+    "public-tweak-cancellation-control": 1024,
+    "fixed-four-round-differential": 1572864,
+    "bounded-related-tweak-screening": 655360
+  },
+  "elapsed_seconds": 14.678403785
+}

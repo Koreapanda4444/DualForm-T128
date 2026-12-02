@@ -4,8 +4,8 @@
 
 | 계획 | 제목 | 상태 | SHA | 마지막 검사 | push·CI |
 | --- | --- | --- | --- | --- | --- |
-| 35 | docs: define second-stage cryptanalysis scope | 분석·검증 완료 | 현재 제목의 Git 이력 | Remote main equals baseline; 24 planned stages, fixed core hash and attack scopes registered | push 후 해당 SHA CI 확인 |
-| 36 | test: reproduce the first research baseline | 대기 | — | — | — |
+| 35 | docs: define second-stage cryptanalysis scope | 분석·검증 완료 | dcc67198a85068d3c9229f3b25f5a5a8c472fd46 | Remote main equals baseline; 24 planned stages, fixed core hash and attack scopes registered | push 후 해당 SHA CI 확인 |
+| 36 | test: reproduce the first research baseline | 분석·검증 완료 | 현재 제목의 Git 이력 | CTest20/20; 25600 prefixes; full counts identical; core cc9004a unchanged on GCC14/OpenSSL3.5.9 | push 후 해당 SHA CI 확인 |
 | 37 | feat: add registered research experiments and checkpoints | 대기 | — | — | — |
 | 38 | test: validate research accounting and statistical controls | 대기 | — | — | — |
 | 39 | feat: derive substitution and linear-layer properties | 대기 | — | — | — |
