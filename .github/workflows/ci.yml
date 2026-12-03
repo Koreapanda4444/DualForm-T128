@@ -34,7 +34,7 @@ jobs:
         run: cmake -S . -B build -A x64 -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON
       - run: cmake --build build --config Release --parallel 4
       - run: ctest --test-dir build -C Release --output-on-failure
-      - run: cmake --build build --config Release --target check-differential
+      - run: cmake --build build --config Release --target check-differential check-configurations
   sanitize:
     runs-on: ubuntu-latest
     steps:
