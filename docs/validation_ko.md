@@ -1,6 +1,6 @@
 # 구현 검증 기록
 
-Linux x86-64, GCC 14.2.0, OpenSSL 3.5.7에서 실행합니다. Release 테스트에서도 assert를 활성화합니다. 테스트 전용 라이브러리에만 실패 주입 심볼을 넣습니다.
+아래 1차 검증 기록은 Linux x86-64, GCC 14.2.0, OpenSSL 3.5.7에서 실행했습니다. Release 테스트에서도 assert를 활성화합니다. 테스트 전용 라이브러리에만 실패 주입 심볼을 넣습니다.
 
 ASan+UBSan은 Debug 빌드 전체 CTest를 실행하며 매번 새 컨텍스트를 만드는 1,000회 수명 시험을 포함합니다. Linux sanitizer 실행 파일은 PIE 주소 공간 충돌을 줄이도록 비 PIE로 빌드합니다. 지원하지 않는 운영체제/컴파일러 조합에서 옵션을 켜면 configure 오류를 냅니다. OpenSSL 의존성 자체는 이 빌드로 재계측하지 않습니다.
 
@@ -18,7 +18,7 @@ Linux x86-64 GCC 14.2.0 Release `-O3 -DNDEBUG`(LTO 없음)의 `df_substitute`, `
 
 최종 코어 복원 후 ASan+UBSan 18/18, 독립 대조 25,600 prefix, 전체 연구 counts 재대조를 통과했습니다. 로컬 LeakSanitizer 환경 제한은 앞 절과 같습니다.
 
-재사용 실험 커밋의 Windows CI에서 `test_primitives`가 OpenSSL include 경로를 받지 않은 상태로 내부 헤더를 통해 `openssl/evp.h`를 요구하는 의존성 오류가 발견되었습니다. 최종 코어 복원으로 정수 연산 내부 헤더에서 EVP 의존성도 제거했습니다. Linux 암호 시험의 실패가 아니라 MSVC 빌드 의존성 결함이며, 후속 원격 빌드 결과를 별도 확인합니다.
+재사용 실험 커밋의 Windows CI에서 `test_primitives`가 OpenSSL include 경로를 받지 않은 상태로 내부 헤더를 통해 `openssl/evp.h`를 요구하는 의존성 오류가 발견되었습니다. 최종 코어 복원으로 정수 연산 내부 헤더에서 EVP 의존성도 제거했습니다. Linux 암호 시험의 실패가 아니라 MSVC 빌드 의존성 결함이며, 이후 연구 마감 SHA `0cdeb5e86a7e524b39e3db2de3e774d68ba25c6d`의 [CI](https://github.com/Koreapanda4444/DualForm-T128/actions/runs/46883426516)는 Windows를 포함해 성공했습니다.
 
 설치 소비자 검사는 일반 Release 빌드에서 실행합니다. sanitizer 계측 라이브러리를 계측하지 않은 외부 프로젝트에 링크하는 검사는 생략하고, 일반 CI 행렬의 별도 설치 시험으로 검증합니다.
 
@@ -29,3 +29,11 @@ Linux x86-64 GCC 14.2.0 Release `-O3 -DNDEBUG`(LTO 없음)의 `df_substitute`, `
 컴파일러 버전은 CMake가 탐색한 ID와 실제 버전을 연구/벤치 manifest에 전달합니다. MSVC에 지원되지 않는 `--version` 명령으로 버전을 추정하지 않습니다. 최신 manifest는 검증 당시의 명세·코어·도구 해시를 포함하며 과거 실행의 도구 해시가 달라질 수 있습니다.
 
 계획 33의 실제 커밋 `d913b4d2565631c778248382ad06a080171ba27a`를 `git archive`로 별도 소스 디렉터리에 추출한 뒤 다시 configure/build, CTest 20/20, check-differential 25,600 prefix, research-smoke 및 research-full completed를 확인했습니다. 마지막 full 실행은 약 9.025초였으며 모든 원시 counts는 기존 결과와 동일합니다.
+
+## 최종 프로젝트 정비 검증
+
+2026-12-04 정비는 연구 마감 SHA `0cdeb5e86a7e524b39e3db2de3e774d68ba25c6d`에서 시작했습니다. src·공개 헤더·규범 명세·벡터·연구 코드·압축 결과를 유지했습니다. 컨텍스트 수명·SHAKE 실패·출력 보존의 기존 구현을 검토했고 추가 암호 코어 수정은 필요하지 않았습니다.
+
+CMake의 export include 경로가 `include`로 고정돼 사용자 지정 설치 헤더 경로와 어긋나는 결함을 고쳤습니다. 기존 설치 시험에 prefix 이동·독립 예제 소스 복사를 추가하고 `check-configurations`에서 `CMAKE_INSTALL_INCLUDEDIR=include/dualform`·Python 탐색 차단 구성을 검사했습니다. CI도 이 기존 옵션 조합 target을 실행합니다.
+
+Linux GCC 14.2.0 / OpenSSL 3.5.9에서 전체 Release CTest26/26, 독립25,600prefix 대조, 옵션 조합, ASan·UBSan25/25를 통과했습니다. 기본 LSan은 실제 ptrace 오류로 실행되지 않아 로컬 sanitizer는 `detect_leaks=0`이며 원격 누수 검사 결과와 구별합니다. 2차 CTest는 checkpoint 변조 거부, 정확 분수·저장 SAT witness·선택 holdout 재생을 포함합니다. 기존 장시간 연구 캠페인을 반복하거나 저장 결과를 덮어쓰지 않았습니다.

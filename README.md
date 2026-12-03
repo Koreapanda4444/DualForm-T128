@@ -1,54 +1,87 @@
 # DualForm-T128
 
-A C11 research implementation of the specified 24-round tweakable block cipher: 128-bit blocks, 256-bit keys and 128-bit public tweaks. Bit sizes are not a security rating. Authentication and encryption modes are outside this project.
+[한국어](README.ko.md)
 
-[한국어](README.ko.md) · [Specification](docs/spec_ko.md) · [API and installation](docs/api_ko.md) · [Security findings](docs/security_ko.md) · [Measured performance](docs/benchmark_ko.md) · [Validation](docs/validation_ko.md) · [Commit progress](docs/progress_ko.md)
+## Overview
 
-The baseline includes an opaque base-key context, independent prepared-tweak contexts, fixed-round encryption/decryption, exact in-place support, checked lengths/capacity/overlap and failure-atomic outputs. Context-owned secrets are cleansed before free. Research entrypoints and failure hooks are excluded from the installed library.
+DualForm-T128 is a C11 research implementation of a 24-round tweakable block cipher with 128-bit blocks, a 256-bit key and a 128-bit public tweak. The [Korean specification](docs/spec_ko.md) is normative. The first and second research phases are complete.
 
-## Build and validate
+Bit sizes are not a security rating. Reduced-round results do not establish 24-round security or approval for protecting real secrets. Authentication and encryption modes are outside this block API.
 
-Requires CMake 3.20+, a C11 compiler and OpenSSL 3.x libcrypto. Testing, research and benchmarks additionally require Python 3.11+ standard libraries.
+## Implementation
+
+[`dualform.h`](include/dualform.h) exposes opaque base-key and prepared-tweak contexts, their creation/release functions, and fixed 24-round encryption/decryption. A prepared tweak context owns its subkeys and remains usable after its parent key context is freed.
+
+The API supports exact in-place processing, rejects partial overlap and preserves caller outputs on failure. It checks lengths and output capacity and cleanses context-owned secrets before release. Immutable live contexts can be read concurrently with independent input/output buffers. The [API guide](docs/api_ko.md) defines lifetime and error contracts.
+
+OpenSSL supplies SHAKE256 and cleansing. Research entrypoints and failure-injection hooks are excluded from the installed public library. The original core was retained after a SHAKE-context reuse experiment did not show a consistent overall performance benefit.
+
+## Research results
+
+| Phase | Verified results |
+| --- | --- |
+| First | Independent implementation checks, two-round SK0/SK1 recovery and a four-round statistical distinguisher; 1,572,864 fixed-difference pairs and 655,360 related-tweak pairs in the bounded baseline. |
+| Second | Recovery of three prefix subkeys with 16 nonadaptive chosen-plaintext queries on 1,024 actual-schedule fixtures; proof of four-round bit-flip probability `32751/32768` under the stated uniform-plaintext distribution; two five-round differential distinguishers confirmed on separate validation and holdout datasets. |
+
+Five-round holdout rates were approximately 54.28–54.93% across 16 keys. A registered three-round cube observation was reproduced on new inputs, without claiming a universal integral property. These findings are subkey recovery or distinguishers, not master-key recovery or full-round attacks.
+
+The standard second-phase run completed 13 finite experiments and 789 chunks in about 198 seconds, including 20 bounded solver queries. Four three-round queries yielded independently replayed SAT witnesses; four-round queries timed out and longer queries reached memory limits. Unresolved searches are retained as such. Raw counts, fractions, witnesses and costs are linked from the [full report](docs/research2_report_ko.md), [proofs](docs/research2_proofs_ko.md) and [cost analysis](docs/research2_costs_ko.md). Compressed artifacts retain their [execution bindings](research/results/phase2/standard-run.json.manifest.json).
+
+## Build and usage
+
+Requires CMake 3.20+, a C11 compiler and OpenSSL 3.x development files. Tests use Python 3.11+. The public library needs neither Python nor Z3.
 
 ```sh
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
 cmake --build build --config Release --parallel 4
 ctest --test-dir build -C Release --output-on-failure
-cmake --build build --config Release --target check-differential research-smoke
-cmake --build build --config Release --target research-full
-cmake --build build --config Release --target bench
-cmake --build build --config Release --target check-configurations
+cmake --build build --config Release --target check-differential
 ```
 
-`check-differential` compares two independent implementations: 1,024 combinations, 24 subkeys and 25 prefixes each. It is not a differential attack. `research-full` has a 30-minute default budget and records `completed`, `incomplete` or `error` without silently reducing samples. Results go under the build directory. Benchmarks preserve at least five samples of 200ms per mode and separate key/tweak setup from prepared blocks.
-
-For library-only builds, use `-DBUILD_TESTING=OFF`; research and benchmark options default OFF. Python is then unnecessary. Install with `cmake --install build --prefix /your/prefix --config Release`. Consumers use `find_package(DualForm CONFIG REQUIRED)` and `DualForm::dualform`; see the [external consumer example](examples/consumer/main.c).
-
-Linux GCC/Clang, Windows MSVC x64, macOS AppleClang and Linux ASan+UBSan are covered by [CI](https://github.com/Koreapanda4444/DualForm-T128/actions). Local LeakSanitizer environment limitations and the scope of machine-code review are recorded in the validation document.
-
-## First research baseline
-
-The complete bounded experiment ran 1,572,864 fixed-difference pairs and 655,360 related-tweak pairs. Two-round SK0/SK1 recovery and a four-round statistical distinguisher were reproduced. These are not master-key recovery or 24-round breaks. Full-round security, broad attack coverage and a universal constant-time proof remain unresolved. This baseline is not approved for protecting real secrets.
-
-The SHAKE-context reuse experiment preserved all outputs but did not show a consistent overall performance benefit, so it was not adopted. Its measurements and source hashes remain in the history and result artifacts.
-
-## Second-stage cryptanalysis
-
-[Full report](docs/research2_report_ko.md) · [Proofs](docs/research2_proofs_ko.md) · [Attack costs](docs/research2_costs_ko.md) · [Progress](docs/research2_progress_ko.md)
-
-The follow-up preserves the production core and API. It verifies 16-query recovery of three prefix subkeys over 1,024 actual-schedule fixtures, proves the four-round bit-flip probability 32751/32768 under the stated uniform-plaintext distribution, and confirms two five-round differential distinguishers on separate validation and holdout datasets. The 16-key holdout rates are about 54.28–54.93%. This extends the observed distinguisher range, not master-key recovery.
-
-The standard run executed all registered finite datasets in about 198 seconds, including 20 bounded solver queries. Three-round queries returned verified SAT witnesses; longer queries reached time or memory limits. Those limits remain unresolved searches. A separately registered three-round integral observation was also replayed on new inputs. The current decision retains the candidate for further targeted analysis; full 24-round security remains unestablished.
+For library-only installation and an external consumer:
 
 ```sh
-python3 -m pip install -r research/phase2/requirements.txt
-cmake --build build --config Release --target research2-smoke
-python3 research/phase2/run.py --build-dir build --config Release --profile standard --budget-seconds 7200 --output build/research2
-python3 research/phase2/run.py --build-dir build --config Release --resume build/research2
+cmake -S . -B build-lib -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
+cmake --build build-lib --config Release
+cmake --install build-lib --config Release --prefix /your/prefix
+cmake -S examples/consumer -B build-consumer -DCMAKE_PREFIX_PATH=/your/prefix
+cmake --build build-consumer --config Release
+ctest --test-dir build-consumer -C Release --output-on-failure
 ```
 
-Z3 is an optional research dependency, pinned to the tested version. It is not required by the public library. An interrupted run retains completed chunks and reports incomplete datasets; resume rejects incompatible core/definition/input bindings. Raw counts, exact fractions and witnesses are linked from the report.
+Consumers use `find_package(DualForm CONFIG REQUIRED)` and `DualForm::dualform`. The [example](examples/consumer/main.c) checks the fixed KAT and prepared-context independence. Standard GNU install directories, including a custom `CMAKE_INSTALL_INCLUDEDIR`, are supported; the installed package locates OpenSSL.
 
-## Dependencies and license
+Research and benchmark options default to OFF:
 
-OpenSSL supplies SHAKE256 and secret cleansing; the project does not implement a new hash. OpenSSL 3.x is an external dependency under Apache-2.0; Python's hashlib may use the same backend, so this is not independent double validation of SHAKE itself. No source or history was imported from an earlier cipher implementation. The repository owner has not selected a distribution license for this project.
+```sh
+python -m pip install -r research/phase2/requirements.txt
+cmake -S . -B build-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON
+cmake --build build-research --config Release --parallel 4
+ctest --test-dir build-research -C Release --output-on-failure
+cmake --build build-research --config Release --target research2-smoke
+```
+
+Z3 is an optional pinned research dependency. The [report](docs/research2_report_ko.md) records the standard-run command and exact inputs. Interrupted research retains completed chunks; resume rejects incompatible core/definition/input bindings. Generated results stay under the selected build directory.
+
+## Verification
+
+Checks cover KATs, 1,024 independent C/Python combinations with 24 subkeys and 25 prefixes each, context lifetime, failures, buffers and secret cleanup. `check-differential` is implementation comparison, distinct from differential cryptanalysis. `check-configurations` exercises library-only, research-only and benchmark-only builds, including a relocated installation with a custom include directory and Python discovery disabled.
+
+For Linux GCC/Clang ASan/UBSan:
+
+```sh
+cmake -S . -B build-sanitize -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON -DCRYPTO_ENABLE_SANITIZERS=ON
+cmake --build build-sanitize --parallel 4
+ctest --test-dir build-sanitize --output-on-failure
+```
+
+[CI](https://github.com/Koreapanda4444/DualForm-T128/actions) covers Linux GCC/Clang, Windows MSVC x64, macOS AppleClang and Linux sanitizers with default leak detection. Local LeakSanitizer process-inspection restrictions are recorded separately from ASan/UBSan results. Research regressions check checkpoint integrity, exact fractions, C/Python worker agreement and archived findings; no long attack campaign is a default build step.
+
+## Documentation
+
+- [Specification](docs/spec_ko.md) · [API and installation](docs/api_ko.md)
+- [First-phase findings](docs/security_ko.md) · [Second-phase report](docs/research2_report_ko.md)
+- [Proofs](docs/research2_proofs_ko.md) · [Attack costs](docs/research2_costs_ko.md) · [Actual schedule](docs/research2_schedule_ko.md)
+- [Validation](docs/validation_ko.md) · [Measurements](docs/benchmark_ko.md) · [Research completion record](docs/research2_progress_ko.md)
+
+Detailed research documents remain in Korean. The owner has not selected a distribution license. OpenSSL 3.x is an external Apache-2.0 dependency; Python hashlib may use the same backend, so C/Python agreement does not independently validate SHAKE itself.

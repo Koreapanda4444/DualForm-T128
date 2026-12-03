@@ -33,3 +33,5 @@ ctest --test-dir build-consumer -C Release --output-on-failure
 ```
 
 외부 CMake 프로젝트에서 `find_package(DualForm CONFIG REQUIRED)`와 `target_link_libraries(your_target PRIVATE DualForm::dualform)`를 사용합니다. OpenSSL 3.x는 외부 의존성이며 패키지가 탐색합니다. 라이브러리 전용 빌드에는 Python이 필요하지 않습니다. 연구·테스트 헤더와 실행 파일은 설치하지 않습니다.
+
+설치 헤더의 export 경로는 `CMAKE_INSTALL_INCLUDEDIR`를 따른다. `check-configurations`는 `include/dualform`으로 변경한 Python 없는 라이브러리 설치물을 이동한 뒤 독립 소비자 KAT를 검사한다. 설치 소비자 시험은 연구 헤더를 복사하지 않고 공개 예제만 별도 소스 디렉터리로 복사한다.

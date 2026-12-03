@@ -27,13 +27,13 @@
 | 55 | test: cross-check new findings and counterexamples | 분석·요청 표본 완료 | e546d5d0472465c26763a02178644b0f95b50837 | Fresh 13-experiment standard run completed within7200s; all raw counts/frozen selections/holdouts/cubes match; exact fractions,4 SAT witnesses and6144 selected holdout pairs independently replayed with tamper controls | push 완료 / [success](https://github.com/Koreapanda4444/DualForm-T128/actions/runs/46881448889) |
 | 56 | test: verify reproducible research and production isolation | 분석·요청 표본 완료 | a5fa78188880c55b1bf200d2040aeaed43aebde7 | Release26/26 and ASan+UBSan25/25; research2-smoke+checkpoint integrity passed; library-only Python isolation and unchanged production Git blobs/API/symbols verified; pinned solver wired into platform CI | push 완료 / [success](https://github.com/Koreapanda4444/DualForm-T128/actions/runs/46882222892) |
 | 57 | docs: publish second-stage cryptanalysis results | 분석·요청 표본 완료 | b4987a8c74e75d9b027c729f11896193c655c7d9 | Proofs,3r recovery, exact4r probability, independently confirmed5r distinguishers, solver limits/costs and fresh197.833s/789-chunk standard results published with lossless raw counts and execution-source hashes | push 완료 / [queued](https://github.com/Koreapanda4444/DualForm-T128/actions/runs/46883046395) |
-| 58 | docs: finalize the research decision and handoff | 분석·검증 완료 | 현재 제목의 Git 이력 | 24 follow-up stages35-58 finished; README/report/proof/cost/count links finalized; finite study complete with bounded-search limits explicit; retain candidate for targeted5r-extension/actual-schedule research | push 후 해당 SHA CI 확인 |
+| 58 | docs: finalize the research decision and handoff | 분석·검증 완료 | 0cdeb5e86a7e524b39e3db2de3e774d68ba25c6d | 24 follow-up stages35-58 finished; README/report/proof/cost/count links finalized; finite study complete with bounded-search limits explicit; production core and recorded results retained | push 완료 / [success](https://github.com/Koreapanda4444/DualForm-T128/actions/runs/46883426516) |
 
 ## 마지막 판정과 인계
 
 - 계획35~58은 기존1차 이력을 보존한24개 후속 작업입니다. 계획번호를 실제 커밋 순번으로 사용하지 않았고 빈 커밋이나 history 재작성은 하지 않았습니다.
 - 실제 standard 실행은197.833초,789완료 chunk이며 필수 유한 표본을 모두 실행했습니다. q4의2^64 전체 열거는 요구 범위가 아니며4,096후보만 partial_search로 기록합니다. solver는20질의를 모두 실행했지만4timeout·12memory_limit는 미결입니다.
 - 새로 확인한 결과는3r 세 서브키 복구,4r 정확한 주변 확률,새5r 구별자2개 및 한정된3r cube 관측입니다. 전체24r 공격이나 안전 승인으로 표현하지 않습니다.
-- 다음 결정: 현재 후보를 유지하면서5r 구별자의 더 긴 라운드 확장과 실제 키스케줄 관계를 추가 분석합니다. 별도 재설계가 필요해지면 현재 코어·KAT·결과를 보존한 새 후보로 제안합니다.
-- 마지막 행의 자기 SHA는 현재 제목의 Git 이력에서 조회합니다. CI 열은 작성 시점 스냅샷이고 마지막 run 상태는 각 링크/Actions가 기준입니다. 자기 SHA 또는 CI 상태를 적기 위해 반복 amend하지 않습니다.
+- 현재 코어·KAT·1·2차 연구 결과를 보존하며 정해진 연구 범위를 완료했습니다.
+- 중간 CI 열은 작성 시점 스냅샷입니다. 연구 마감 SHA의 최종 CI는 위 마지막 행에 연결했고, 이후 정비 HEAD의 CI와 구별합니다.
 - 라이선스와 Release는 연구 완료 전제로 삼지 않았으며 소유자 선택을 보존합니다. 관련 세부 기록은 research2_report_ko.md와 원시 manifest/counts에 연결합니다.
