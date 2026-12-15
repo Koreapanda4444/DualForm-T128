@@ -17,7 +17,7 @@ def sample3(label,j,r,i,n):return ref.shake('DualForm-T128/research3/'+label,str
 def word(b):return int.from_bytes(b,'little')
 def binding3(profile):
     folder=Path(__file__).parent
-    return dict(core_hash=digest_files(CORE_FILES),spec_hash=hashlib.sha256((ROOT/'docs/research3_spec_ko.md').read_bytes()).hexdigest(),definition_hash=hashlib.sha256((folder/'definitions.json').read_bytes()).hexdigest(),tools_hash=digest_files([p for p in folder.iterdir() if p.suffix in ('.py','.c','.json')]+[ROOT/'research/phase2/checkpoints.py']),input_rule=INPUT_RULE,profile=profile)
+    return dict(core_hash=digest_files(CORE_FILES),spec_hash=hashlib.sha256((ROOT/'docs/research3_spec_ko.md').read_bytes()).hexdigest(),definition_hash=hashlib.sha256((folder/'definitions.json').read_bytes()).hexdigest(),tools_hash=digest_files([p for p in folder.iterdir() if p.suffix in ('.py','.c','.h','.json')]+[ROOT/'research/phase2/checkpoints.py']),input_rule=INPUT_RULE,profile=profile)
 def session(out,profile,budget,resume=False,workers=4):
     return Session(out,profile,budget,resume,min(workers,4,os.cpu_count() or 1),binding_override=binding3(profile),context=dict(source_dir='research/phase3',record=dict(attack_model='see explicit data model',schedule_model='see explicit data model',round_start=None)))
 def environment():

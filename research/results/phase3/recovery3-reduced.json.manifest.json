@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "experiment_id": "recovery3-reduced",
+  "file": "recovery3-reduced.json.gz",
+  "encoding": "gzip(mtime=0) of canonical UTF-8 JSON",
+  "sha256": "54319989e0f4211e968756c89c679e5d561ac337912026ec1b16574b62914b0c",
+  "uncompressed_sha256": "5f774a2997f3aca73c1404e2e70ce017985ee95b864acf25eeaa845d5834bcc5",
+  "bytes": 38041,
+  "uncompressed_bytes": 126812,
+  "binding": {
+    "core_hash": "cc9004a4733fd01b5c87e67f6df04a97f841746f8c5e7fdfafdd9a3aeb42799a",
+    "spec_hash": "e917d3e62422eb26a5634c4b8a7f9abd966f0c789037f321fbef974c8a72f06f",
+    "definition_hash": "4665eab9101d79f156bcf1bef79b80ed8ff9311fb6951cc96f59056ecbb24720",
+    "tools_hash": "9d8da0ba9ae50b7b11ea391d02a71623e0dbb9f6ac68585aa97b16761ca5bf82",
+    "input_rule": "SHAKE256(ASCII(DualForm-T128/research3/)+ASCII(label)+00+LE64(j)+LE32(r)+LE64(i),n)",
+    "profile": "standard"
+  },
+  "reconstruction": "canonical JSON experiment data; integer hits, strata [miss,hit] and joint [N,T] counts; row order follows frozen registration and parameters; rates are derived"
+}
