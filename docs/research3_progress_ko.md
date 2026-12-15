@@ -25,7 +25,7 @@
 | 77 | test: evaluate schedule relations on registered fixtures | 분석·검증 완료 | a0b8254e026ca233c3dd6064779dee46819c9fc6 | 65536 distinct actual contexts +65536 repeats;24-word/c equations, pair uniqueness,32 independent expansions verified | push 후 해당 SHA CI 확인 |
 | 78 | test: evaluate higher-order structural explanations | 분석·검증 완료 | bf4a2473dd6563c0748b55a12977b16a0d3bacfc | 2048 cubes/32768 plaintexts replayed at q3/q4; exact carry/S-XOR conditions matched;108 q3 whole-zero,0 q4 | push 후 해당 SHA CI 확인 |
 | 79 | docs: quantify attack costs and full-round evidence | 분석·검증 완료 | 8f13de6ec4396f568928e9d68d30b049de6c1be8 | oracle/verification/model costs separated; collision-corrected480-pair q6 test bound and full24 evidence/limits documented | push 후 해당 SHA CI 확인 |
-| 80 | test: independently verify third-stage findings and artifacts | 분석·검증 완료 | 현재 제목의 Git 이력 | 17 experiments/475 chunks;16777216 independent count replays;Release27/27,ASan+UBSan26/26,prefix/configuration checks passed | push 후 해당 SHA CI 확인 |
+| 80 | test: independently verify third-stage findings and artifacts | 분석·검증 완료 | 53bd481adda41d8481815ba7920922bede4f67a5 | 17 experiments/475 chunks;16777216 independent count replays;Release27/27,ASan+UBSan26/26,prefix/configuration checks passed | push 후 해당 SHA CI 확인 |
 | 81 | docs: publish third-stage cryptanalysis results | 대기 | — | — | — |
 | 82 | docs: finalize research status and repository documentation | 대기 | — | — | — |
 
@@ -35,3 +35,6 @@
 
 80의 통합 실행은17실험·475chunk,263.832초였다. 보류 pair16,777,216개를 forward segment와 독립 정규화 구현으로 전수 대조했고5라운드 조건부 carry 계수도 모두 같았다.
 서명 전처리에서 기준 S-box 값을 공유하여 명시한48회 조회와 구현을 일치시켰다. 최종 소스의 별도 clean 실행 및 원격 CI는 최종 보고서에 실제 식별자로 기록한다.
+
+추가 이식성 수정: 연구용 `carry_bound.c`의 연속된 for/if 블록 종료와 memcpy를 Clang이 misleading-indentation 오류로 거부했다.
+반복문마다 중괄호를 명시했다. 계산·분포·코어 변경은 없으며 전체 Clang 빌드와 결정적 smoke로 검산한다.
