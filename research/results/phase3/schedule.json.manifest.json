@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "experiment_id": "schedule",
+  "file": "schedule.json.gz",
+  "encoding": "gzip(mtime=0) of canonical UTF-8 JSON",
+  "sha256": "08ec228035d25f063762a19dfb3aca6d97f7871e71415ca228450e1996a0ad7e",
+  "uncompressed_sha256": "38bafa6415118a726d49f1c78633928312aa0e9f57bfa4df4ed5c4d077357c96",
+  "bytes": 11662,
+  "uncompressed_bytes": 25005,
+  "binding": {
+    "core_hash": "cc9004a4733fd01b5c87e67f6df04a97f841746f8c5e7fdfafdd9a3aeb42799a",
+    "spec_hash": "e917d3e62422eb26a5634c4b8a7f9abd966f0c789037f321fbef974c8a72f06f",
+    "definition_hash": "4665eab9101d79f156bcf1bef79b80ed8ff9311fb6951cc96f59056ecbb24720",
+    "tools_hash": "ad599ba21c3a470bf295e31e071016871bb86ecdc62d10d147cfd7b7009c8e83",
+    "input_rule": "SHAKE256(ASCII(DualForm-T128/research3/)+ASCII(label)+00+LE64(j)+LE32(r)+LE64(i),n)",
+    "profile": "standard"
+  },
+  "reconstruction": "canonical JSON experiment data; integer hits, strata [miss,hit] and joint [N,T] counts; row order follows frozen registration and parameters; rates are derived"
+}
