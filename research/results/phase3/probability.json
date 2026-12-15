@@ -1,0 +1,948 @@
+{
+  "schema_version": 1,
+  "binding": {
+    "core_hash": "cc9004a4733fd01b5c87e67f6df04a97f841746f8c5e7fdfafdd9a3aeb42799a",
+    "spec_hash": "e917d3e62422eb26a5634c4b8a7f9abd966f0c789037f321fbef974c8a72f06f",
+    "definition_hash": "4665eab9101d79f156bcf1bef79b80ed8ff9311fb6951cc96f59056ecbb24720",
+    "tools_hash": "17596e769101dab09055868f2685478de7c6ddf2bdfe5c2ff4e5edd171e0310b",
+    "input_rule": "SHAKE256(ASCII(DualForm-T128/research3/)+ASCII(label)+00+LE64(j)+LE32(r)+LE64(i),n)",
+    "profile": "standard"
+  },
+  "environment": {
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "solver": "5.4.1",
+    "memory_policy": "at most four workers; 512 MiB allocator per solver; OS aggregate hard cap unavailable, conservative worker limits",
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "execution_status": "completed",
+  "scientific_outcome": "per experiment",
+  "selected": [
+    "probability"
+  ],
+  "experiments": {
+    "probability": {
+      "execution_status": "completed",
+      "scientific_outcome": "exact full-width probability unresolved after registered partial count",
+      "grade": "unresolved",
+      "rows": [
+        {
+          "executed": 7,
+          "candidate": "A",
+          "fixed_c": "0000000000000000",
+          "model": "x,y independent uniform 64-bit; fixed c",
+          "execution_status": "completed",
+          "scientific_outcome": "partial_search",
+          "grade": "certified_bound",
+          "exact_probability_status": "unresolved",
+          "certified_interval": [
+            "139/340282366920938463463374607431768211456",
+            "340282366920938463463374607431768211339/340282366920938463463374607431768211456"
+          ],
+          "interval_width": "1329227995784915872903807060280344575/1329227995784915872903807060280344576",
+          "resolved_tree_mass": "0",
+          "exact_singleton_hits": 139,
+          "exact_singleton_count": 256,
+          "denominator": "340282366920938463463374607431768211456",
+          "nodes": [
+            {
+              "depth": 0,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "48f98aada4f67f4eabeb7ccefbcfbd713d727c3fc584d2f7ebc3e4a06f7e1e68",
+                  "elapsed_seconds": 0.05477396700007375,
+                  "reason": null,
+                  "witness": [
+                    "d05de789d29fbfca",
+                    "afbf16ab6fd1fb44"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "ec542f9e63cbd036b3e8fcefba349d8e965e5fd967867d8a45c22ec4b228cc89",
+                  "elapsed_seconds": 0.03922440899987123,
+                  "reason": null,
+                  "witness": [
+                    "13dea43d20ddeaa1",
+                    "fdbf8f7af9b74d7b"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 1,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "647a926b23e866f7a9899db0273033f11f52f979076095908885de309886ebec",
+                  "elapsed_seconds": 0.03976911300014763,
+                  "reason": null,
+                  "witness": [
+                    "949c40f6120ce9c0",
+                    "7f19c7d67acf6be8"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "6948b6a1a266fce1b08edd0c174560d1e2a1f985951f90c622f9130419478fd3",
+                  "elapsed_seconds": 0.03495423200001824,
+                  "reason": null,
+                  "witness": [
+                    "4cc2888d64bf4d16",
+                    "773efe72fc7fbdf4"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 1,
+              "x_low_prefix": 1,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "3960d1e98acb8a7ec2b8b86a828afddfdf30882a77b502f7f69c8b103bf1466a",
+                  "elapsed_seconds": 0.035645314999783295,
+                  "reason": null,
+                  "witness": [
+                    "e57044a948de140f",
+                    "ffbfcbabfe9f7f9f"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "d9f30c590d062de0ecf47dc7465652851888f0b1733ab05a9b0eb9d67a3e9f86",
+                  "elapsed_seconds": 0.03742156199950841,
+                  "reason": null,
+                  "witness": [
+                    "7d80a49144c30ae3",
+                    "8bdeffc0e3b7ffee"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "a29a277dffcc7308ff58f9ce29f40498555152da9f1d4c3cc23ee68e5949ced6",
+                  "elapsed_seconds": 0.03662021400123194,
+                  "reason": null,
+                  "witness": [
+                    "60640098949c3b08",
+                    "f3a76acf7fffbbe9"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "5d66ccb86890ca5bcfe68487944995bed229c4574fba2de118ff0102c89dc13d",
+                  "elapsed_seconds": 0.03492486700088193,
+                  "reason": null,
+                  "witness": [
+                    "9b05ab271bc83478",
+                    "fb5fdeddefe74ffd"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 2,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "f7456280e57596cef57329edacb27cd96b4c19a54c7fbf9b1a134a6d3e68c904",
+                  "elapsed_seconds": 0.034878287000537966,
+                  "reason": null,
+                  "witness": [
+                    "7483978f1e349ffe",
+                    "95ef7ce83fb0fcdf"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "6fee67e5cc02948be5b0a156b1f92433c3067c04a8591b7ea3a43fd313a35103",
+                  "elapsed_seconds": 0.036134578000201145,
+                  "reason": null,
+                  "witness": [
+                    "d48d591ecb1c9c92",
+                    "79c533953f9fbb68"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 1,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "d9c47a5b2b8b10ba3a179ea2001fbfb3a74fd442d0056a5476ba2fe2c14c6ddb",
+                  "elapsed_seconds": 0.038865761998749804,
+                  "reason": null,
+                  "witness": [
+                    "03800659e410b3f5",
+                    "3dff7ffdea2b0e7e"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "5e93ef28732b76ea6537009a23febdb088e0b8e04978791ab6e5479611e31eb0",
+                  "elapsed_seconds": 0.04037451900148881,
+                  "reason": null,
+                  "witness": [
+                    "b67d317534152735",
+                    "7f47ecdf4d4e0671"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 3,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "b5d1f4ac5c18ed6f25ad6681f72355e86e886b45d3205e487bb337a86e371ac0",
+                  "elapsed_seconds": 0.035433287999694585,
+                  "reason": null,
+                  "witness": [
+                    "b2e7dcdc948134bb",
+                    "1bafff28f2be3672"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "930fdf4e55d8f3a01b9b07ac9a166170662cf05ccb4ec9791e801f5be98d5dc6",
+                  "elapsed_seconds": 0.03592556400144531,
+                  "reason": null,
+                  "witness": [
+                    "4dd96cfc148aeecf",
+                    "9a78dd1ac89bb76d"
+                  ]
+                }
+              ],
+              "closed": false
+            }
+          ],
+          "query_ms": 1000,
+          "allocator_mib": 512,
+          "elapsed_seconds": 0.7130470510001032,
+          "limitation": "bound is practically vacuous; SAT witnesses certify existence only; joint-state dependencies were retained; no 64-bit exact probability determined"
+        },
+        {
+          "executed": 7,
+          "candidate": "A",
+          "fixed_c": "ffffffffffffffff",
+          "model": "x,y independent uniform 64-bit; fixed c",
+          "execution_status": "completed",
+          "scientific_outcome": "partial_search",
+          "grade": "certified_bound",
+          "exact_probability_status": "unresolved",
+          "certified_interval": [
+            "69/170141183460469231731687303715884105728",
+            "170141183460469231731687303715884105669/170141183460469231731687303715884105728"
+          ],
+          "interval_width": "1329227995784915872903807060280344575/1329227995784915872903807060280344576",
+          "resolved_tree_mass": "0",
+          "exact_singleton_hits": 138,
+          "exact_singleton_count": 256,
+          "denominator": "340282366920938463463374607431768211456",
+          "nodes": [
+            {
+              "depth": 0,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "fcdd4a2d15d38ab30aa19882e68a8b7b809813cb4cfa45a0592d6f29be7baec5",
+                  "elapsed_seconds": 0.03317155500008084,
+                  "reason": null,
+                  "witness": [
+                    "5b981862554457fa",
+                    "bff7eef3e21f2c6e"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "623362bc67a533fec921b316b5e445d72608852bf205b6e1cfb72962b99eee4a",
+                  "elapsed_seconds": 0.021611694999592146,
+                  "reason": null,
+                  "witness": [
+                    "98bac6ce96486a4c",
+                    "cd7fe6cad39fb7c3"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 1,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "8b6778b821188d9b4dfaa2bdc2dcfac3ae5cb992860001a6997616c2eb6b4268",
+                  "elapsed_seconds": 0.03497916900050768,
+                  "reason": null,
+                  "witness": [
+                    "8411cedb7bd04cbe",
+                    "0a7bffce2be7af7f"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "009c01acdfd826968ea3fcaa53516cfb0ca455d210a36d74369225fc73761bb9",
+                  "elapsed_seconds": 0.034253194000484655,
+                  "reason": null,
+                  "witness": [
+                    "1751cdf9972da654",
+                    "df5ff7ede5fd7d96"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 1,
+              "x_low_prefix": 1,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "c2cf07348ed516618429459443ce021fcd9f69b1cc582d087aa5162db16b183c",
+                  "elapsed_seconds": 0.023540180000054534,
+                  "reason": null,
+                  "witness": [
+                    "16da3f02919abaff",
+                    "09124de4f8a729fc"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "2595c43ae6e807b9ac7a165707feaca73ea3799f0e591d4f5c4628758471e635",
+                  "elapsed_seconds": 0.03484398699947633,
+                  "reason": null,
+                  "witness": [
+                    "b482b5f4d0be4737",
+                    "76062fabd2bdf8ff"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "0718f58abe1f330f501e7ea9b09ab4f4c58f47cab6ac598984b005c33d0b4376",
+                  "elapsed_seconds": 0.03500805299881904,
+                  "reason": null,
+                  "witness": [
+                    "480e552d01b2f140",
+                    "4680cd812864ffd8"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "47e2bb3e8223fea20f166d84355cbef4e483652ce24b03a999597524d328c7c9",
+                  "elapsed_seconds": 0.03432663200146635,
+                  "reason": null,
+                  "witness": [
+                    "881a10922c0ff738",
+                    "df4c9fdff0fc4fe7"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 2,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "f5d9cabad12f5e80907166fe7f62a7bb039abde09c28fb486741644bf6014d17",
+                  "elapsed_seconds": 0.03306772900032229,
+                  "reason": null,
+                  "witness": [
+                    "45f801be6030216e",
+                    "f3efdeb7e8572d8d"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "d0b9bdeab2b551058955b48f03920775c7d19860218324cbf1717af7c908836e",
+                  "elapsed_seconds": 0.036983267000323394,
+                  "reason": null,
+                  "witness": [
+                    "d225b25688d9059e",
+                    "4bae3f9bf8fe6ff6"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 1,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "3776121f3edcf5293c159192499432db9825ad0cb19b4a08e6a271e453f0640d",
+                  "elapsed_seconds": 0.02450648500052921,
+                  "reason": null,
+                  "witness": [
+                    "27b191cf3329c549",
+                    "d3dc1cea6da9d72d"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "ff24ef2879eacf9df0077c3e9af943da9ce88b62bb4eda73881eecd2290935d3",
+                  "elapsed_seconds": 0.0348363060002157,
+                  "reason": null,
+                  "witness": [
+                    "2f964643589f8ced",
+                    "fbeffffffeffb5fe"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 3,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "0fedbdb897025595e924007894aba7875be0bc736f6bbe8777137e0d535465c4",
+                  "elapsed_seconds": 0.03358906999892497,
+                  "reason": null,
+                  "witness": [
+                    "3c9b23ca928280d3",
+                    "cd0ffbffd597bf7f"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "ea093b2addbf5eab26bb4af8820f4fe548edb458884e726361fa37f7b39c4057",
+                  "elapsed_seconds": 0.0359246730004088,
+                  "reason": null,
+                  "witness": [
+                    "2c3d8cf3c73be803",
+                    "a38fef6f7ef8b385"
+                  ]
+                }
+              ],
+              "closed": false
+            }
+          ],
+          "query_ms": 1000,
+          "allocator_mib": 512,
+          "elapsed_seconds": 0.6215962559999753,
+          "limitation": "bound is practically vacuous; SAT witnesses certify existence only; joint-state dependencies were retained; no 64-bit exact probability determined"
+        },
+        {
+          "executed": 7,
+          "candidate": "B",
+          "fixed_c": "0000000000000000",
+          "model": "x,y independent uniform 64-bit; fixed c",
+          "execution_status": "completed",
+          "scientific_outcome": "partial_search",
+          "grade": "certified_bound",
+          "exact_probability_status": "unresolved",
+          "certified_interval": [
+            "141/340282366920938463463374607431768211456",
+            "340282366920938463463374607431768211341/340282366920938463463374607431768211456"
+          ],
+          "interval_width": "1329227995784915872903807060280344575/1329227995784915872903807060280344576",
+          "resolved_tree_mass": "0",
+          "exact_singleton_hits": 141,
+          "exact_singleton_count": 256,
+          "denominator": "340282366920938463463374607431768211456",
+          "nodes": [
+            {
+              "depth": 0,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "44182e3b140b16ec12672e4f237cb7896b8c5a9661158eb4df329754bdc47802",
+                  "elapsed_seconds": 0.03590589600025851,
+                  "reason": null,
+                  "witness": [
+                    "96870184c2e7ecdf",
+                    "e43d787f04e7f7ff"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "b534271e5867f1bff361f90a04a8f871cc8c119baee2faa28817d22482ee8e3c",
+                  "elapsed_seconds": 0.03543852599977981,
+                  "reason": null,
+                  "witness": [
+                    "7e9420bfc301fbac",
+                    "65fd2ff6efaafbbe"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 1,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "141e514d7f8315ba8b94fc034d37c4ac9dcf124c9ca7e5a3d45b1db69554c73a",
+                  "elapsed_seconds": 0.04074265999952331,
+                  "reason": null,
+                  "witness": [
+                    "ac42b2381f2af372",
+                    "b6efeff9ed78f2f9"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "63ed7d96c74abe0c13ce651375b831df5198187966876af8085c3d67dcb3f71a",
+                  "elapsed_seconds": 0.041020856000614,
+                  "reason": null,
+                  "witness": [
+                    "98024f3403261e40",
+                    "30ff927bf40999e8"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 1,
+              "x_low_prefix": 1,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "16e67d9197b716dc3baa29ef3b0831c17133e104fe415c1c5cc9e9f4fc3af2b3",
+                  "elapsed_seconds": 0.03561961600098584,
+                  "reason": null,
+                  "witness": [
+                    "14260184f9ff5b3f",
+                    "49edeaffffd79faf"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "5ea3fe973ccffb38fb960623ea57bfd05999bd1ff3121495e3086d5b9d7ea96f",
+                  "elapsed_seconds": 0.04354689399951894,
+                  "reason": null,
+                  "witness": [
+                    "0d8093b84012c055",
+                    "4fbe6f7aa7f1d48e"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "33739912d8906406864e26a0fd11b7f5547d808add42277af5e7f1509ee50bf3",
+                  "elapsed_seconds": 0.0434213370008365,
+                  "reason": null,
+                  "witness": [
+                    "af7a1d5ac5a264b4",
+                    "779f5f087b267208"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "ec2ef5da23daba77ed0c959931530f1c0f481078556bf8c23d33e18784e9a829",
+                  "elapsed_seconds": 0.0416449599997577,
+                  "reason": null,
+                  "witness": [
+                    "81275cfb806be988",
+                    "5fbefebfe3d17cde"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 2,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "067b9672d80f6b49b5831abb60dfa39e22e7199b0b9d95dcbf7051ee099a2b4d",
+                  "elapsed_seconds": 0.04333726099866908,
+                  "reason": null,
+                  "witness": [
+                    "ec300dc132fe8356",
+                    "f2ffedff5ffffde7"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "c2741bab5579861e90fdf661332725803a34c98bf0f871886537f40e81eba521",
+                  "elapsed_seconds": 0.040508620000764495,
+                  "reason": null,
+                  "witness": [
+                    "64313b5887a07bd2",
+                    "fff61fdff8fd9bff"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 1,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "77a1e72e2602fdc7e25a58e4582424c3d34ad303a3a43f0b8323edffd9ca6951",
+                  "elapsed_seconds": 0.039303067000219016,
+                  "reason": null,
+                  "witness": [
+                    "eee059884ffcfafd",
+                    "f7b9befebffbafd9"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "46dc1d89bfbaa73aa0211f204b10d77b76e0cc1e1c4c220f70d9e75ac365bc88",
+                  "elapsed_seconds": 0.03812924100020609,
+                  "reason": null,
+                  "witness": [
+                    "9be4de9a134cddf1",
+                    "abeb1ff4bae5ee4f"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 3,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "da6a6bcd3c941bb9ea92c36caa94c4188f770ce3bb46845cd52b4513d2b7b008",
+                  "elapsed_seconds": 0.038338753998687025,
+                  "reason": null,
+                  "witness": [
+                    "fdfda12e4130f2bf",
+                    "1733bed1f3a7d770"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "f187369b322c6db86a56bae268dcfff3ebf1d737b1ef754edd6bb01685f8e524",
+                  "elapsed_seconds": 0.051926047999586444,
+                  "reason": null,
+                  "witness": [
+                    "e8a21debc4a0ecfb",
+                    "ffff33f5adfafd3a"
+                  ]
+                }
+              ],
+              "closed": false
+            }
+          ],
+          "query_ms": 1000,
+          "allocator_mib": 512,
+          "elapsed_seconds": 0.7443872069998179,
+          "limitation": "bound is practically vacuous; SAT witnesses certify existence only; joint-state dependencies were retained; no 64-bit exact probability determined"
+        },
+        {
+          "executed": 7,
+          "candidate": "B",
+          "fixed_c": "ffffffffffffffff",
+          "model": "x,y independent uniform 64-bit; fixed c",
+          "execution_status": "completed",
+          "scientific_outcome": "partial_search",
+          "grade": "certified_bound",
+          "exact_probability_status": "unresolved",
+          "certified_interval": [
+            "137/340282366920938463463374607431768211456",
+            "340282366920938463463374607431768211337/340282366920938463463374607431768211456"
+          ],
+          "interval_width": "1329227995784915872903807060280344575/1329227995784915872903807060280344576",
+          "resolved_tree_mass": "0",
+          "exact_singleton_hits": 137,
+          "exact_singleton_count": 256,
+          "denominator": "340282366920938463463374607431768211456",
+          "nodes": [
+            {
+              "depth": 0,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "856b259582a76743d3f45227f303c7db4326d779763d2ba4066038ddc6eada10",
+                  "elapsed_seconds": 0.04046530500090739,
+                  "reason": null,
+                  "witness": [
+                    "d87c2b43e1f548df",
+                    "4efced70af5ef66e"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "a585fdca0a1c87412d558ac52a461823e695aa516c591ef656a33a4a7db31850",
+                  "elapsed_seconds": 0.04089760200076853,
+                  "reason": null,
+                  "witness": [
+                    "dde00074387fd850",
+                    "af85bffef05fbd9f"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 1,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "79b38899eb79db2f59173a9bd8891aa39fb6bbabf1d648e8a84d95c0b4e1a942",
+                  "elapsed_seconds": 0.04096900799959258,
+                  "reason": null,
+                  "witness": [
+                    "c0d86e25d3e03ac4",
+                    "736f4fffd19efcfc"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "53ebe92bbaea4c3555ec5d32eb95ea6637c2ad828e2651ef2d5be03be6a5ffc6",
+                  "elapsed_seconds": 0.04261632300040219,
+                  "reason": null,
+                  "witness": [
+                    "8ed5ab03181a3c64",
+                    "2770babaef48dba5"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 1,
+              "x_low_prefix": 1,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "3d15ae780fdc28b1e9ce2cae906ae89a42f4ceae0df5b13d47c49e558020d1c9",
+                  "elapsed_seconds": 0.04263888499917812,
+                  "reason": null,
+                  "witness": [
+                    "a31654e27507db15",
+                    "c4817c7fbd69906d"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "9620096d3546783110a0298603a0f92cf2ec3a1b4f23793a86e75462edd37584",
+                  "elapsed_seconds": 0.038763109001592966,
+                  "reason": null,
+                  "witness": [
+                    "eb748bc646756481",
+                    "631f7fb5f7bae9ff"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 0,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "1aa270f11162e2c5bd13951bef0d5fa4db27a7dc6f027704615cbe176c318a4f",
+                  "elapsed_seconds": 0.03828378199978033,
+                  "reason": null,
+                  "witness": [
+                    "7bd00d8c97f9a4d0",
+                    "bfdf7bfb7a7e7ddf"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "c08606b7e1742eb8d095d3c91c881c48fee37c7e4099ea238ee5f9ebe8c08562",
+                  "elapsed_seconds": 0.039478468999732286,
+                  "reason": null,
+                  "witness": [
+                    "4c65dee505af323c",
+                    "8cad0fe4dba227b1"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 2,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "619e79f6fd1dfdc65c4001e28287c99dc494808209cfb01f73685b4740879d2f",
+                  "elapsed_seconds": 0.036967923000702285,
+                  "reason": null,
+                  "witness": [
+                    "a3b3820926f7fd2e",
+                    "f29fdffffefcbf57"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "4de34007120b7924e0bb88c02b66d49042b37aa03769f71e44c8678d0edea2b9",
+                  "elapsed_seconds": 0.03702633099965169,
+                  "reason": null,
+                  "witness": [
+                    "86c4b0e4e7b3c0da",
+                    "f7efbffdffffe2f6"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 1,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "a86866c9922e99e9b3328fdf4f85cfd141a263661ee158b5f3f0dce6a352d349",
+                  "elapsed_seconds": 0.04097215399997367,
+                  "reason": null,
+                  "witness": [
+                    "67b118bd278521b9",
+                    "47fff4bfff2f824f"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "cde22234762429589d02b07a94576314f8312a778ea502dd49d59bc48207188a",
+                  "elapsed_seconds": 0.03686823499992897,
+                  "reason": null,
+                  "witness": [
+                    "20373185c56ee549",
+                    "dafdefbdfffeefdf"
+                  ]
+                }
+              ],
+              "closed": false
+            },
+            {
+              "depth": 2,
+              "x_low_prefix": 3,
+              "queries": [
+                {
+                  "event": true,
+                  "status": "sat",
+                  "query_sha256": "fffdc98e70c8e971487777f76bbbc1f2689a2485c1d6d9bff2c5dc248ae8eba5",
+                  "elapsed_seconds": 0.03695173999949475,
+                  "reason": null,
+                  "witness": [
+                    "257f1b78447ef8d3",
+                    "ff5ffffffcfc80f1"
+                  ]
+                },
+                {
+                  "event": false,
+                  "status": "sat",
+                  "query_sha256": "9a6a340813d57f6d0bbae685e895d41b6056c5dfd6915bcdf2430557f115e6c8",
+                  "elapsed_seconds": 0.03785185599917895,
+                  "reason": null,
+                  "witness": [
+                    "b96212fa7183e947",
+                    "8f7bd2bffbf14d79"
+                  ]
+                }
+              ],
+              "closed": false
+            }
+          ],
+          "query_ms": 1000,
+          "allocator_mib": 512,
+          "elapsed_seconds": 0.7427006639991305,
+          "limitation": "bound is practically vacuous; SAT witnesses certify existence only; joint-state dependencies were retained; no 64-bit exact probability determined"
+        }
+      ],
+      "model": "not a key average; two explicitly fixed c values"
+    }
+  },
+  "elapsed_seconds": 2.867828455999188,
+  "completed_chunks": 4
+}
