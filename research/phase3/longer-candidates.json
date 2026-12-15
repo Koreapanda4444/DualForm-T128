@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "version": 2,
+  "registration_correction": "q7 exchanged mask sees an additional E term; corrected before any discovery",
   "candidates": [
     {
       "id": "C00",
@@ -11,7 +12,7 @@
       "output_mask": "00000000888888881111111100000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -25,7 +26,7 @@
       "output_mask": "00000000111111112222222200000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -39,7 +40,7 @@
       "output_mask": "00000000222222224444444400000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -53,7 +54,7 @@
       "output_mask": "00000000444444448888888800000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -67,7 +68,7 @@
       "output_mask": "00000000999999993333333300000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -81,7 +82,7 @@
       "output_mask": "00000000aaaaaaaa5555555500000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -95,7 +96,7 @@
       "output_mask": "00000000ffffffffffffffff00000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -123,7 +124,7 @@
       "output_mask": "11111111000000000000000088888888",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -137,7 +138,7 @@
       "output_mask": "22222222000000000000000011111111",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -151,7 +152,7 @@
       "output_mask": "44444444000000000000000022222222",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -165,7 +166,7 @@
       "output_mask": "88888888000000000000000044444444",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -179,7 +180,7 @@
       "output_mask": "33333333000000000000000099999999",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -193,7 +194,7 @@
       "output_mask": "555555550000000000000000aaaaaaaa",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -207,7 +208,7 @@
       "output_mask": "ffffffff0000000000000000ffffffff",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -235,7 +236,7 @@
       "output_mask": "00000000888888881111111100000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -249,7 +250,7 @@
       "output_mask": "00000000111111112222222200000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -263,7 +264,7 @@
       "output_mask": "00000000222222224444444400000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -277,7 +278,7 @@
       "output_mask": "00000000444444448888888800000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -291,7 +292,7 @@
       "output_mask": "00000000999999993333333300000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -305,7 +306,7 @@
       "output_mask": "00000000aaaaaaaa5555555500000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -319,7 +320,7 @@
       "output_mask": "00000000ffffffffffffffff00000000",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -347,7 +348,7 @@
       "output_mask": "11111111000000000000000088888888",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -361,7 +362,7 @@
       "output_mask": "22222222000000000000000011111111",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -375,7 +376,7 @@
       "output_mask": "44444444000000000000000022222222",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -389,7 +390,7 @@
       "output_mask": "88888888000000000000000044444444",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -403,7 +404,7 @@
       "output_mask": "33333333000000000000000099999999",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -417,7 +418,7 @@
       "output_mask": "555555550000000000000000aaaaaaaa",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -431,7 +432,7 @@
       "output_mask": "ffffffff0000000000000000ffffffff",
       "schedule_model": "actual SHAKE fixed key/tweak",
       "oracle_model": "external prefix CPA",
-      "provenance": "exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
       "structural_priority": 0,
       "predicted_sign": null
     },
@@ -676,5 +677,5 @@
   ],
   "exact_G_linear_component_checks": 3840,
   "entry": "all4 discovery keys have abs(z)>=2; no predicted signs; select <=8 by registered priority/min-z/mean effect/id; validation uses same rule over8 keys; <=3 then holdout",
-  "family_policy": "m=actual number of tested candidate-key cells per phase; observations of equivalent q6/q7 paths are not independent evidence"
+  "family_policy": "m=actual number of tested candidate-key cells per phase; only direct-single-bit q6-R/q7-L copies are equivalent; not independent evidence"
 }

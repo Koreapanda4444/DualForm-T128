@@ -16,7 +16,7 @@ def candidates():
         for q in (6,7):
             for nibmask in (1,2,4,8,3,5,15):
                 mu,alpha=g_masks(nibmask);om=mask(alpha,mu) if q==6 else mask(mu,alpha)
-                add('differential','forward',0,q,mask(1<<ib),om,'exact G linear-component pullback; inherited 5-round multi-bit L mask, q7 is q6-state swap before unobserved E',0)
+                add('differential','forward',0,q,mask(1<<ib),om,'exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation',0)
             add('differential','forward',0,q,mask(1<<ib),mask(0,1<<k) if q==6 else mask(1<<k),'known A/B L5 bit followed by G; tests survival without key knowledge',1)
     for direction,start in (('forward',2),('reverse',1)):
         for ib in (26,27):
@@ -46,4 +46,4 @@ def verify_identity():
         x=word(sample3('G-linear/check',j,0,0,8));assert z3.simplify(odd(z3.BitVecVal(x,64))).as_long()==ref.odd(x)
     return 256*15
 if __name__=='__main__':
-    count=verify_identity();rows=candidates();write_json(Path(__file__).with_name('longer-candidates.json'),dict(version=1,candidates=rows,exact_G_linear_component_checks=count,entry='all4 discovery keys have abs(z)>=2; no predicted signs; select <=8 by registered priority/min-z/mean effect/id; validation uses same rule over8 keys; <=3 then holdout',family_policy='m=actual number of tested candidate-key cells per phase; observations of equivalent q6/q7 paths are not independent evidence'));print(len(rows),'candidates; G linear checks',count)
+    count=verify_identity();rows=candidates();write_json(Path(__file__).with_name('longer-candidates.json'),dict(version=2,registration_correction="q7 exchanged mask sees an additional E term; corrected before any discovery",candidates=rows,exact_G_linear_component_checks=count,entry='all4 discovery keys have abs(z)>=2; no predicted signs; select <=8 by registered priority/min-z/mean effect/id; validation uses same rule over8 keys; <=3 then holdout',family_policy='m=actual number of tested candidate-key cells per phase; only direct-single-bit q6-R/q7-L copies are equivalent; not independent evidence'));print(len(rows),'candidates; G linear checks',count)

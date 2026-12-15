@@ -1,17 +1,11 @@
 /* Research-only paired-state diagnostics; production sources are unchanged. */
 #include "dualform.h"
-#include "research_helpers.h"
+#include "worker3.h"
 #include "timer.h"
 #include <stdio.h>
 #include <openssl/evp.h>
 #include <stdlib.h>
 #include <string.h>
-static int sample3(const char *label,const char *part,uint64_t j,uint64_t i,uint8_t *out,size_t n) {
-    char domain[224];uint8_t index[20];int z=snprintf(domain,sizeof(domain),"DualForm-T128/research3/%s/%s",label,part);
-    if(z<0 || (size_t)z>=sizeof(domain))return 0;
-    df_store64(index,j);df_store32(index+8,0);df_store64(index+12,i);
-    df_span spans[]={{domain,(size_t)z+1},{index,20}};return df_shake(spans,2,out,n);
-}
 static uint64_t normalized(uint64_t x,uint64_t y,uint64_t c,uint64_t d) {
     uint64_t dv=df_odd(x)^df_odd(x^d),ey=df_even(y),dw=d^ey^df_even(y^dv),z=x^ey^c;
     return dv^df_odd(z)^df_odd(z^dw);
@@ -31,7 +25,6 @@ static unsigned classify(uint64_t x,uint64_t y,uint64_t c,uint64_t d,unsigned ib
     return bit32(carry1(x),ib)|2*bit32(carry1(x^d),ib)|4*ck|8*ch;
 }
 static int cmp16(const void *a,const void *b) {return memcmp(a,b,16);}
-static void hex(const uint8_t *p,size_t n) {for(size_t i=0;i<n;i++)printf("%02x",p[i]);}
 static unsigned rot4(unsigned x,unsigned r) {r%=4;return ((x<<r)|(x>>((4-r)%4)))&15u;}
 static unsigned g8(unsigned x) {
     unsigned a=x&15u,b=x>>4;a=(a+rot4(b,7))&15u;b^=rot4(a,11);a^=rot4(b,17);b=(b+rot4(a,5))&15u;return a|(b<<4);

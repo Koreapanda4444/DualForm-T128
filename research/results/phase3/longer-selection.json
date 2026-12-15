@@ -1,0 +1,38 @@
+{
+  "registration_hash": "f3af55ff93d3fec49f9b3fe0e144d11e1cd87159baa3ec6913696129aa9ccb86",
+  "selected_for_validation": [
+    {
+      "id": "C22",
+      "kind": "differential",
+      "direction": "forward",
+      "start": 0,
+      "q": 6,
+      "input_difference_or_mask": "00000008000000000000000000000000",
+      "output_mask": "00000000ffffffffffffffff00000000",
+      "schedule_model": "actual SHAKE fixed key/tweak",
+      "oracle_model": "external prefix CPA",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
+      "structural_priority": 0,
+      "predicted_sign": null
+    }
+  ],
+  "holdout_candidates": [
+    {
+      "id": "C22",
+      "kind": "differential",
+      "direction": "forward",
+      "start": 0,
+      "q": 6,
+      "input_difference_or_mask": "00000008000000000000000000000000",
+      "output_mask": "00000000ffffffffffffffff00000000",
+      "schedule_model": "actual SHAKE fixed key/tweak",
+      "oracle_model": "external prefix CPA",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
+      "structural_priority": 0,
+      "predicted_sign": null
+    }
+  ],
+  "holdout_candidate_hash": "e696d875e66506b5faf852b5ccd321d2e7635b765810d618d6e317bf41c47234",
+  "execution_status": "completed",
+  "holdout_execution_status": "not yet run"
+}
