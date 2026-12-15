@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "round_numbering": "0-based start; LE bit numbers; no extra swap",
+  "grades": ["exact", "certified_bound", "verified_candidate", "observed", "heuristic", "unresolved"],
+  "budgets": {"smoke": 180, "standard": 14400, "exact": 5400, "structural": 3600, "recovery": 2400, "query_seconds": 120, "workers": 4, "memory_gib": 8, "solver_allocator_mib": 512},
+  "five_round": {"candidates": [{"id":"A", "input_bit":26,"output_bit":17}, {"id":"B", "input_bit":27,"output_bit":28}], "holdout_keys":16, "holdout_pairs_per_key":262144, "identity_keys":16,"identity_pairs_per_key":1024,"free_c_count":16,"free_pairs_per_c":65536,"family":32,"conditional_family":"descriptive only; 16 disjoint joint-carry strata per cell, no significance claims"},
+  "activity": {"starts":[0,1],"rounds":[2,4,6,8,12,16,24],"objective":"number of nonzero F input words; nonzero input/output states"},
+  "compatibility": {"start":0,"rounds":[5,6,7,8,10,12],"input":"(2^26,0) and (2^27,0)","output":"known q5 L bit is 1"},
+  "linear": {"starts":[0,1],"rounds":[2,4,6,8,12],"objective":"nonzero local output F masks, nonzero input/output state masks"},
+  "longer": {"maximum_candidates":64,"discovery":{"keys":4,"n":16384},"validation":{"maximum_candidates":8,"keys":8,"n":131072},"holdout":{"maximum_candidates":3,"keys":16,"n":524288},"entry":"each key z_abs >= 2; predicted signs consistent if present", "rank":["structural_priority","minimum_abs_z_desc","mean_absolute_effect_desc","id"],"alpha":0.05,"test":"two-sided Hoeffding Bonferroni; key signs retained"},
+  "recovery3": {"Q":[0,1,6],"fixtures":1024,"verification_plaintexts":4,"old_queries":16},
+  "reduced_search": {"rounds":[4,5],"fixtures":4,"training":3,"verification":8,"timeout_seconds":120,"models":"q4 peel G(k3) then three-query recovery; q5 peel E(k4),G(k3) then same recovery; external P/C only"},
+  "schedule": {"keys":16,"distinct_tweaks_per_key":4096,"new_chosen_tweak_candidates":0,"reason":"bijective hidden encoding does not expose a public constant difference of c; no new structurally justified relation"},
+  "cube": {"keys":16,"bases_per_key":128,"nibble_position":7,"rounds":[3,4],"control_positions":[],"new_other_attacks":0},
+  "execution_contract":"mandatory counts are fixed; budget exhaustion leaves incomplete chunks and unresolved outcomes, never reduced counts"
+}

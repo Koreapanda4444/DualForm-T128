@@ -1,0 +1,32 @@
+"""Registered finite experiments, using the Phase2 checkpoint implementation."""
+import argparse
+import importlib
+import json
+from pathlib import Path
+import signal
+from support3 import session,BudgetExhausted,write_json,environment
+from contract import check
+HANDLERS={'contract':lambda s,a:s.task('contract',{'partition':'deterministic'},check)}
+for name in ('identities','dependencies','probability','samples','diffusion','propagation','bounds','longer','reduced_recovery','reduced_search','schedule','cubes'):
+    if Path(__file__).with_name(name+'.py').exists():HANDLERS.update(importlib.import_module(name).HANDLERS)
+def main():
+    p=argparse.ArgumentParser();p.add_argument('--build-dir',type=Path,required=True);p.add_argument('--config',default='Release');p.add_argument('--profile',choices=['smoke','standard'],default='standard');p.add_argument('--budget-seconds',type=float);p.add_argument('--output',type=Path);p.add_argument('--resume',type=Path);p.add_argument('--only',nargs='+',choices=list(HANDLERS));p.add_argument('--workers',type=int,default=4);a=p.parse_args()
+    out=a.resume or a.output
+    if not out:p.error('--output or --resume required')
+    if a.resume:a.profile=json.loads((out/'checkpoint.json').read_text())['binding']['profile']
+    budget=a.budget_seconds if a.budget_seconds is not None else (180 if a.profile=='smoke' else 14400)
+    if budget<0 or not 1<=a.workers<=4:p.error('invalid budget/workers')
+    s=session(out,a.profile,budget,bool(a.resume),a.workers)
+    def stop(*_):s.stop=True
+    signal.signal(signal.SIGINT,stop);signal.signal(signal.SIGTERM,stop)
+    doc=dict(schema_version=1,binding=s.bind,environment=environment(),execution_status='incomplete',scientific_outcome='per experiment',selected=a.only or list(HANDLERS),experiments={})
+    try:
+        for name in doc['selected']:
+            print('running',name,flush=True);doc['experiments'][name]=HANDLERS[name](s,a);s.save();write_json(out/'summary.json',doc)
+        doc['execution_status']='completed'
+    except BudgetExhausted:doc['limitation']='wall budget/interruption; completed chunks retained'
+    except Exception as e:doc['execution_status']='error';doc['error']=str(e);raise
+    finally:s.save();doc['elapsed_seconds']=s.checkpoint['elapsed_seconds'];doc['completed_chunks']=len(s.checkpoint['completed_chunks']);write_json(out/'summary.json',doc)
+    print(doc['execution_status'],out,flush=True)
+    return 0 if doc['execution_status']=='completed' else 1
+if __name__=='__main__':raise SystemExit(main())

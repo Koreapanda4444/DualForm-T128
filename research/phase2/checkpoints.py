@@ -10,10 +10,10 @@ import subprocess
 class BudgetExhausted(Exception):pass
 
 class Session:
-    def __init__(self,out,profile,budget,resume=False,workers=None):
+    def __init__(self,out,profile,budget,resume=False,workers=None,*,binding_override=None,context=None):
         self.out=Path(out);self.out.mkdir(parents=True,exist_ok=True)
         self.profile=profile;self.budget=budget;self.start=time.monotonic();self.workers=workers or min(4,os.cpu_count() or 1)
-        self.bind=binding(profile);self.stop=False
+        self.bind=binding_override if binding_override is not None else binding(profile);self.context=context or {};self.stop=False
         p=self.out/'checkpoint.json'
         if resume:
             self.checkpoint=json.loads(p.read_text());assert self.checkpoint['binding']==self.bind,'checkpoint binding mismatch'
@@ -40,12 +40,14 @@ class Session:
         schedule=data.get('schedule_model','component-only; no schedule hypothesis' if experiment in ('components','carry','input-contract') else 'actual SHAKE oracle; model details in data' if experiment in ('models','solver','peeling') else 'actual SHAKE prefix')
         record=dict(schema_version=1,experiment_id=experiment,experiment_definition_hash=sha(params),git_commit=git,
             source_hashes={str(x.relative_to(ROOT)):hashlib.sha256(x.read_bytes()).hexdigest() for x in CORE_FILES},
-            research_source_hashes={str(x.relative_to(ROOT)).replace('\\','/'):hashlib.sha256(x.read_bytes()).hexdigest() for x in (ROOT/'research/phase2').iterdir() if x.is_file()},
+            research_source_hashes={str(x.relative_to(ROOT)).replace('\\','/'):hashlib.sha256(x.read_bytes()).hexdigest() for x in (ROOT/self.context.get('source_dir','research/phase2')).iterdir() if x.is_file()},
             spec_hash=self.bind['spec_hash'],attack_model=model,schedule_model=schedule,
             round_start=0,round_count=params.get('rounds') if isinstance(params.get('rounds'),int) else None,round_counts=params.get('rounds') if isinstance(params.get('rounds'),list) else None,input_rule=self.bind['input_rule'],dataset_partition=params.get('partition','deterministic'),
             requested=params.get('n'),executed=data.get('executed'),completed_chunks=[tid],oracle_queries=data.get('oracle_queries',0),
             verification_queries=data.get('verification_queries',0),memory_usage='bounded workers; process measurements recorded by experiment when available',
             elapsed_seconds=elapsed,budget_seconds=self.budget,execution_status='completed',scientific_outcome=data.get('scientific_outcome',data.get('outcome','measured')),limitation=data.get('limitation'),data=data)
+        record.update(self.context.get('record',{}))
+        record.update(data.get('record_metadata',{}))
         write_json(p,record)
         self.checkpoint['completed_chunks'][tid]=dict(path=str(p.relative_to(self.out)),sha256=hashlib.sha256(p.read_bytes()).hexdigest())
         self.save()
