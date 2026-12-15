@@ -38,3 +38,6 @@
 
 추가 이식성 수정: 연구용 `carry_bound.c`의 연속된 for/if 블록 종료와 memcpy를 Clang이 misleading-indentation 오류로 거부했다.
 반복문마다 중괄호를 명시했다. 계산·분포·코어 변경은 없으며 전체 Clang 빌드와 결정적 smoke로 검산한다.
+
+추가 Windows 수정: Git checkout의 CRLF로 변환된 `research/phase2/requirements.txt`를 원시 blob과 비교하던 회귀 검사가 실패했다.
+허용된 텍스트 확장자에.txt를 포함하고, CRLF→LF만 정규화하도록 검사 함수를 분리했다. gzip 등 바이너리와 실제 내용 변조는 계속 거부하는 회귀 검사를 추가했다.
