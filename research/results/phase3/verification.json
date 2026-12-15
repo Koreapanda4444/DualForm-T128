@@ -17,10 +17,23 @@
   "standard_run": {
     "experiments": 17,
     "chunks": 475,
-    "elapsed_seconds": 263.83224729,
-    "scope": "integration run before source commit; exact hash binding retained"
+    "elapsed_seconds": 262.7280843339995,
+    "source_commit": "53bd481adda41d8481815ba7920922bede4f67a5",
+    "working_tree": "clean"
   },
   "preserved_core_hash": "cc9004a4733fd01b5c87e67f6df04a97f841746f8c5e7fdfafdd9a3aeb42799a",
   "signature_preprocessing": "shared anchor value ensures48 S-box table reads in final implementation",
-  "clean_checkout": "final source-checkout result recorded after this source commit"
+  "clean_checkout": {
+    "source_commit": "53bd481adda41d8481815ba7920922bede4f67a5",
+    "status": "completed",
+    "release_ctest": "27/27",
+    "prefix_comparisons": 25600,
+    "smoke": "passed",
+    "working_tree_at_standard_start": "clean"
+  },
+  "production_library_research_symbols": "none",
+  "portable_followup_fixes": [
+    "a6512d283907e2fa210b5dd3b0073f1f8aa1dc6e: carry loop braces only",
+    "dad89ae968da06a14d07ac8e7159ac9f6b67cda0: text-baseline CRLF handling only"
+  ]
 }

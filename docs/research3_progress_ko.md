@@ -26,7 +26,7 @@
 | 78 | test: evaluate higher-order structural explanations | 분석·검증 완료 | bf4a2473dd6563c0748b55a12977b16a0d3bacfc | 2048 cubes/32768 plaintexts replayed at q3/q4; exact carry/S-XOR conditions matched;108 q3 whole-zero,0 q4 | push 후 해당 SHA CI 확인 |
 | 79 | docs: quantify attack costs and full-round evidence | 분석·검증 완료 | 8f13de6ec4396f568928e9d68d30b049de6c1be8 | oracle/verification/model costs separated; collision-corrected480-pair q6 test bound and full24 evidence/limits documented | push 후 해당 SHA CI 확인 |
 | 80 | test: independently verify third-stage findings and artifacts | 분석·검증 완료 | 53bd481adda41d8481815ba7920922bede4f67a5 | 17 experiments/475 chunks;16777216 independent count replays;Release27/27,ASan+UBSan26/26,prefix/configuration checks passed | push 후 해당 SHA CI 확인 |
-| 81 | docs: publish third-stage cryptanalysis results | 대기 | — | — | — |
+| 81 | docs: publish third-stage cryptanalysis results | 분석·검증 완료 | 현재 제목의 Git 이력 | clean committed source:17 experiments/475 chunks/262.728s; all counts reproduced; full report, proofs, manifests and limitations published | push 후 해당 SHA CI 확인 |
 | 82 | docs: finalize research status and repository documentation | 대기 | — | — | — |
 
 추가 수정: macOS의 기존 `research_budget` 검사가0.15초 안에 import/manifest와 실험 시작이 끝난다고 가정하여 실패했다(49580167360).
