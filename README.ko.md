@@ -4,7 +4,7 @@
 
 ## 소개
 
-DualForm-T128은 128비트 블록, 256비트 키, 128비트 공개 tweak를 사용하는 24라운드 tweakable 블록 암호의 C11 연구 구현입니다. [국문 명세](docs/spec_ko.md)가 규범 사양이며 1·2차 연구는 완료됐습니다.
+DualForm-T128은 128비트 블록, 256비트 키, 128비트 공개 tweak를 사용하는 24라운드 tweakable 블록 암호의 C11 연구 구현입니다. [국문 명세](docs/spec_ko.md)가 규범 사양이며 1·2·3차 연구는 완료됐습니다.
 
 비트 길이는 안전성 등급이 아닙니다. 축소 라운드 결과는 24라운드 안전성 증명이나 실제 기밀 보호 용도의 승인이 아닙니다. 인증과 운용모드는 이 블록 API의 범위에 포함하지 않습니다.
 
@@ -20,12 +20,15 @@ SHAKE256과 소거는 OpenSSL을 사용합니다. 연구 진입점과 실패 주
 
 | 연구 | 확인한 결과 |
 | --- | --- |
-| 1차 | 독립 구현 검증, 2라운드 SK0·SK1 복구, 4라운드 통계 구별자. 유한 기준 실험의 고정 차분 1,572,864쌍과 related-tweak 655,360쌍. |
-| 2차 | 실제 스케줄 1,024개 fixture에서 비적응 선택평문 16회로 prefix 서브키 3개 복구, 명시한 균등 평문 분포에서 4라운드 비트 반전 확률 `32751/32768` 증명, 별도 검증·보류 표본에서 5라운드 차분 구별자 2개 확인. |
+| 1차 | 독립 C/Python 구현 검증, 2라운드 SK0·SK1 복구, 유한 표본의 4라운드 통계 구별자. |
+| 2차 | 실제 스케줄 1,024조합에서 비적응 CPA 16회로 prefix 서브키 3개 복구. 정확한 4라운드 비트 반전 확률 `32751/32768`, 독립 확인한 5라운드 단일 비트 구별자 2개. |
+| 3차 | 새 실제 스케줄 1,024조합의 3질의 복구, 정확한 니블 branch number 4, G의 정확한 4차원 선형 성분 공간, 확률 경계 `[3/8,49155/131072]`의 키 독립 6라운드 다중 비트 구별자. |
 
-5라운드 보류 표본의 키 16개 반전율은 약 54.28~54.93%였습니다. 등록한 3라운드 cube 관측도 새 입력에서 재현했으며 보편적인 integral 성질로 주장하지 않습니다. 이 결과는 서브키 복구 또는 구별자이며 마스터키 복구·전라운드 공격이 아닙니다.
+6라운드 관측의 입력 차분은 `(2^27,0)`, 출력 마스크는 `(0xffffffff00000000,0x00000000ffffffff)`입니다. 별도로 동결한 새 16키·8,388,608쌍 보류에서 확인했습니다. 명시한 표본·이상 순열 모델에서는 480쌍/960블록 질의로 오탐과 미탐 확률의 합을 0.05 아래로 제한하는 검정을 구성할 수 있습니다. 이 값은 대규모 보류 실행과 구분한 데이터 비용 경계입니다.
 
-2차 standard 실행은 약 198초에 유한 실험 13개·chunk 789개를 완료했고 제한된 solver 20질의를 포함했습니다. 3라운드 4질의의 SAT witness는 독립 재생했고 4라운드는 timeout, 더 긴 라운드는 메모리 제한에 도달했습니다. 미결 탐색은 그대로 보존했습니다. [전체 보고서](docs/research2_report_ko.md), [증명](docs/research2_proofs_ko.md), [비용 분석](docs/research2_costs_ko.md)에 원시 계수·분수·witness·비용을 연결했고 압축 자료에 [실행 당시 식별자](research/results/phase2/standard-run.json.manifest.json)를 보존했습니다.
+3라운드 복구는 외부 평문·암호문 3쌍으로 SK0~2를 복원하며 실제 스케줄 조합마다 별도 4평문으로 검증했습니다. 마스터키 복구는 아닙니다. 구조적으로 축소한 4·5라운드 모델은 각각 4개 질의에서 120초 timeout을 기록했습니다. 65,536개 스케줄 점검과 새 cube 2,048개도 정확한 조건과 관측 계수를 함께 보존했습니다.
+
+최종 연구 판단은 **설계 재검토 근거 확인**입니다. G의 정확한 선형 성분이 낮은 데이터 비용의 6라운드 관계로 이어졌습니다. 기존 24라운드 코어는 유지했으며 전체 24라운드 공격이나 보안 하한은 확보하지 못했습니다. [3차 보고서](docs/research3_report_ko.md), [증명](docs/research3_proofs_ko.md), [비용](research/results/phase3/costs.json), [전체 실행 manifest](research/results/phase3/standard-run.json.manifest.json)를 참조하십시오. 기존 [2차 결과](docs/research2_report_ko.md)와 [실행 식별자](research/results/phase2/standard-run.json.manifest.json)는 보존했습니다.
 
 ## 빌드 및 사용
 
@@ -58,10 +61,11 @@ python -m pip install -r research/phase2/requirements.txt
 cmake -S . -B build-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON
 cmake --build build-research --config Release --parallel 4
 ctest --test-dir build-research -C Release --output-on-failure
-cmake --build build-research --config Release --target research2-smoke
+cmake --build build-research --config Release --target research2-smoke research3-smoke
+python research/phase3/run.py --build-dir build-research --config Release --profile standard --budget-seconds 14400 --output build-research/research3
 ```
 
-Z3는 버전을 고정한 선택 연구 의존성입니다. [보고서](docs/research2_report_ko.md)에 standard 실행 명령과 정확한 입력 조건을 기록했습니다. 중단 시 완료 chunk를 보존하며 코어·실험 정의·입력 식별자가 다르면 resume를 거부합니다. 새 결과는 지정한 build 디렉터리 아래에 생성합니다.
+등록한 구조 모델은 버전을 고정한 Z3 연구 의존성을 사용하며 공개 라이브러리에는 필요하지 않습니다. [3차 보고서](docs/research3_report_ko.md)에 실행 명령·입력·한도를 기록했습니다. 중단 시 완료 chunk를 보존하며 코어·실험 정의·입력 식별자가 다르면 resume를 거부합니다. 새 결과는 지정한 build 디렉터리 아래에 생성합니다.
 
 ## 검증
 
@@ -75,11 +79,12 @@ cmake --build build-sanitize --parallel 4
 ctest --test-dir build-sanitize --output-on-failure
 ```
 
-[CI](https://github.com/Koreapanda4444/DualForm-T128/actions)는 Linux GCC/Clang·Windows MSVC x64·macOS AppleClang과 기본 누수 검사를 유지한 Linux sanitizer를 다룹니다. 로컬 LeakSanitizer의 프로세스 검사 제한은 ASan·UBSan 결과와 구분해 기록했습니다. 연구 회귀는 checkpoint 무결성·정확 분수·C/Python worker 일치·저장된 관측을 검사하며 장시간 공격 캠페인을 기본 빌드에 넣지 않습니다.
+[CI](https://github.com/Koreapanda4444/DualForm-T128/actions)는 Linux GCC/Clang·Windows MSVC x64·macOS AppleClang과 기본 누수 검사를 유지한 Linux sanitizer를 다룹니다. 로컬 LeakSanitizer의 프로세스 검사 제한은 ASan·UBSan 결과와 구분해 기록했습니다. 연구 회귀는 checkpoint 무결성·정확 경계·질의 signature·C/Python worker·저장 자료 무결성을 검사합니다. CI에는 짧고 결정적인 3차 smoke를 넣었으며 대규모 보류나 통계 유의성을 gate로 삼지 않습니다.
 
 ## 문서
 
 - [규범 명세](docs/spec_ko.md) · [API·설치](docs/api_ko.md)
+- [3차 보고서](docs/research3_report_ko.md) · [구조 증명](docs/research3_proofs_ko.md) · [완료 기록](docs/research3_progress_ko.md)
 - [1차 분석](docs/security_ko.md) · [2차 보고서](docs/research2_report_ko.md)
 - [증명](docs/research2_proofs_ko.md) · [공격 비용](docs/research2_costs_ko.md) · [실제 스케줄](docs/research2_schedule_ko.md)
 - [구현 검증](docs/validation_ko.md) · [실측](docs/benchmark_ko.md) · [연구 완료 기록](docs/research2_progress_ko.md)

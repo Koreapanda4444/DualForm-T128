@@ -1,0 +1,1219 @@
+{
+  "as_of_date": "2026-12-16",
+  "timezone": "Asia/Seoul",
+  "execution": "all planned research datasets complete; final documentation commit follows this snapshot",
+  "ci_history": [
+    {
+      "step": 81,
+      "sha": "438a4c5237462a4e6b401274038e80609c32a432",
+      "run_id": 49591214292,
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49591214292",
+      "jobs": [
+        {
+          "id": 152708825565,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152708825615,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152708825652,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152708825695,
+          "name": "portable (macos-latest, clang)",
+          "status": "queued",
+          "conclusion": null,
+          "failed_steps": []
+        },
+        {
+          "id": 152708825957,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": "fix-windows",
+      "sha": "dad89ae968da06a14d07ac8e7159ac9f6b67cda0",
+      "run_id": 49590739370,
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49590739370",
+      "jobs": [
+        {
+          "id": 152707122143,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152707122512,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152707122664,
+          "name": "portable (macos-latest, clang)",
+          "status": "queued",
+          "conclusion": null,
+          "failed_steps": []
+        },
+        {
+          "id": 152707122836,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152707122865,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": "fix-clang",
+      "sha": "a6512d283907e2fa210b5dd3b0073f1f8aa1dc6e",
+      "run_id": 49590348894,
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49590348894",
+      "jobs": [
+        {
+          "id": 152705686845,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152705687425,
+          "name": "portable (macos-latest, clang)",
+          "status": "queued",
+          "conclusion": null,
+          "failed_steps": []
+        },
+        {
+          "id": 152705687751,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152705687794,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run ctest --test-dir build -C Release --output-on-failure"
+          ]
+        },
+        {
+          "id": 152705688082,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 80,
+      "sha": "53bd481adda41d8481815ba7920922bede4f67a5",
+      "run_id": 49589524372,
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49589524372",
+      "jobs": [
+        {
+          "id": 152702721631,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152702722351,
+          "name": "portable (macos-latest, clang)",
+          "status": "queued",
+          "conclusion": null,
+          "failed_steps": []
+        },
+        {
+          "id": 152702722491,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run cmake --build build --config Release --parallel 4"
+          ]
+        },
+        {
+          "id": 152702722781,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152702722986,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run ctest --test-dir build -C Release --output-on-failure"
+          ]
+        }
+      ]
+    },
+    {
+      "step": 79,
+      "sha": "8f13de6ec4396f568928e9d68d30b049de6c1be8",
+      "run_id": 49587118581,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49587118581",
+      "jobs": [
+        {
+          "id": 152694005474,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152694005957,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run cmake --build build --config Release --parallel 4"
+          ]
+        },
+        {
+          "id": 152694006086,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152694006275,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152694006414,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 78,
+      "sha": "bf4a2473dd6563c0748b55a12977b16a0d3bacfc",
+      "run_id": 49586732292,
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49586732292",
+      "jobs": [
+        {
+          "id": 152692632140,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152692632766,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152692632774,
+          "name": "portable (macos-latest, clang)",
+          "status": "in_progress",
+          "conclusion": null,
+          "failed_steps": []
+        },
+        {
+          "id": 152692632873,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run cmake --build build --config Release --parallel 4"
+          ]
+        },
+        {
+          "id": 152692632951,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 77,
+      "sha": "a0b8254e026ca233c3dd6064779dee46819c9fc6",
+      "run_id": 49586250789,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49586250789",
+      "jobs": [
+        {
+          "id": 152690906931,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152690907369,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run cmake --build build --config Release --parallel 4"
+          ]
+        },
+        {
+          "id": 152690907444,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152690907599,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152690907782,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 76,
+      "sha": "f3dbcf2b670ce3043517fd1394923078d89cdf43",
+      "run_id": 49585984142,
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49585984142",
+      "jobs": [
+        {
+          "id": 152689953768,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152689954380,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run cmake --build build --config Release --parallel 4"
+          ]
+        },
+        {
+          "id": 152689954495,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152689954646,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152689955003,
+          "name": "portable (macos-latest, clang)",
+          "status": "queued",
+          "conclusion": null,
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 75,
+      "sha": "3c79898e13ea729bd5f220b972a5d65d3a96fbc9",
+      "run_id": 49585911795,
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49585911795",
+      "jobs": [
+        {
+          "id": 152689684704,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152689685343,
+          "name": "portable (macos-latest, clang)",
+          "status": "queued",
+          "conclusion": null,
+          "failed_steps": []
+        },
+        {
+          "id": 152689685357,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152689685468,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run cmake --build build --config Release --parallel 4"
+          ]
+        },
+        {
+          "id": 152689685670,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 74,
+      "sha": "7496d15d152857f4117787c6341386ef34552ed9",
+      "run_id": 49584443460,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49584443460",
+      "jobs": [
+        {
+          "id": 152684426367,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run cmake --build build --config Release --parallel 4"
+          ]
+        },
+        {
+          "id": 152684427122,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152684427356,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152684427360,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152684428051,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 73,
+      "sha": "281300d545a429bd59d31057d2c1aed2444952b0",
+      "run_id": 49584150876,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49584150876",
+      "jobs": [
+        {
+          "id": 152683379394,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152683379976,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152683380127,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "failed_steps": []
+        },
+        {
+          "id": 152683380192,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152683380304,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run cmake --build build --config Release --parallel 4"
+          ]
+        }
+      ]
+    },
+    {
+      "step": 72,
+      "sha": "524e7ec5758fef4152250e3d0c9628a0304ef137",
+      "run_id": 49583994586,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49583994586",
+      "jobs": [
+        {
+          "id": 152682806408,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152682807173,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run cmake --build build --config Release --parallel 4"
+          ]
+        },
+        {
+          "id": 152682807185,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152682807314,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152682807365,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": "fix-budget",
+      "sha": "ac60e6ee558184e3c7d3fd6bbedda1edd19d82eb",
+      "run_id": 49582988574,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49582988574",
+      "jobs": [
+        {
+          "id": 152679254816,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152679255323,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152679255361,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152679255398,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152679255794,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 71,
+      "sha": "b44ca6bbcd1ee7366a93869c17de933675140a50",
+      "run_id": 49582877355,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49582877355",
+      "jobs": [
+        {
+          "id": 152678841008,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152678841376,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "failed_steps": []
+        },
+        {
+          "id": 152678841600,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152678841783,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152678841912,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 70,
+      "sha": "a8848ece83ec38fed2d9433ec9390250ce9a990d",
+      "run_id": 49582162595,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49582162595",
+      "jobs": [
+        {
+          "id": 152676249326,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152676249828,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152676249902,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152676249942,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152676250225,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 69,
+      "sha": "baa614971f1a25bbacde747029e08246eab5bb8a",
+      "run_id": 49581733448,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49581733448",
+      "jobs": [
+        {
+          "id": 152674703951,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152674704359,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "failed_steps": []
+        },
+        {
+          "id": 152674704850,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152674704888,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152674704924,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 68,
+      "sha": "2d677f9298e704fe07768f0d619543f156f99d91",
+      "run_id": 49581400112,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49581400112",
+      "jobs": [
+        {
+          "id": 152673504116,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152673504703,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152673504984,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152673504998,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152673505022,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 67,
+      "sha": "080c88993b53a58c484e0b53076718a6cbf89179",
+      "run_id": 49580929747,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49580929747",
+      "jobs": [
+        {
+          "id": 152671805727,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152671806524,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152671806541,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "failed_steps": []
+        },
+        {
+          "id": 152671806543,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152671806609,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 66,
+      "sha": "fc40af211abd3f9b2065ca6e5fc1b8e37d9b4288",
+      "run_id": 49580777936,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49580777936",
+      "jobs": [
+        {
+          "id": 152671252141,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152671252679,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152671252719,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152671252770,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152671252785,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 65,
+      "sha": "8d8589622ea32a6b6ae4ee32f9a0c57805181cba",
+      "run_id": 49580454640,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49580454640",
+      "jobs": [
+        {
+          "id": 152670081116,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152670081447,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "failed_steps": []
+        },
+        {
+          "id": 152670081633,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152670081719,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152670081842,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 64,
+      "sha": "4b3fa16d9fe4bf6170fb5c73d70bd19d9ab24108",
+      "run_id": 49580167360,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49580167360",
+      "jobs": [
+        {
+          "id": 152669043258,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152669044194,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152669044352,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152669044379,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_steps": [
+            "Run ctest --test-dir build -C Release --output-on-failure"
+          ]
+        },
+        {
+          "id": 152669044638,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 63,
+      "sha": "034aeb69ff80cb8b9291b5ea8a1fa13ed6ef3bb2",
+      "run_id": 49579764711,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49579764711",
+      "jobs": [
+        {
+          "id": 152667606441,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152667606772,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "failed_steps": []
+        },
+        {
+          "id": 152667607053,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152667607119,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152667607347,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 62,
+      "sha": "d73b75e7e689ebacf381d636b6fe4977d61c04d5",
+      "run_id": 49579543177,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49579543177",
+      "jobs": [
+        {
+          "id": 152666813659,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152666814458,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152666814554,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152666814689,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152666814696,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 61,
+      "sha": "af87b48f3bec1d00c088bac424ee39f3fd0f2fae",
+      "run_id": 49579417071,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49579417071",
+      "jobs": [
+        {
+          "id": 152666372172,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152666372635,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152666372713,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152666372738,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152666372937,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 60,
+      "sha": "38867d8e173a4ee22ab65a6494cac603fe287019",
+      "run_id": 49579126625,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49579126625",
+      "jobs": [
+        {
+          "id": 152665319767,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152665320268,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152665320317,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152665320347,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152665320397,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    },
+    {
+      "step": 59,
+      "sha": "25b4a2587d55eb5d243399bf5d181f7677104a8d",
+      "run_id": 49579001571,
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Koreapanda4444/DualForm-T128/actions/runs/49579001571",
+      "jobs": [
+        {
+          "id": 152664875403,
+          "name": "sanitize",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152664875979,
+          "name": "portable (macos-latest, clang)",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "failed_steps": []
+        },
+        {
+          "id": 152664876030,
+          "name": "portable (ubuntu-latest, clang)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152664876091,
+          "name": "portable (windows-latest, cl)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        },
+        {
+          "id": 152664876178,
+          "name": "portable (ubuntu-latest, gcc)",
+          "status": "completed",
+          "conclusion": "success",
+          "failed_steps": []
+        }
+      ]
+    }
+  ],
+  "additional_fixes": [
+    {
+      "step": "fix-budget",
+      "sha": "ac60e6ee558184e3c7d3fd6bbedda1edd19d82eb",
+      "check": "zero/short wall budgets and sample-aware signal interruption passed"
+    },
+    {
+      "step": "fix-clang",
+      "sha": "a6512d283907e2fa210b5dd3b0073f1f8aa1dc6e",
+      "check": "GCC rebuild and deterministic carry-bound/phase3 smoke passed; remote Clang verification follows"
+    },
+    {
+      "step": "fix-windows",
+      "sha": "dad89ae968da06a14d07ac8e7159ac9f6b67cda0",
+      "check": "CRLF text/binary corruption regression and phase3 smoke passed"
+    }
+  ],
+  "final_ci_lookup": "https://github.com/Koreapanda4444/DualForm-T128/actions?query=branch%3Amain"
+}

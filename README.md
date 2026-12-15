@@ -4,7 +4,7 @@
 
 ## Overview
 
-DualForm-T128 is a C11 research implementation of a 24-round tweakable block cipher with 128-bit blocks, a 256-bit key and a 128-bit public tweak. The [Korean specification](docs/spec_ko.md) is normative. The first and second research phases are complete.
+DualForm-T128 is a C11 research implementation of a 24-round tweakable block cipher with 128-bit blocks, a 256-bit key and a 128-bit public tweak. The [Korean specification](docs/spec_ko.md) is normative. The first, second and third research phases are complete.
 
 Bit sizes are not a security rating. Reduced-round results do not establish 24-round security or approval for protecting real secrets. Authentication and encryption modes are outside this block API.
 
@@ -20,12 +20,15 @@ OpenSSL supplies SHAKE256 and cleansing. Research entrypoints and failure-inject
 
 | Phase | Verified results |
 | --- | --- |
-| First | Independent implementation checks, two-round SK0/SK1 recovery and a four-round statistical distinguisher; 1,572,864 fixed-difference pairs and 655,360 related-tweak pairs in the bounded baseline. |
-| Second | Recovery of three prefix subkeys with 16 nonadaptive chosen-plaintext queries on 1,024 actual-schedule fixtures; proof of four-round bit-flip probability `32751/32768` under the stated uniform-plaintext distribution; two five-round differential distinguishers confirmed on separate validation and holdout datasets. |
+| First | Independent C/Python implementation checks, two-round SK0/SK1 recovery and a bounded four-round statistical distinguisher. |
+| Second | Three prefix subkeys recovered with 16 nonadaptive CPA queries on 1,024 actual schedules; exact four-round bit-flip probability `32751/32768`; two independently confirmed five-round single-bit distinguishers. |
+| Third | Three-query recovery on 1,024 new schedules; exact nibble branch number 4; a four-dimensional exact G linear-component space; a key-independent six-round multi-bit distinguisher with certified flip probability in `[3/8,49155/131072]`. |
 
-Five-round holdout rates were approximately 54.28–54.93% across 16 keys. A registered three-round cube observation was reproduced on new inputs, without claiming a universal integral property. These findings are subkey recovery or distinguishers, not master-key recovery or full-round attacks.
+The six-round observation uses input difference `(2^27,0)` and output masks `(0xffffffff00000000,0x00000000ffffffff)`. A separately frozen holdout of 16 keys and 8,388,608 pairs confirmed it. Under the stated sampling and ideal-permutation model, 480 pairs/960 block queries suffice for a test with total false-positive plus false-negative probability below 0.05; this is a derived data bound, separate from the large holdout execution.
 
-The standard second-phase run completed 13 finite experiments and 789 chunks in about 198 seconds, including 20 bounded solver queries. Four three-round queries yielded independently replayed SAT witnesses; four-round queries timed out and longer queries reached memory limits. Unresolved searches are retained as such. Raw counts, fractions, witnesses and costs are linked from the [full report](docs/research2_report_ko.md), [proofs](docs/research2_proofs_ko.md) and [cost analysis](docs/research2_costs_ko.md). Compressed artifacts retain their [execution bindings](research/results/phase2/standard-run.json.manifest.json).
+Three-round recovery requires three external plaintext/ciphertext pairs and reconstructs SK0–2, with four separate verification plaintexts per actual-schedule fixture. This does not recover the master key. Structurally reduced four- and five-round searches each retained four 120-second timeouts. The 65,536-context schedule checks and 2,048 fresh cubes are preserved with their exact conditions and observed counts.
+
+The final research decision identifies concrete grounds to reconsider the nonlinear design: exact G components support a low-data six-round relation. The original 24-round core is preserved. No full 24-round attack or security bound was established. See the [third-phase report](docs/research3_report_ko.md), [proofs](docs/research3_proofs_ko.md), [costs](research/results/phase3/costs.json) and [complete execution manifest](research/results/phase3/standard-run.json.manifest.json). Earlier [second-phase findings](docs/research2_report_ko.md) and their [execution binding](research/results/phase2/standard-run.json.manifest.json) remain unchanged.
 
 ## Build and usage
 
@@ -58,10 +61,11 @@ python -m pip install -r research/phase2/requirements.txt
 cmake -S . -B build-research -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=ON -DCRYPTO_BUILD_BENCHMARKS=ON
 cmake --build build-research --config Release --parallel 4
 ctest --test-dir build-research -C Release --output-on-failure
-cmake --build build-research --config Release --target research2-smoke
+cmake --build build-research --config Release --target research2-smoke research3-smoke
+python research/phase3/run.py --build-dir build-research --config Release --profile standard --budget-seconds 14400 --output build-research/research3
 ```
 
-Z3 is an optional pinned research dependency. The [report](docs/research2_report_ko.md) records the standard-run command and exact inputs. Interrupted research retains completed chunks; resume rejects incompatible core/definition/input bindings. Generated results stay under the selected build directory.
+The registered structural models require the pinned Z3 research dependency; the public library does not. The [third-phase report](docs/research3_report_ko.md) records exact commands, inputs and limits. Interrupted research retains completed chunks; resume rejects incompatible core/definition/input bindings. Generated results stay under the selected build directory.
 
 ## Verification
 
@@ -75,11 +79,12 @@ cmake --build build-sanitize --parallel 4
 ctest --test-dir build-sanitize --output-on-failure
 ```
 
-[CI](https://github.com/Koreapanda4444/DualForm-T128/actions) covers Linux GCC/Clang, Windows MSVC x64, macOS AppleClang and Linux sanitizers with default leak detection. Local LeakSanitizer process-inspection restrictions are recorded separately from ASan/UBSan results. Research regressions check checkpoint integrity, exact fractions, C/Python worker agreement and archived findings; no long attack campaign is a default build step.
+[CI](https://github.com/Koreapanda4444/DualForm-T128/actions) covers Linux GCC/Clang, Windows MSVC x64, macOS AppleClang and Linux sanitizers with default leak detection. Local LeakSanitizer process-inspection restrictions are recorded separately from ASan/UBSan results. Research regressions check checkpoint integrity, exact bounds, query signatures, C/Python workers and artifact integrity. CI runs short deterministic third-phase smoke checks; large holdouts and statistical significance are not CI gates.
 
 ## Documentation
 
 - [Specification](docs/spec_ko.md) · [API and installation](docs/api_ko.md)
+- [Third-phase report](docs/research3_report_ko.md) · [Structural proofs](docs/research3_proofs_ko.md) · [Completion record](docs/research3_progress_ko.md)
 - [First-phase findings](docs/security_ko.md) · [Second-phase report](docs/research2_report_ko.md)
 - [Proofs](docs/research2_proofs_ko.md) · [Attack costs](docs/research2_costs_ko.md) · [Actual schedule](docs/research2_schedule_ko.md)
 - [Validation](docs/validation_ko.md) · [Measurements](docs/benchmark_ko.md) · [Research completion record](docs/research2_progress_ko.md)
