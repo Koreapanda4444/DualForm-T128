@@ -22,6 +22,8 @@ def session(out,profile,budget,resume=False,workers=4):
     return Session(out,profile,budget,resume,min(workers,4,os.cpu_count() or 1),binding_override=binding3(profile),context=dict(source_dir='research/phase3',record=dict(attack_model='see explicit data model',schedule_model='see explicit data model',round_start=None)))
 def environment():
     import z3
-    return dict(python=sys.version,platform=platform.platform(),solver=z3.get_version_string(),memory_policy='at most four workers; 512 MiB allocator per solver; OS aggregate hard cap unavailable, conservative worker limits',compiler=subprocess.check_output(['cc','--version'],text=True).splitlines()[0] if os.name!='nt' else 'MSVC selected by CMake',openssl=subprocess.check_output(['openssl','version'],text=True).strip())
+    try:openssl=subprocess.check_output(['openssl','version'],text=True).strip()
+    except (OSError,subprocess.CalledProcessError):openssl='OpenSSL selected by CMake; CLI unavailable'
+    return dict(python=sys.version,platform=platform.platform(),solver=z3.get_version_string(),memory_policy='at most four workers; 512 MiB allocator per solver; OS aggregate hard cap unavailable, conservative worker limits',compiler=subprocess.check_output(['cc','--version'],text=True).splitlines()[0] if os.name!='nt' else 'MSVC selected by CMake',openssl=openssl)
 def save_result(name,data):
     write_json(RESULTS/(name+'.json'),data);return data

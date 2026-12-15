@@ -8,5 +8,5 @@ static int sample3(const char *label,const char *part,uint64_t j,uint64_t i,uint
     df_store64(index,j);df_store32(index+8,0);df_store64(index+12,i);
     df_span spans[]={{domain,(size_t)z+1},{index,20}};return df_shake(spans,2,out,n);
 }
-static void hex(const uint8_t *p,size_t n) {for(size_t i=0;i<n;i++)printf("%02x",p[i]);}
+static inline void hex(const uint8_t *p,size_t n) {for(size_t i=0;i<n;i++)printf("%02x",p[i]);}
 #endif

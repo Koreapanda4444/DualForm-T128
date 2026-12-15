@@ -3,7 +3,9 @@ import itertools
 from support3 import ref
 Q=(0,1,6)
 
-def signature(h,queries):return tuple(ref.S[h^j]^ref.S[h] for j in queries if j)
+def signature(h,queries):
+    anchor=ref.S[h]
+    return tuple(ref.S[h^j]^anchor for j in queries if j)
 def enumerate_signatures():
     pairs=[];triples=[]
     for j in range(1,16):

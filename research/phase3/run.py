@@ -4,10 +4,12 @@ import importlib
 import json
 from pathlib import Path
 import signal
+import subprocess
+import sys
 from support3 import session,BudgetExhausted,write_json,environment
 from contract import check
 HANDLERS={'contract':lambda s,a:s.task('contract',{'partition':'deterministic'},check)}
-for name in ('identities','dependencies','probability','samples','diffusion','propagation','bounds','longer','holdout','parity_bound','reduced_recovery','reduced_search','schedule','cubes'):
+for name in ('identities','dependencies','probability','samples','diffusion','propagation','bounds','longer','holdout','parity_bound','reduced_recovery','reduced_search','schedule','cubes','independent_counts'):
     if Path(__file__).with_name(name+'.py').exists():HANDLERS.update(importlib.import_module(name).HANDLERS)
 def main():
     p=argparse.ArgumentParser();p.add_argument('--build-dir',type=Path,required=True);p.add_argument('--config',default='Release');p.add_argument('--profile',choices=['smoke','standard'],default='standard');p.add_argument('--budget-seconds',type=float);p.add_argument('--output',type=Path);p.add_argument('--resume',type=Path);p.add_argument('--only',nargs='+',choices=list(HANDLERS));p.add_argument('--workers',type=int,default=4);a=p.parse_args()
@@ -19,7 +21,9 @@ def main():
     s=session(out,a.profile,budget,bool(a.resume),a.workers)
     def stop(*_):s.stop=True
     signal.signal(signal.SIGINT,stop);signal.signal(signal.SIGTERM,stop)
-    doc=dict(schema_version=1,binding=s.bind,environment=environment(),execution_status='incomplete',scientific_outcome='per experiment',selected=a.only or list(HANDLERS),experiments={})
+    try:dirty=bool(subprocess.check_output(['git','status','--porcelain'],text=True));git=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+    except (OSError,subprocess.CalledProcessError):dirty=None;git='source-archive'
+    doc=dict(schema_version=1,command=' '.join([sys.executable,*sys.argv]),source_commit_at_execution=git,working_tree_at_execution='dirty; exact source hashes in chunks/binding' if dirty else 'clean' if dirty is False else 'source archive',binding=s.bind,environment=environment(),execution_status='incomplete',scientific_outcome='per experiment',selected=a.only or list(HANDLERS),experiments={})
     try:
         for name in doc['selected']:
             print('running',name,flush=True);doc['experiments'][name]=HANDLERS[name](s,a);s.save();write_json(out/'summary.json',doc)

@@ -48,6 +48,7 @@ class Session:
             elapsed_seconds=elapsed,budget_seconds=self.budget,execution_status='completed',scientific_outcome=data.get('scientific_outcome',data.get('outcome','measured')),limitation=data.get('limitation'),data=data)
         record.update(self.context.get('record',{}))
         record.update(data.get('record_metadata',{}))
+        if self.context:record['parameters']=params
         write_json(p,record)
         self.checkpoint['completed_chunks'][tid]=dict(path=str(p.relative_to(self.out)),sha256=hashlib.sha256(p.read_bytes()).hexdigest())
         self.save()

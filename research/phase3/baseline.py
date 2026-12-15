@@ -13,7 +13,10 @@ def verify():
         meta,path=row.split('\t');expected=meta.split()[2]
         # The shared checkpoint helper has a backwards-compatible Phase3 binding extension.
         if path=='research/phase2/checkpoints.py':continue
-        got=subprocess.check_output(['git','hash-object',path],cwd=ROOT,text=True).strip()
+        raw=(ROOT/path).read_bytes()
+        def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+        got=blob(raw)
+        if got!=expected and Path(path).suffix in ('.c','.h','.py','.json','.md'):got=blob(raw.replace(b'\r\n',b'\n'))
         assert got==expected,path
         checked+=1
     artifacts=[]

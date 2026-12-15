@@ -1,5 +1,6 @@
 {
-  "grade": "exact accounting + separately marked model extrapolation",
+  "grade": "observed",
+  "grade_scope": "measured costs and separate exact accounting/bounds",
   "recovery3": {
     "attack_pairs": 3,
     "block_queries": 3,
@@ -31,7 +32,8 @@
     "max_observed_rate": 0.3771171569824219,
     "holdout_family": 16,
     "modeled_small_test": {
-      "grade": "certified statistical model bound, not executed performance benchmark",
+      "grade": "certified_bound",
+      "grade_scope": "statistical model bound, not an executed performance benchmark",
       "pairs": 480,
       "block_queries": 960,
       "midpoint_threshold": 0.4375114440917969,
