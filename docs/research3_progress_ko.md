@@ -19,8 +19,8 @@
 | 71 | test: validate longer-round candidates on fresh datasets | 분석·검증 완료 | b44ca6bbcd1ee7366a93869c17de933675140a50 | 48x4 discovery cells + 8 fresh validation cells; one q6 candidate frozen; all C witnesses replayed | push 후 해당 SHA CI 확인 |
 | 72 | test: confirm frozen longer-round candidates and costs | 분석·검증 완료 | 524e7ec5758fef4152250e3d0c9628a0304ef137 | 8388608 q6 holdout pairs verified; independent integer DPs certify 3/8 <= p <= 49155/131072 for all fixed subkeys | push 후 해당 SHA CI 확인 |
 | 73 | docs: derive reduced-query three-round recovery | 분석·검증 완료 | 281300d545a429bd59d31057d2c1aed2444952b0 | 15 two-query and 105 three-query sets exhaustively checked;87 unique; all256(h,c) masks cross-checked; Q frozen | push 후 해당 SHA CI 확인 |
-| 74 | test: verify three-round recovery with reduced queries | 분석·검증 완료 | 현재 제목의 Git 이력 | 1024 actual schedules recovered with3 CPA pairs +4 verification each; legacy16-query comparison and corruption rejection passed | push 후 해당 SHA CI 확인 |
-| 75 | feat: assess structurally reduced subkey search models | 대기 | — | — | — |
+| 74 | test: verify three-round recovery with reduced queries | 분석·검증 완료 | 7496d15d152857f4117787c6341386ef34552ed9 | 1024 actual schedules recovered with3 CPA pairs +4 verification each; legacy16-query comparison and corruption rejection passed | push 후 해당 SHA CI 확인 |
+| 75 | feat: assess structurally reduced subkey search models | 분석·검증 완료 | 현재 제목의 Git 이력 | eight 120s reduced q4/q5 searches timed out; all8 real tuples satisfy constraints in separate diagnostics; inverse models verified | push 후 해당 SHA CI 확인 |
 | 76 | docs: analyze conditional key and tweak schedule properties | 대기 | — | — | — |
 | 77 | test: evaluate schedule relations on registered fixtures | 대기 | — | — | — |
 | 78 | test: evaluate higher-order structural explanations | 대기 | — | — | — |
