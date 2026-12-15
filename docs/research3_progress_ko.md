@@ -11,8 +11,8 @@
 | 63 | test: verify normalized differential state identities | 분석·검증 완료 | 034aeb69ff80cb8b9291b5ea8a1fa13ed6ef3bb2 | 32768 C/Python normalized comparisons; changed free subkeys; q5 L=q4 R, 0 mismatches | push 후 해당 SHA CI 확인 |
 | 64 | feat: analyze joint carry and substitution dependencies | 분석·검증 완료 | 4b3fa16d9fe4bf6170fb5c73d70bd19d9ab24108 | 512 carry identities; exact 32751/32768 control; 2x65536 toy states matched independent C | push 후 해당 SHA CI 확인 |
 | 65 | feat: evaluate exact or bounded five-round probabilities | 분석·검증 완료 | 8d8589622ea32a6b6ae4ee32f9a0c57805181cba | four full-width joint BV partial counts executed; witnesses replayed; vacuous certified bounds, exact probabilities unresolved | push 후 해당 SHA CI 확인 |
-| 66 | test: verify five-round explanations on independent samples | 분석·검증 완료 | 현재 제목의 Git 이력 | 8388608 fresh holdout pairs + 2097152 fixed-c pairs; all counts/carry decompositions and 0 C mismatches verified | push 후 해당 SHA CI 확인 |
-| 67 | feat: analyze nibble diffusion and linear mask propagation | 대기 | — | — | — |
+| 66 | test: verify five-round explanations on independent samples | 분석·검증 완료 | fc40af211abd3f9b2065ca6e5fc1b8e37d9b4288 | 8388608 fresh holdout pairs + 2097152 fixed-c pairs; all counts/carry decompositions and 0 C mismatches verified | push 후 해당 SHA CI 확인 |
+| 67 | feat: analyze nibble diffusion and linear mask propagation | 분석·검증 완료 | 현재 제목의 Git 이력 | 480 singleton cases certify nibble branch4; 256 transpose/inverse-transpose matrix and inner-product checks passed | push 후 해당 SHA CI 확인 |
 | 68 | feat: construct exact and relaxed propagation models | 대기 | — | — | — |
 | 69 | feat: evaluate roundwise structural bounds | 대기 | — | — | — |
 | 70 | feat: derive longer-round differential and linear candidates | 대기 | — | — | — |
