@@ -34,5 +34,8 @@
   ],
   "holdout_candidate_hash": "e696d875e66506b5faf852b5ccd321d2e7635b765810d618d6e317bf41c47234",
   "execution_status": "completed",
-  "holdout_execution_status": "not yet run"
+  "holdout_execution_status": "completed",
+  "holdout_grade": "verified_candidate",
+  "holdout_generated_pairs": 8388608,
+  "holdout_oracle_queries": 16777216
 }

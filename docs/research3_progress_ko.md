@@ -17,7 +17,7 @@
 | 69 | feat: evaluate roundwise structural bounds | 분석·검증 완료 | baa614971f1a25bbacde747029e08246eab5bb8a | registered E/G activity and mask ranges solved/replayed; 12 exact compatibility witnesses; weak relaxation bounds only | push 후 해당 SHA CI 확인 |
 | 70 | feat: derive longer-round differential and linear candidates | 분석·검증 완료 | a8848ece83ec38fed2d9433ec9390250ce9a990d | 48 bounded candidates frozen; exact 4-dimensional G linear components checked on 3840 inputs/masks | push 후 해당 SHA CI 확인 |
 | 71 | test: validate longer-round candidates on fresh datasets | 분석·검증 완료 | b44ca6bbcd1ee7366a93869c17de933675140a50 | 48x4 discovery cells + 8 fresh validation cells; one q6 candidate frozen; all C witnesses replayed | push 후 해당 SHA CI 확인 |
-| 72 | test: confirm frozen longer-round candidates and costs | 대기 | — | — | — |
+| 72 | test: confirm frozen longer-round candidates and costs | 분석·검증 완료 | 현재 제목의 Git 이력 | 8388608 q6 holdout pairs verified; independent integer DPs certify 3/8 <= p <= 49155/131072 for all fixed subkeys | push 후 해당 SHA CI 확인 |
 | 73 | docs: derive reduced-query three-round recovery | 대기 | — | — | — |
 | 74 | test: verify three-round recovery with reduced queries | 대기 | — | — | — |
 | 75 | feat: assess structurally reduced subkey search models | 대기 | — | — | — |

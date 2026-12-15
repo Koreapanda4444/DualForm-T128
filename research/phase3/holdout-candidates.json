@@ -1,0 +1,20 @@
+{
+  "candidates": [
+    {
+      "id": "C22",
+      "kind": "differential",
+      "direction": "forward",
+      "start": 0,
+      "q": 6,
+      "input_difference_or_mask": "00000008000000000000000000000000",
+      "output_mask": "00000000ffffffffffffffff00000000",
+      "schedule_model": "actual SHAKE fixed key/tweak",
+      "oracle_model": "external prefix CPA",
+      "provenance": "exact G pullback for q6; q7 additionally contains the E-round mask term and tests its attenuation",
+      "structural_priority": 0,
+      "predicted_sign": null
+    }
+  ],
+  "sha256": "e696d875e66506b5faf852b5ccd321d2e7635b765810d618d6e317bf41c47234",
+  "source": "48x4 discovery +1x8 validation; frozen before holdout"
+}

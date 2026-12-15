@@ -7,7 +7,7 @@ import signal
 from support3 import session,BudgetExhausted,write_json,environment
 from contract import check
 HANDLERS={'contract':lambda s,a:s.task('contract',{'partition':'deterministic'},check)}
-for name in ('identities','dependencies','probability','samples','diffusion','propagation','bounds','longer','reduced_recovery','reduced_search','schedule','cubes'):
+for name in ('identities','dependencies','probability','samples','diffusion','propagation','bounds','longer','holdout','parity_bound','reduced_recovery','reduced_search','schedule','cubes'):
     if Path(__file__).with_name(name+'.py').exists():HANDLERS.update(importlib.import_module(name).HANDLERS)
 def main():
     p=argparse.ArgumentParser();p.add_argument('--build-dir',type=Path,required=True);p.add_argument('--config',default='Release');p.add_argument('--profile',choices=['smoke','standard'],default='standard');p.add_argument('--budget-seconds',type=float);p.add_argument('--output',type=Path);p.add_argument('--resume',type=Path);p.add_argument('--only',nargs='+',choices=list(HANDLERS));p.add_argument('--workers',type=int,default=4);a=p.parse_args()

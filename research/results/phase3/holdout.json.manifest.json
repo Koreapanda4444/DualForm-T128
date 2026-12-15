@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "experiment_id": "holdout",
+  "file": "holdout.json.gz",
+  "encoding": "gzip(mtime=0) of canonical UTF-8 JSON",
+  "sha256": "ed6ca3ecef42dc9d328d6df5ab17be4209c16ccd8445cbae0623b9609bc56183",
+  "uncompressed_sha256": "a4ed224134f8bc3a9de9fbcadd4d127edf10aec93c1fbbe244e7c642599611a2",
+  "bytes": 5181,
+  "uncompressed_bytes": 14459,
+  "binding": {
+    "core_hash": "cc9004a4733fd01b5c87e67f6df04a97f841746f8c5e7fdfafdd9a3aeb42799a",
+    "spec_hash": "e917d3e62422eb26a5634c4b8a7f9abd966f0c789037f321fbef974c8a72f06f",
+    "definition_hash": "4665eab9101d79f156bcf1bef79b80ed8ff9311fb6951cc96f59056ecbb24720",
+    "tools_hash": "6f47aa9157922774487b7cfa4806af6175e5bf87922b95dffa9044455316eccd",
+    "input_rule": "SHAKE256(ASCII(DualForm-T128/research3/)+ASCII(label)+00+LE64(j)+LE32(r)+LE64(i),n)",
+    "profile": "standard"
+  },
+  "reconstruction": "canonical JSON experiment data; integer hits, strata [miss,hit] and joint [N,T] counts; row order follows frozen registration and parameters; rates are derived"
+}
