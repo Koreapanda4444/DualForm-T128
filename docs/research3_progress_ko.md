@@ -1,0 +1,30 @@
+# 3차 진행 기록
+
+기준 `064a4f66a98cc3e3cf848ac1be0d92d0a59ffeae`, 계획59~82. 실행 완료와 과학적 결론을 구분한다. 각 SHA의 원격 CI는 최종 검사에서 수집한다.
+
+| 계획 | 제목 | 실행 | SHA | 검사 | CI |
+| ---: | --- | --- | --- | --- | --- |
+| 59 | docs: define third-stage structural research scope | 분석·검증 완료 | 현재 제목의 Git 이력 | baseline SHA/core hash, 24 stages and preservation records checked | push 후 해당 SHA CI 확인 |
+| 60 | test: verify preserved research baseline and artifacts | 대기 | — | — | — |
+| 61 | feat: register bounded structural experiments | 대기 | — | — | — |
+| 62 | docs: derive normalized five-round differential states | 대기 | — | — | — |
+| 63 | test: verify normalized differential state identities | 대기 | — | — | — |
+| 64 | feat: analyze joint carry and substitution dependencies | 대기 | — | — | — |
+| 65 | feat: evaluate exact or bounded five-round probabilities | 대기 | — | — | — |
+| 66 | test: verify five-round explanations on independent samples | 대기 | — | — | — |
+| 67 | feat: analyze nibble diffusion and linear mask propagation | 대기 | — | — | — |
+| 68 | feat: construct exact and relaxed propagation models | 대기 | — | — | — |
+| 69 | feat: evaluate roundwise structural bounds | 대기 | — | — | — |
+| 70 | feat: derive longer-round differential and linear candidates | 대기 | — | — | — |
+| 71 | test: validate longer-round candidates on fresh datasets | 대기 | — | — | — |
+| 72 | test: confirm frozen longer-round candidates and costs | 대기 | — | — | — |
+| 73 | docs: derive reduced-query three-round recovery | 대기 | — | — | — |
+| 74 | test: verify three-round recovery with reduced queries | 대기 | — | — | — |
+| 75 | feat: assess structurally reduced subkey search models | 대기 | — | — | — |
+| 76 | docs: analyze conditional key and tweak schedule properties | 대기 | — | — | — |
+| 77 | test: evaluate schedule relations on registered fixtures | 대기 | — | — | — |
+| 78 | test: evaluate higher-order structural explanations | 대기 | — | — | — |
+| 79 | docs: quantify attack costs and full-round evidence | 대기 | — | — | — |
+| 80 | test: independently verify third-stage findings and artifacts | 대기 | — | — | — |
+| 81 | docs: publish third-stage cryptanalysis results | 대기 | — | — | — |
+| 82 | docs: finalize research status and repository documentation | 대기 | — | — | — |
