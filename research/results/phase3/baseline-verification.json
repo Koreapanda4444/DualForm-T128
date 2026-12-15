@@ -1,0 +1,26 @@
+{
+  "execution_status": "completed",
+  "scientific_outcome": "preserved_baseline",
+  "grade": "exact",
+  "verified_blobs": 60,
+  "compressed_artifacts": [
+    "chosen-tweak.json.gz",
+    "discovery.json.gz",
+    "integral-extra.json.gz",
+    "integral.json.gz",
+    "standard-run.json.gz"
+  ],
+  "core_hash": "cc9004a4733fd01b5c87e67f6df04a97f841746f8c5e7fdfafdd9a3aeb42799a",
+  "shared_helper_exception": "checkpoints.py: optional binding/source metadata only; original phase2 defaults retained",
+  "ctest": "26/26 passed",
+  "differential": {
+    "contexts": 1024,
+    "subkeys": 24576,
+    "prefixes": 25600,
+    "mismatches": 0
+  },
+  "phase1_smoke": "passed through CTest",
+  "phase2_smoke": "completed, no blocked scopes",
+  "python": "3.12.16",
+  "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+}
