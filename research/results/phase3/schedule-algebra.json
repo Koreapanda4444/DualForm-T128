@@ -1,0 +1,7 @@
+{
+  "executed": 16,
+  "grade": "exact",
+  "scientific_outcome": "direct symbolic schedule expansion agrees with independent reference",
+  "conditional_ideal_statement": "fixed distinct tweaks, conditioned B/preperm, disjoint ideal derived responses yield independent22-word tuples; c affine in SK3 and fixed SK1",
+  "new_chosen_tweak_candidates": 0
+}
