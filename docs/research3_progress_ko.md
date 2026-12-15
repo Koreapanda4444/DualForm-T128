@@ -6,8 +6,8 @@
 | ---: | --- | --- | --- | --- | --- |
 | 59 | docs: define third-stage structural research scope | 분석·검증 완료 | 25b4a2587d55eb5d243399bf5d181f7677104a8d | baseline SHA/core hash, 24 stages and preservation records checked | push 후 해당 SHA CI 확인 |
 | 60 | test: verify preserved research baseline and artifacts | 분석·검증 완료 | 38867d8e173a4ee22ab65a6494cac603fe287019 | Release CTest 26/26; 25600 prefixes; phase1/2 smoke; 5 compressed artifacts verified | push 후 해당 SHA CI 확인 |
-| 61 | feat: register bounded structural experiments | 분석·검증 완료 | 현재 제목의 Git 이력 | phase3 domain, cache/resume/tamper checks and existing checkpoint tests passed | push 후 해당 SHA CI 확인 |
-| 62 | docs: derive normalized five-round differential states | 대기 | — | — | — |
+| 61 | feat: register bounded structural experiments | 분석·검증 완료 | af87b48f3bec1d00c088bac424ee39f3fd0f2fae | phase3 domain, cache/resume/tamper checks and existing checkpoint tests passed | push 후 해당 SHA CI 확인 |
+| 62 | docs: derive normalized five-round differential states | 분석·검증 완료 | 현재 제목의 Git 이력 | inverse-state proof and 32 deterministic Python paired-state checks passed | push 후 해당 SHA CI 확인 |
 | 63 | test: verify normalized differential state identities | 대기 | — | — | — |
 | 64 | feat: analyze joint carry and substitution dependencies | 대기 | — | — | — |
 | 65 | feat: evaluate exact or bounded five-round probabilities | 대기 | — | — | — |
