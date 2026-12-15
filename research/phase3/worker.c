@@ -3,6 +3,7 @@
 #include "research_helpers.h"
 #include "timer.h"
 #include <stdio.h>
+#include <openssl/evp.h>
 #include <stdlib.h>
 #include <string.h>
 static int sample3(const char *label,const char *part,uint64_t j,uint64_t i,uint8_t *out,size_t n) {
@@ -29,6 +30,7 @@ static unsigned classify(uint64_t x,uint64_t y,uint64_t c,uint64_t d,unsigned ib
     *joint=2*nc+(ck^ch);
     return bit32(carry1(x),ib)|2*bit32(carry1(x^d),ib)|4*ck|8*ch;
 }
+static int cmp16(const void *a,const void *b) {return memcmp(a,b,16);}
 static void hex(const uint8_t *p,size_t n) {for(size_t i=0;i<n;i++)printf("%02x",p[i]);}
 static unsigned rot4(unsigned x,unsigned r) {r%=4;return ((x<<r)|(x>>((4-r)%4)))&15u;}
 static unsigned g8(unsigned x) {
@@ -48,7 +50,7 @@ int main(int argc,char **argv) {
     size_t n=(size_t)strtoull(argv[5],NULL,10);int identity=!strcmp(mode,"identity"),free_c=!strcmp(mode,"free");
     if((!identity && !free_c && strcmp(mode,"holdout")) || v>1 || !n || n>524288)return 2;
     const unsigned ibits[]={26,27},obits[]={17,28};uint64_t d=UINT64_C(1)<<ibits[v],hits=0,mismatches=0,c=0,strata[16][2]={{0}},joint_counts[4]={0};uint8_t key[32],tweak[16],p[16],p2[16],out[16],out2[16];
-    dualform_key_ctx *base=NULL;dualform_tweak_ctx *ctx=NULL;double start=df_now();
+    dualform_key_ctx *base=NULL;dualform_tweak_ctx *ctx=NULL;double start=df_now();uint8_t *audit=malloc(n*16);if(!audit)return 3;
     if(!sample3(label,"key",j,0,key,32) || !sample3(label,"tweak",j,0,tweak,16))goto fail;
     if(dualform_key_ctx_create(&base,key,32) || dualform_tweak_ctx_create(&ctx,base,tweak,16))goto fail;
     c=ctx->sk[1]^ctx->sk[3];
@@ -59,6 +61,7 @@ int main(int argc,char **argv) {
     printf("{\"records\":[");
     for(size_t i=0;i<n;i++) {
         if(!sample3(label,"plain",j,((uint64_t)v<<32)|i,p,16))goto fail;
+        memcpy(audit+16*i,p,16);if(!free_c)audit[16*i+ibits[v]/8]&=(uint8_t)~(1u<<(ibits[v]%8));
         uint64_t x,y,l=df_load64(p),r=df_load64(p+8),ds;
         if(free_c) {x=l;y=r;ds=normalized(x,y,c,d);}
         else {
@@ -77,9 +80,11 @@ int main(int argc,char **argv) {
         strata[stratum][hit]++;joint_counts[joint]++;hits+=hit;
         if(i<4)printf("%s{\"x\":\"%016llx\",\"y\":\"%016llx\",\"c\":\"%016llx\",\"ds\":\"%016llx\"}",i?",":"",(unsigned long long)x,(unsigned long long)y,(unsigned long long)c,(unsigned long long)ds);
     }
-    printf("],\"strata\":[");for(unsigned h=0;h<16;h++)printf("%s[%llu,%llu]",h?",":"",(unsigned long long)strata[h][0],(unsigned long long)strata[h][1]);
+    qsort(audit,n,16,cmp16);size_t duplicates=0;for(size_t i=1;i<n;i++)duplicates+=!memcmp(audit+16*(i-1),audit+16*i,16);
+    uint8_t digest[32];unsigned dn=0;if(EVP_Digest(audit,n*16,digest,&dn,EVP_sha256(),NULL)!=1 || dn!=32)goto fail;
+    printf("],\"input_sha256\":\"");hex(digest,32);printf("\",\"duplicates_retained\":%zu,\"strata\":[",duplicates);for(unsigned h=0;h<16;h++)printf("%s[%llu,%llu]",h?",":"",(unsigned long long)strata[h][0],(unsigned long long)strata[h][1]);
     printf("],\"joint_nocarry_carry\":[");for(unsigned h=0;h<4;h++)printf("%s%llu",h?",":"",(unsigned long long)joint_counts[h]);
     printf("],\"executed\":%zu,\"hits\":%llu,\"mismatches\":%llu,\"c\":\"%016llx\",\"key\":\"",n,(unsigned long long)hits,(unsigned long long)mismatches,(unsigned long long)c);hex(key,32);printf("\",\"tweak\":\"");hex(tweak,16);printf("\",\"elapsed_seconds\":%.9f}\n",df_now()-start);
-    dualform_tweak_ctx_free(ctx);dualform_key_ctx_free(base);return mismatches?4:0;
-fail:dualform_tweak_ctx_free(ctx);dualform_key_ctx_free(base);return 3;
+    dualform_tweak_ctx_free(ctx);dualform_key_ctx_free(base);free(audit);return mismatches?4:0;
+fail:dualform_tweak_ctx_free(ctx);dualform_key_ctx_free(base);free(audit);return 3;
 }
