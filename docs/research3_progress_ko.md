@@ -14,8 +14,8 @@
 | 66 | test: verify five-round explanations on independent samples | 분석·검증 완료 | fc40af211abd3f9b2065ca6e5fc1b8e37d9b4288 | 8388608 fresh holdout pairs + 2097152 fixed-c pairs; all counts/carry decompositions and 0 C mismatches verified | push 후 해당 SHA CI 확인 |
 | 67 | feat: analyze nibble diffusion and linear mask propagation | 분석·검증 완료 | 080c88993b53a58c484e0b53076718a6cbf89179 | 480 singleton cases certify nibble branch4; 256 transpose/inverse-transpose matrix and inner-product checks passed | push 후 해당 SHA CI 확인 |
 | 68 | feat: construct exact and relaxed propagation models | 분석·검증 완료 | 2d677f9298e704fe07768f0d619543f156f99d91 | 512 addition-support and 512 signed-Walsh checks; 32 paired/local BV checks; relaxation inclusion documented | push 후 해당 SHA CI 확인 |
-| 69 | feat: evaluate roundwise structural bounds | 분석·검증 완료 | 현재 제목의 Git 이력 | registered E/G activity and mask ranges solved/replayed; 12 exact compatibility witnesses; weak relaxation bounds only | push 후 해당 SHA CI 확인 |
-| 70 | feat: derive longer-round differential and linear candidates | 대기 | — | — | — |
+| 69 | feat: evaluate roundwise structural bounds | 분석·검증 완료 | baa614971f1a25bbacde747029e08246eab5bb8a | registered E/G activity and mask ranges solved/replayed; 12 exact compatibility witnesses; weak relaxation bounds only | push 후 해당 SHA CI 확인 |
+| 70 | feat: derive longer-round differential and linear candidates | 분석·검증 완료 | 현재 제목의 Git 이력 | 48 bounded candidates frozen; exact 4-dimensional G linear components checked on 3840 inputs/masks | push 후 해당 SHA CI 확인 |
 | 71 | test: validate longer-round candidates on fresh datasets | 대기 | — | — | — |
 | 72 | test: confirm frozen longer-round candidates and costs | 대기 | — | — | — |
 | 73 | docs: derive reduced-query three-round recovery | 대기 | — | — | — |
