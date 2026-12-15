@@ -12,13 +12,18 @@ with tempfile.TemporaryDirectory() as tmp:
     subprocess.run([*common,'--budget','0'],check=True)
     doc=json.loads(out.read_text());assert doc['status']=='incomplete' and not doc['experiments']
     subprocess.run([*common,'--budget','.15'],check=True)
-    doc=json.loads(out.read_text());assert doc['status']=='incomplete' and doc['experiments']
-    assert any(e.get('executed',0)>0 for e in doc['experiments'].values())
+    doc=json.loads(out.read_text());assert doc['status']=='incomplete'
+    # Startup/manifest collection may consume this entire wall budget.
+    assert all(0<=e.get('executed',0)<=e.get('requested',e.get('executed',0)) for e in doc['experiments'].values())
     if sys.platform!='win32':
         out.unlink();proc=subprocess.Popen([*common,'--budget','1800'])
-        for _ in range(100):
-            if out.exists():break
+        deadline=time.monotonic()+30
+        while time.monotonic()<deadline:
+            if out.exists() and any(e.get('executed',0)>0 for e in json.loads(out.read_text())['experiments'].values()):break
+            assert proc.poll() is None,'worker exited before recording a sample'
             time.sleep(.01)
+        else:
+            proc.terminate();proc.wait(timeout=30);raise AssertionError('no executed checkpoint within 30 seconds')
         proc.send_signal(signal.SIGTERM);proc.wait(timeout=30)
         doc=json.loads(out.read_text());assert doc['status']=='incomplete'
         assert any(e.get('executed',0)>0 for e in doc['experiments'].values())

@@ -16,7 +16,7 @@
 | 68 | feat: construct exact and relaxed propagation models | 분석·검증 완료 | 2d677f9298e704fe07768f0d619543f156f99d91 | 512 addition-support and 512 signed-Walsh checks; 32 paired/local BV checks; relaxation inclusion documented | push 후 해당 SHA CI 확인 |
 | 69 | feat: evaluate roundwise structural bounds | 분석·검증 완료 | baa614971f1a25bbacde747029e08246eab5bb8a | registered E/G activity and mask ranges solved/replayed; 12 exact compatibility witnesses; weak relaxation bounds only | push 후 해당 SHA CI 확인 |
 | 70 | feat: derive longer-round differential and linear candidates | 분석·검증 완료 | a8848ece83ec38fed2d9433ec9390250ce9a990d | 48 bounded candidates frozen; exact 4-dimensional G linear components checked on 3840 inputs/masks | push 후 해당 SHA CI 확인 |
-| 71 | test: validate longer-round candidates on fresh datasets | 분석·검증 완료 | 현재 제목의 Git 이력 | 48x4 discovery cells + 8 fresh validation cells; one q6 candidate frozen; all C witnesses replayed | push 후 해당 SHA CI 확인 |
+| 71 | test: validate longer-round candidates on fresh datasets | 분석·검증 완료 | b44ca6bbcd1ee7366a93869c17de933675140a50 | 48x4 discovery cells + 8 fresh validation cells; one q6 candidate frozen; all C witnesses replayed | push 후 해당 SHA CI 확인 |
 | 72 | test: confirm frozen longer-round candidates and costs | 대기 | — | — | — |
 | 73 | docs: derive reduced-query three-round recovery | 대기 | — | — | — |
 | 74 | test: verify three-round recovery with reduced queries | 대기 | — | — | — |
@@ -28,3 +28,7 @@
 | 80 | test: independently verify third-stage findings and artifacts | 대기 | — | — | — |
 | 81 | docs: publish third-stage cryptanalysis results | 대기 | — | — | — |
 | 82 | docs: finalize research status and repository documentation | 대기 | — | — | — |
+
+추가 수정: macOS의 기존 `research_budget` 검사가0.15초 안에 import/manifest와 실험 시작이 끝난다고 가정하여 실패했다(49580167360).
+짧은 예산에서0표본은 정당한 incomplete 상태로 검사하고, 별도의 signal 시험은 실제 실행 count가 기록된 checkpoint를 기다린 후 종료하도록 수정했다.
+암호·실험 정의·기존 결과를 변경하지 않았다.
