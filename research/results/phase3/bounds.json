@@ -1,0 +1,2686 @@
+{
+  "schema_version": 1,
+  "binding": {
+    "core_hash": "cc9004a4733fd01b5c87e67f6df04a97f841746f8c5e7fdfafdd9a3aeb42799a",
+    "spec_hash": "e917d3e62422eb26a5634c4b8a7f9abd966f0c789037f321fbef974c8a72f06f",
+    "definition_hash": "4665eab9101d79f156bcf1bef79b80ed8ff9311fb6951cc96f59056ecbb24720",
+    "tools_hash": "ce0426e2d065af349fd70b03084b7da838b6c50566ff231555adf828bea978c4",
+    "input_rule": "SHAKE256(ASCII(DualForm-T128/research3/)+ASCII(label)+00+LE64(j)+LE32(r)+LE64(i),n)",
+    "profile": "standard"
+  },
+  "environment": {
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "solver": "5.4.1",
+    "memory_policy": "at most four workers; 512 MiB allocator per solver; OS aggregate hard cap unavailable, conservative worker limits",
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)"
+  },
+  "execution_status": "completed",
+  "scientific_outcome": "per experiment",
+  "selected": [
+    "bounds"
+  ],
+  "experiments": {
+    "bounds": {
+      "executed": 50,
+      "grade": "certified_bound",
+      "activity": [
+        {
+          "start": 0,
+          "rounds": 2,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 1,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "56faf717552c43de3cc8801721f8a2ec81baaceb4858fa3f22b7578d36ce11a4",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 2,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 0,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "615ce2f1f88e4b256f63102d4ccd4a0777bad43b2f8f5d65708223a31706cbb9",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 4,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 2,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "ff52e30bde669085eb1fa20fc751a2ae78de66fa1b3f0fe89963df6bb1d21203",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 4,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 1,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "f65b5d9665a1fca78d54bb7da8c09efa294f9d15ce413d5207464584aa87c66c",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 6,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 4,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "35726e8b0f0826842622a6c8a6d60d3f05bcfb944bb39b020b6f287eafbba824",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 6,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 1,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "2252f76bddbb808506af3b07e0070f67b3d215db11d46a6d5451003260c5ced4",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 8,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 5,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "cd484eac1e8ac4ea59998126b5058469bb36400cf8cd36062617443204a46acb",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 8,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 2,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "f29cf206936839f0521077483bb21d3b6048e07867713cb5f0701bd082104427",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 12,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 8,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "d7a573f13f7596bbf9d44db0d4915392170b73af21b7697406e3fd5ceaa2b727",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 12,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 3,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "6f5422dd9a9aea50ba7b6f3fa06528da4ceaf01f19db713d9ac920faa062745e",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 16,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 10,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "4f0758480a038b8bb3f809c61fdc3bfafbf1f9a0276d3da552c7a37d07140bd7",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 16,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 4,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "32b227ffa049b8ea81d7bb7f1f8ba2b9a3ab252e2d5b5a3ea7e323c549a12aa0",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 24,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 16,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "32dd39d6d7c66c97ae8da96c0474e54d481290dfd6012b728039b862184befee",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 0,
+          "rounds": 24,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 6,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "a9caa410c7cd50363dabf615ac5612075682ffc3bed8b8373569d6255caa5662",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 2,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 1,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "56faf717552c43de3cc8801721f8a2ec81baaceb4858fa3f22b7578d36ce11a4",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 2,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 0,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "f24a78798d08e93ef9ddcc9003d27acc6c2d85313a5609d7581e28c8e68128a5",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 4,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 2,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "ff52e30bde669085eb1fa20fc751a2ae78de66fa1b3f0fe89963df6bb1d21203",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 4,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 1,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "4f513d7aeada534d60f7d48cc9be83dbc3850fb209df5d06e00cd3c6ae3bbaa8",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 6,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 4,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "35726e8b0f0826842622a6c8a6d60d3f05bcfb944bb39b020b6f287eafbba824",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 6,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 1,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "ab3975399236094f642ef56c0d2f52915fdfa3f3af138575bd4ae7571d39ad00",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 8,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 5,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "cd484eac1e8ac4ea59998126b5058469bb36400cf8cd36062617443204a46acb",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 8,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 2,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "9a61769eb85c1ec7e342300dbf024877f244dd6e3babec64ffae3d0e91c02d86",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 12,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 8,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "d7a573f13f7596bbf9d44db0d4915392170b73af21b7697406e3fd5ceaa2b727",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 12,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 3,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "27605fdd89c6b7aad406e9738c12aea02d512f1b8dd4d5271050d016ed2ee6b0",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 16,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 10,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "4f0758480a038b8bb3f809c61fdc3bfafbf1f9a0276d3da552c7a37d07140bd7",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 16,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 4,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "ceaee1cf0ef2c817dd7dc15bfa964c82693fb4162145c57b7d8573cad4e3f0ee",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 24,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 16,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "32dd39d6d7c66c97ae8da96c0474e54d481290dfd6012b728039b862184befee",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        },
+        {
+          "start": 1,
+          "rounds": 24,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "E-active-word",
+          "lower_bound": 6,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "f408fe7fdeb4d85df36f3ce2f14fa04c6b9d38c40e78b75ed37ccdc657541540",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate"
+        }
+      ],
+      "linear": [
+        {
+          "start": 0,
+          "rounds": 2,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 1,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "e7f9fe35a2171056e0309731f4d3f149dad130973e2ab8765442de028918b340",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate",
+          "E_LAT_G_bijective_support_status": "sat",
+          "relaxed_masks": [
+            [
+              "00a1a00000000000",
+              "003fad5400040200"
+            ],
+            [
+              "0000000000000000",
+              "00a1a00000000000"
+            ],
+            [
+              "00a1a00000000000",
+              "0000000000000000"
+            ]
+          ],
+          "replay_scope": "E LAT entries and Feistel mask constraints checked; G support remains relaxed"
+        },
+        {
+          "start": 0,
+          "rounds": 4,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 2,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "e9dfafd62544a8f4d4abea0f1b78ddebc4f36a05e2ea220aba61255356f325b3",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate",
+          "E_LAT_G_bijective_support_status": "sat",
+          "relaxed_masks": [
+            [
+              "ab0ffc5f1ee27fff",
+              "4f08454afcf9a9ea"
+            ],
+            [
+              "b003000004400000",
+              "ab0ffc5f1ee27fff"
+            ],
+            [
+              "5000000000000000",
+              "b003000004400000"
+            ],
+            [
+              "0000000000000000",
+              "5000000000000000"
+            ],
+            [
+              "5000000000000000",
+              "0000000000000000"
+            ]
+          ],
+          "replay_scope": "E LAT entries and Feistel mask constraints checked; G support remains relaxed"
+        },
+        {
+          "start": 0,
+          "rounds": 6,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 4,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "a28c2900272a287cf535395f7f7e24afd24a5c45f4941dddf55018c1b46dbdb4",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate",
+          "E_LAT_G_bijective_support_status": "sat",
+          "relaxed_masks": [
+            [
+              "56512327ac4b8201",
+              "78fb22b789cff3ce"
+            ],
+            [
+              "4a6de8482cc3d711",
+              "56512327ac4b8201"
+            ],
+            [
+              "fd0fffbffcf3ffff",
+              "4a6de8482cc3d711"
+            ],
+            [
+              "0090030000002000",
+              "fd0fffbffcf3ffff"
+            ],
+            [
+              "0010000000000000",
+              "0090030000002000"
+            ],
+            [
+              "0000000000000000",
+              "0010000000000000"
+            ],
+            [
+              "0010000000000000",
+              "0000000000000000"
+            ]
+          ],
+          "replay_scope": "E LAT entries and Feistel mask constraints checked; G support remains relaxed"
+        },
+        {
+          "start": 0,
+          "rounds": 8,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 5,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "81602686798e280b02919afc56ccb0a3a6a0d488ffb8304d8f128cafa87836f0",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate",
+          "E_LAT_G_bijective_support_status": "sat",
+          "relaxed_masks": [
+            [
+              "1467021edd67ffff",
+              "c7b118872c21d798"
+            ],
+            [
+              "3a66558a96b3ed08",
+              "1467021edd67ffff"
+            ],
+            [
+              "6018040000000000",
+              "3a66558a96b3ed08"
+            ],
+            [
+              "9abd5a8aa9b36d58",
+              "6018040000000000"
+            ],
+            [
+              "7fe7ffffffffffff",
+              "9abd5a8aa9b36d58"
+            ],
+            [
+              "50f000000d000000",
+              "7fe7ffffffffffff"
+            ],
+            [
+              "8000000000000000",
+              "50f000000d000000"
+            ],
+            [
+              "0000000000000000",
+              "8000000000000000"
+            ],
+            [
+              "8000000000000000",
+              "0000000000000000"
+            ]
+          ],
+          "replay_scope": "E LAT entries and Feistel mask constraints checked; G support remains relaxed"
+        },
+        {
+          "start": 0,
+          "rounds": 12,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 8,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "aefb11885223d976a01b3b82a5d469ef4b896ed760fb2c164e61b1d496f1aa0f",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate",
+          "E_LAT_G_bijective_support_status": "sat",
+          "relaxed_masks": [
+            [
+              "23f9a5d6aaa7010c",
+              "2449975d0ff1db9b"
+            ],
+            [
+              "0910a902a07fef24",
+              "23f9a5d6aaa7010c"
+            ],
+            [
+              "44db15e19818e9e0",
+              "0910a902a07fef24"
+            ],
+            [
+              "17a56aea9d701000",
+              "44db15e19818e9e0"
+            ],
+            [
+              "6f20efdfdfe77e1f",
+              "17a56aea9d701000"
+            ],
+            [
+              "f8315a1e87ab538a",
+              "6f20efdfdfe77e1f"
+            ],
+            [
+              "8100110000000000",
+              "f8315a1e87ab538a"
+            ],
+            [
+              "3181111110a553b4",
+              "8100110000000000"
+            ],
+            [
+              "7fffffffffffffff",
+              "3181111110a553b4"
+            ],
+            [
+              "20f0000004000000",
+              "7fffffffffffffff"
+            ],
+            [
+              "8000000000000000",
+              "20f0000004000000"
+            ],
+            [
+              "0000000000000000",
+              "8000000000000000"
+            ],
+            [
+              "8000000000000000",
+              "0000000000000000"
+            ]
+          ],
+          "replay_scope": "E LAT entries and Feistel mask constraints checked; G support remains relaxed"
+        },
+        {
+          "start": 1,
+          "rounds": 2,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 1,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "e7f9fe35a2171056e0309731f4d3f149dad130973e2ab8765442de028918b340",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate",
+          "E_LAT_G_bijective_support_status": "sat",
+          "relaxed_masks": [
+            [
+              "0000000000000000",
+              "0ab8684007e077fe"
+            ],
+            [
+              "0ab8684007e077fe",
+              "0000000000000000"
+            ],
+            [
+              "c15d484f2221744e",
+              "0ab8684007e077fe"
+            ]
+          ],
+          "replay_scope": "E LAT entries and Feistel mask constraints checked; G support remains relaxed"
+        },
+        {
+          "start": 1,
+          "rounds": 4,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 2,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "e9dfafd62544a8f4d4abea0f1b78ddebc4f36a05e2ea220aba61255356f325b3",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate",
+          "E_LAT_G_bijective_support_status": "sat",
+          "relaxed_masks": [
+            [
+              "5246bc0f260634a4",
+              "a824bc1bf2e2e001"
+            ],
+            [
+              "57db43e40d1d1ffe",
+              "5246bc0f260634a4"
+            ],
+            [
+              "9d897ce7602c9249",
+              "57db43e40d1d1ffe"
+            ],
+            [
+              "9863dcfffae2e001",
+              "9d897ce7602c9249"
+            ],
+            [
+              "0001800008000000",
+              "9863dcfffae2e001"
+            ]
+          ],
+          "replay_scope": "E LAT entries and Feistel mask constraints checked; G support remains relaxed"
+        },
+        {
+          "start": 1,
+          "rounds": 6,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 4,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "a28c2900272a287cf535395f7f7e24afd24a5c45f4941dddf55018c1b46dbdb4",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate",
+          "E_LAT_G_bijective_support_status": "sat",
+          "relaxed_masks": [
+            [
+              "788fc0765b1a5e57",
+              "b905fbf55a60c9a2"
+            ],
+            [
+              "46f2040aa59f365d",
+              "788fc0765b1a5e57"
+            ],
+            [
+              "a66126faccd3a21b",
+              "46f2040aa59f365d"
+            ],
+            [
+              "5ada5a07fe26fe00",
+              "a66126faccd3a21b"
+            ],
+            [
+              "53b1a9dfe2d09710",
+              "5ada5a07fe26fe00"
+            ],
+            [
+              "a52525f801d901ff",
+              "53b1a9dfe2d09710"
+            ],
+            [
+              "0000000000000000",
+              "a52525f801d901ff"
+            ]
+          ],
+          "replay_scope": "E LAT entries and Feistel mask constraints checked; G support remains relaxed"
+        },
+        {
+          "start": 1,
+          "rounds": 8,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 5,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "81602686798e280b02919afc56ccb0a3a6a0d488ffb8304d8f128cafa87836f0",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate",
+          "E_LAT_G_bijective_support_status": "sat",
+          "relaxed_masks": [
+            [
+              "473bbc4a0523e969",
+              "a7cbf37efdef3000"
+            ],
+            [
+              "58340c810210cfff",
+              "473bbc4a0523e969"
+            ],
+            [
+              "ba9ee4c289eac0e3",
+              "58340c810210cfff"
+            ],
+            [
+              "a7cd48bffc6f2000",
+              "ba9ee4c289eac0e3"
+            ],
+            [
+              "e4ed4a1f3cdd241a",
+              "a7cd48bffc6f2000"
+            ],
+            [
+              "3833170003d0dfff",
+              "e4ed4a1f3cdd241a"
+            ],
+            [
+              "7e4223fd85225bf5",
+              "3833170003d0dfff"
+            ],
+            [
+              "c7cc08fffc2f2000",
+              "7e4223fd85225bf5"
+            ],
+            [
+              "0000000000000000",
+              "c7cc08fffc2f2000"
+            ]
+          ],
+          "replay_scope": "E LAT entries and Feistel mask constraints checked; G support remains relaxed"
+        },
+        {
+          "start": 1,
+          "rounds": 12,
+          "model": "bijective word-activity relaxation; E/G distinctions only in objective",
+          "objective": "word",
+          "lower_bound": 8,
+          "relaxation_optimal": true,
+          "actual_optimality": "not established",
+          "grade": "certified_bound",
+          "witness_activity_path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "strict_lower_query_result": "unsat",
+          "strict_lower_query_sha256": "aefb11885223d976a01b3b82a5d469ef4b896ed760fb2c164e61b1d496f1aa0f",
+          "proof_checker": "independent 3-state dynamic program; no external solver certificate",
+          "E_LAT_G_bijective_support_status": "sat",
+          "relaxed_masks": [
+            [
+              "c094a8b12f5e9b44",
+              "64206eb02040f683"
+            ],
+            [
+              "1a5f914fdfbf0174",
+              "c094a8b12f5e9b44"
+            ],
+            [
+              "ff7b061fecd392f3",
+              "1a5f914fdfbf0174"
+            ],
+            [
+              "d2086ea00007a60b",
+              "ff7b061fecd392f3"
+            ],
+            [
+              "0084d9e003bc5000",
+              "d2086ea00007a60b"
+            ],
+            [
+              "d531885323bb88ee",
+              "0084d9e003bc5000"
+            ],
+            [
+              "af028014c0008ead",
+              "d531885323bb88ee"
+            ],
+            [
+              "93639e27baa5ab11",
+              "af028014c0008ead"
+            ],
+            [
+              "5390741fde6601e0",
+              "93639e27baa5ab11"
+            ],
+            [
+              "6e53547ffea0f000",
+              "5390741fde6601e0"
+            ],
+            [
+              "acc48be32199ad2f",
+              "6e53547ffea0f000"
+            ],
+            [
+              "91acab80015f0fff",
+              "acc48be32199ad2f"
+            ],
+            [
+              "0000000000000000",
+              "91acab80015f0fff"
+            ]
+          ],
+          "replay_scope": "E LAT entries and Feistel mask constraints checked; G support remains relaxed"
+        }
+      ],
+      "compatibility": [
+        {
+          "candidate": "A",
+          "start": 0,
+          "rounds": 5,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "8ae6debc6fc45e264bc6478cb0f08ce9d58c762f8fcb1c4d8676b2e71ebd29c1",
+          "tweak": "248e126990f458bd53f02a6e8c5212ac",
+          "plain": "9a8cde4846428a57f617edc767c4bfbe",
+          "output_delta": [
+            "0928412947f33182",
+            "e32c159923275305"
+          ]
+        },
+        {
+          "candidate": "A",
+          "start": 0,
+          "rounds": 6,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "8ae6debc6fc45e264bc6478cb0f08ce9d58c762f8fcb1c4d8676b2e71ebd29c1",
+          "tweak": "248e126990f458bd53f02a6e8c5212ac",
+          "plain": "8116d47d59b69d3d4d1141ecc7a04b6f",
+          "output_delta": [
+            "aba54069d5ae92de",
+            "187d04cc67243965"
+          ]
+        },
+        {
+          "candidate": "A",
+          "start": 0,
+          "rounds": 7,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "8ae6debc6fc45e264bc6478cb0f08ce9d58c762f8fcb1c4d8676b2e71ebd29c1",
+          "tweak": "248e126990f458bd53f02a6e8c5212ac",
+          "plain": "92caa04a69e51fc0ea1e5f63fedd7c99",
+          "output_delta": [
+            "4adce8c4be0bf992",
+            "e78491c622e4b517"
+          ]
+        },
+        {
+          "candidate": "A",
+          "start": 0,
+          "rounds": 8,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "8ae6debc6fc45e264bc6478cb0f08ce9d58c762f8fcb1c4d8676b2e71ebd29c1",
+          "tweak": "248e126990f458bd53f02a6e8c5212ac",
+          "plain": "e939b8e9fe93f6b77ffe08b0a3d80518",
+          "output_delta": [
+            "12373e5f02637355",
+            "e4c7fdd3ac87abae"
+          ]
+        },
+        {
+          "candidate": "A",
+          "start": 0,
+          "rounds": 10,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "8ae6debc6fc45e264bc6478cb0f08ce9d58c762f8fcb1c4d8676b2e71ebd29c1",
+          "tweak": "248e126990f458bd53f02a6e8c5212ac",
+          "plain": "16674f160b8664f9f94b59bfe7ad33c1",
+          "output_delta": [
+            "9825919575ae3c7d",
+            "363b94c7449ff87e"
+          ]
+        },
+        {
+          "candidate": "A",
+          "start": 0,
+          "rounds": 12,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "8ae6debc6fc45e264bc6478cb0f08ce9d58c762f8fcb1c4d8676b2e71ebd29c1",
+          "tweak": "248e126990f458bd53f02a6e8c5212ac",
+          "plain": "54154db2c8ea9b1caac303192c603bd2",
+          "output_delta": [
+            "39bee2aa65ce8727",
+            "fd83ad562252f12c"
+          ]
+        },
+        {
+          "candidate": "B",
+          "start": 0,
+          "rounds": 5,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "c1ece4cf6cce13c246850c8cefd3a6d1b1f7c1a2bfffc9015efd9638089bd89a",
+          "tweak": "eda87a3240aeb8cd020fc117ceda0cbb",
+          "plain": "d028aa6a890b18434ff86ca13f870c45",
+          "output_delta": [
+            "c668af475c19b5e7",
+            "9964e2edfdfb1f38"
+          ]
+        },
+        {
+          "candidate": "B",
+          "start": 0,
+          "rounds": 6,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "c1ece4cf6cce13c246850c8cefd3a6d1b1f7c1a2bfffc9015efd9638089bd89a",
+          "tweak": "eda87a3240aeb8cd020fc117ceda0cbb",
+          "plain": "a011233943df5b2e723f8da4d8eee40f",
+          "output_delta": [
+            "413947f67720ad85",
+            "d8a6d1e0ab008894"
+          ]
+        },
+        {
+          "candidate": "B",
+          "start": 0,
+          "rounds": 7,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "c1ece4cf6cce13c246850c8cefd3a6d1b1f7c1a2bfffc9015efd9638089bd89a",
+          "tweak": "eda87a3240aeb8cd020fc117ceda0cbb",
+          "plain": "2deff04bad6dc94e62caab639faee034",
+          "output_delta": [
+            "2cc82de7795159fa",
+            "e17147760a0cde7c"
+          ]
+        },
+        {
+          "candidate": "B",
+          "start": 0,
+          "rounds": 8,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "c1ece4cf6cce13c246850c8cefd3a6d1b1f7c1a2bfffc9015efd9638089bd89a",
+          "tweak": "eda87a3240aeb8cd020fc117ceda0cbb",
+          "plain": "9448ed049d5e1705cbcd796f85d31a6a",
+          "output_delta": [
+            "de2f5d9bda62b6aa",
+            "37c1fb89db7f6c1f"
+          ]
+        },
+        {
+          "candidate": "B",
+          "start": 0,
+          "rounds": 10,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "c1ece4cf6cce13c246850c8cefd3a6d1b1f7c1a2bfffc9015efd9638089bd89a",
+          "tweak": "eda87a3240aeb8cd020fc117ceda0cbb",
+          "plain": "ea40bf5b65ca0a0dbd1975938c3224b9",
+          "output_delta": [
+            "e7cd32199339947e",
+            "a2c5f45bb48114d0"
+          ]
+        },
+        {
+          "candidate": "B",
+          "start": 0,
+          "rounds": 12,
+          "grade": "verified_candidate",
+          "status": "feasible",
+          "meaning": "one exact paired-state witness with target output L bit=1, not a high-probability trail",
+          "key": "c1ece4cf6cce13c246850c8cefd3a6d1b1f7c1a2bfffc9015efd9638089bd89a",
+          "tweak": "eda87a3240aeb8cd020fc117ceda0cbb",
+          "plain": "650f4d4c2ca0c4b670a93bbb02da5ddb",
+          "output_delta": [
+            "ee435a9393ffd627",
+            "18ace93e405b1f8b"
+          ]
+        }
+      ],
+      "scientific_outcome": "weak certified activity lower bounds; no probability/hull/security bound",
+      "limitation": "G-start q24 is a free 24-function structural model, not a segment requiring nonexistent actual SK24; E-active-word bound lower-bounds active S boxes by >=1 per word; fine model optimality unresolved"
+    }
+  },
+  "elapsed_seconds": 3.692258283001138,
+  "completed_chunks": 1
+}
