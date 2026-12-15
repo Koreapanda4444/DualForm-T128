@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "experiment_id": "cubes",
+  "file": "cubes.json.gz",
+  "encoding": "gzip(mtime=0) of canonical UTF-8 JSON",
+  "sha256": "f519f6c43c27caf07dba7f6d72b1fa83108509e55b749471e84cc2bcb411d82b",
+  "uncompressed_sha256": "5abbbf4291faa234d6ecdf86f90b2cfa95ac7b97ed9e771994f14c4e17aa0b40",
+  "bytes": 90727,
+  "uncompressed_bytes": 452699,
+  "binding": {
+    "core_hash": "cc9004a4733fd01b5c87e67f6df04a97f841746f8c5e7fdfafdd9a3aeb42799a",
+    "spec_hash": "e917d3e62422eb26a5634c4b8a7f9abd966f0c789037f321fbef974c8a72f06f",
+    "definition_hash": "4665eab9101d79f156bcf1bef79b80ed8ff9311fb6951cc96f59056ecbb24720",
+    "tools_hash": "48873591d5dfb80daf310ff4faa79787c03ff4488deb3934f290f9da10e88fed",
+    "input_rule": "SHAKE256(ASCII(DualForm-T128/research3/)+ASCII(label)+00+LE64(j)+LE32(r)+LE64(i),n)",
+    "profile": "standard"
+  },
+  "reconstruction": "canonical JSON experiment data; integer hits, strata [miss,hit] and joint [N,T] counts; row order follows frozen registration and parameters; rates are derived"
+}

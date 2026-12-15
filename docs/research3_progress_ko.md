@@ -22,8 +22,8 @@
 | 74 | test: verify three-round recovery with reduced queries | 분석·검증 완료 | 7496d15d152857f4117787c6341386ef34552ed9 | 1024 actual schedules recovered with3 CPA pairs +4 verification each; legacy16-query comparison and corruption rejection passed | push 후 해당 SHA CI 확인 |
 | 75 | feat: assess structurally reduced subkey search models | 분석·검증 완료 | 3c79898e13ea729bd5f220b972a5d65d3a96fbc9 | eight 120s reduced q4/q5 searches timed out; all8 real tuples satisfy constraints in separate diagnostics; inverse models verified | push 후 해당 SHA CI 확인 |
 | 76 | docs: analyze conditional key and tweak schedule properties | 분석·검증 완료 | f3dbcf2b670ce3043517fd1394923078d89cdf43 | schedule c expression, pair bijectivity and conditional ideal model proved;16 direct expansions/inverses checked | push 후 해당 SHA CI 확인 |
-| 77 | test: evaluate schedule relations on registered fixtures | 분석·검증 완료 | 현재 제목의 Git 이력 | 65536 distinct actual contexts +65536 repeats;24-word/c equations, pair uniqueness,32 independent expansions verified | push 후 해당 SHA CI 확인 |
-| 78 | test: evaluate higher-order structural explanations | 대기 | — | — | — |
+| 77 | test: evaluate schedule relations on registered fixtures | 분석·검증 완료 | a0b8254e026ca233c3dd6064779dee46819c9fc6 | 65536 distinct actual contexts +65536 repeats;24-word/c equations, pair uniqueness,32 independent expansions verified | push 후 해당 SHA CI 확인 |
+| 78 | test: evaluate higher-order structural explanations | 분석·검증 완료 | 현재 제목의 Git 이력 | 2048 cubes/32768 plaintexts replayed at q3/q4; exact carry/S-XOR conditions matched;108 q3 whole-zero,0 q4 | push 후 해당 SHA CI 확인 |
 | 79 | docs: quantify attack costs and full-round evidence | 대기 | — | — | — |
 | 80 | test: independently verify third-stage findings and artifacts | 대기 | — | — | — |
 | 81 | docs: publish third-stage cryptanalysis results | 대기 | — | — | — |
