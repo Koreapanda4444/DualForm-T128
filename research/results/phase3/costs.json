@@ -1,0 +1,140 @@
+{
+  "grade": "exact accounting + separately marked model extrapolation",
+  "recovery3": {
+    "attack_pairs": 3,
+    "block_queries": 3,
+    "verification_queries": 4,
+    "recovered_bits": 192,
+    "meaning": "three prefix subkeys, not master key",
+    "transcript_bytes": 96,
+    "preprocessing_sbox_lookups": 48,
+    "preprocessing_entries": 16,
+    "online_nibble_lookups": 16,
+    "median_python_seconds": 3.9348999052890576e-05,
+    "additional_python_peak_bytes": 2087
+  },
+  "strongest_distinguisher": {
+    "start": 0,
+    "q": 6,
+    "delta_L": "0000000008000000",
+    "delta_R": "0",
+    "output_mask_L": "ffffffff00000000",
+    "output_mask_R": "00000000ffffffff",
+    "model": "external fixed-tweak6-round CPA; arbitrary fixed subkeys and uniform plaintext",
+    "certified_probability": [
+      "3/8",
+      "49155/131072"
+    ],
+    "holdout_pairs": 8388608,
+    "holdout_block_queries": 16777216,
+    "min_observed_rate": 0.3741264343261719,
+    "max_observed_rate": 0.3771171569824219,
+    "holdout_family": 16,
+    "modeled_small_test": {
+      "grade": "certified statistical model bound, not executed performance benchmark",
+      "pairs": 480,
+      "block_queries": 960,
+      "midpoint_threshold": 0.4375114440917969,
+      "sum_type_I_type_II_upper": 0.04710012358146183,
+      "ideal_permutation_input_overlap_upper": "7185/10633823966279326983230456482242756608",
+      "ideal_permutation_output_collision_upper": "14385/10633823966279326983230456482242756608",
+      "assumption": "independent uniform plaintext sampling for fixed real function; ideal uniform random permutation coupled on disjoint inputs/outputs; added collision errors included",
+      "false_positive_plus_false_negative_below": 0.05,
+      "preprocessing": "public masks only; no key guesses",
+      "online_work": "two mask-parity evaluations per pair; no internal state needed"
+    }
+  },
+  "work": {
+    "five_round_holdout_pairs": 8388608,
+    "free_c_pairs": 2097152,
+    "longer_discovery_units": 3145728,
+    "longer_validation_units": 1048576,
+    "longer_holdout_units": 8388608,
+    "recovery_fixtures": 1024,
+    "recovery_unique_C_oracle_queries": 20480,
+    "schedule_contexts": 65536,
+    "schedule_repeat_diagnostics": 65536,
+    "cubes": 2048,
+    "cube_plaintexts": 32768,
+    "cube_prefix_observations": 65536
+  },
+  "longer_recovery": {
+    "results": [
+      {
+        "q": 4,
+        "fixture": 0,
+        "result": "timeout",
+        "query_seconds": 120.04305418900003,
+        "peak_rss_bytes": 195829760
+      },
+      {
+        "q": 4,
+        "fixture": 1,
+        "result": "timeout",
+        "query_seconds": 120.03914480899948,
+        "peak_rss_bytes": 192995328
+      },
+      {
+        "q": 4,
+        "fixture": 2,
+        "result": "timeout",
+        "query_seconds": 120.04627119999896,
+        "peak_rss_bytes": 192266240
+      },
+      {
+        "q": 4,
+        "fixture": 3,
+        "result": "timeout",
+        "query_seconds": 120.03346785899885,
+        "peak_rss_bytes": 184418304
+      },
+      {
+        "q": 5,
+        "fixture": 0,
+        "result": "timeout",
+        "query_seconds": 120.43128501299907,
+        "peak_rss_bytes": 413863936
+      },
+      {
+        "q": 5,
+        "fixture": 1,
+        "result": "timeout",
+        "query_seconds": 120.03466615300022,
+        "peak_rss_bytes": 226299904
+      },
+      {
+        "q": 5,
+        "fixture": 2,
+        "result": "timeout",
+        "query_seconds": 120.47585348899884,
+        "peak_rss_bytes": 411832320
+      },
+      {
+        "q": 5,
+        "fixture": 3,
+        "result": "timeout",
+        "query_seconds": 120.03312242500033,
+        "peak_rss_bytes": 227110912
+      }
+    ],
+    "query_seconds_sum": 961.1368651369958,
+    "wall_seconds": 241.71397725600036,
+    "residual_search_bits": {
+      "q4": 64,
+      "q5": 128
+    },
+    "full_search_executed": false,
+    "master_key_recovery": false
+  },
+  "full24": {
+    "direct_attack": "none established",
+    "direct_distinguisher": "none established",
+    "probability_or_hull_security_bound": "none",
+    "word_activity_lower_bound": 16,
+    "E_active_word_lower_bound": 6,
+    "bound_model": "weak bijective activity relaxation; separate objectives, not jointly optimal; no probability conversion",
+    "round_gap_from_confirmed_distinguisher": 18,
+    "gap_meaning": "experimental round-count difference, not a proven security margin"
+  },
+  "final_decision": "design reconsideration grounds: exact4-dimensional G linear components produce a low-cost key-independent6-round distinguisher; preserve original core and results, no full24-round break or security approval"
+}
