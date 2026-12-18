@@ -1,0 +1,6 @@
+{
+  "statistical": "research.experiments.baseline_suite",
+  "transcripts": "research.experiments.transcript_suite",
+  "structural": "research.experiments.structure_suite",
+  "structure-evidence": "research.evidence.verify_structure"
+}

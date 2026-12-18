@@ -1,0 +1,1998 @@
+{
+  "schema_version": 1,
+  "source_commit": "0aa8c0d1ea8e1428b625b19b6bac65d5c09756b1",
+  "source_archive": "original-source.tar.gz",
+  "source_archive_sha256": "480b435151ddfe45659912a0ba39a883229a0da8b61798d17a4f1e164597a07c",
+  "records": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "size": 1980,
+      "sha256": "f9ac4c67c4ef0aeb8684aaad5117ea166fd828a153efb9ce0e3f8786f678630f",
+      "git_blob": "5fd8fdeb70776429ce060c82d6c4df8a96d2209f",
+      "destination": ".github/workflows/ci.yml",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": ".gitignore",
+      "size": 28,
+      "sha256": "3c6d3c95ac701f1fb16372697ed809fb31ccf7e1a979d4ce9d91597e662495f1",
+      "git_blob": "e154962cbfbc0ab341300e2be6ca34f10d650631",
+      "destination": ".gitignore",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "size": 13080,
+      "sha256": "a5d71124149643cb46296b5c165ff9a1c0b728ca6e4bcedecc069f6fad0db083",
+      "git_blob": "9dbdd74f0f08de30af51c91d944a8b8d01f995b5",
+      "destination": "CMakeLists.txt",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "README.ko.md",
+      "size": 8294,
+      "sha256": "67ce760750addfe1cd26c6a67bc378a36c5609324ff5e5c4c215c9fe43370588",
+      "git_blob": "dde264dcd733a15b7e0e4ebf7c5387970074ede4",
+      "destination": "README.ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "README.md",
+      "size": 7883,
+      "sha256": "bca49805ef180166323ada45c1b4de5ab520401fa65fb35e5b31cb8d6c0a1ad0",
+      "git_blob": "d80f2521b37ed9e6d25cf9463bb64bdc11515710",
+      "destination": "README.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "bench/bench.c",
+      "size": 2450,
+      "sha256": "b4ca00927c503e1c688005b69c190f7c87255c533f1016c0bb8614010ada684e",
+      "git_blob": "b4fcc0408e0042ee0467471eb35ae941c2689ccf",
+      "destination": "bench/bench.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "bench/measure.py",
+      "size": 3463,
+      "sha256": "95a13e59a32de95bae7d30987e040c690a8895cd58f87839ca815f06a228009d",
+      "git_blob": "6219c6a8d9e162011839046efd0d217ccc1ff9f5",
+      "destination": "bench/measure.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "bench/openssl_compare.h",
+      "size": 2220,
+      "sha256": "5181b1217e148f200f4f5d9894c22e088b384925897805a11e5d475f087dae0d",
+      "git_blob": "142864722d523d92b066cd468592069dbe17bbd8",
+      "destination": "bench/openssl_compare.h",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "bench/results/baseline.json",
+      "size": 26961,
+      "sha256": "ba2a6ad15604db835f68ee05fb07db46e86ebd35df1420a5752e56ff9802b6d5",
+      "git_blob": "7a7bb94d34042f69e8648b2999f946c6932020dd",
+      "destination": "bench/results/baseline.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "bench/results/context-reuse-trial.json",
+      "size": 26168,
+      "sha256": "b901a491bd392b05f846d781639226d17a6ae420e4fcf6855da5e683d0aaab55",
+      "git_blob": "aea84309caebfbd346591aa49ee95500b40e9dd7",
+      "destination": "bench/results/context-reuse-trial.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "bench/workload.h",
+      "size": 1162,
+      "sha256": "580aec296b9f33b1a03b5d948cb417e4a99c5624019b8398b4a62296df5f7ebb",
+      "git_blob": "284c9a1399c9113afd22c3a357b31aec8c7d3ece",
+      "destination": "bench/workload.h",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "cmake/DualFormConfig.cmake.in",
+      "size": 191,
+      "sha256": "8d146d218e0bb4111d285b1b4b9254dc804628c2b98cb6852f46fda0e253ac77",
+      "git_blob": "95b70a886740c3204181795ceb3796d6aaa23f93",
+      "destination": "cmake/DualFormConfig.cmake.in",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "docs/api_ko.md",
+      "size": 3726,
+      "sha256": "1893ecdbce4e9d42c79b3169beeb4947945d499d35ac34fbadab883623cca2ac",
+      "git_blob": "d4300522f9156ced5a0a67c24a3905c482c9dcdc",
+      "destination": "docs/api_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "docs/benchmark_ko.md",
+      "size": 3294,
+      "sha256": "f2a664df2ef902f2a368566082212b20108bdcd7db8c26b725fafd901a6a55ea",
+      "git_blob": "f37b713b5b64c18659d0c127e7eccc7f874c6835",
+      "destination": "docs/performance_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/machine_code_audit.json",
+      "size": 831,
+      "sha256": "e73d5311c0f93aa6e861dfa7c14e4186cd44934197c95fce4c3f87af34d6631b",
+      "git_blob": "f62c0a293593073901f489d26c78770b54d5e477",
+      "destination": "research/evidence/audits/machine_code_audit.json",
+      "source_archived": true,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "docs/progress_ko.md",
+      "size": 11851,
+      "sha256": "dd3f1e0687925215f55fffb8e2c4cb0cfcae54e9e1206f58ff4da21739735548",
+      "git_blob": "71bc9879e8ead48effcd468bd2d312fe6d8dfed0",
+      "destination": "docs/cryptanalysis_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/research2_attack_paths_ko.md",
+      "size": 4298,
+      "sha256": "1a3a1131dd219da0a803d9e9f6fab49529f71874709c21df9a54744cd7aa42c2",
+      "git_blob": "2e0f64f6b73f09893f5007ce593fd56e228c1f5f",
+      "destination": "docs/analysis/attack-models_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "relocated"
+    },
+    {
+      "path": "docs/research2_costs_ko.md",
+      "size": 3525,
+      "sha256": "33a60c1ad56c4572d8230ee72724ef88560eae81000abc73f2f77dd80ed2820e",
+      "git_blob": "5386d234fb18b7499d833314fc315adf8b682b63",
+      "destination": "docs/analysis/attack-costs_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "relocated"
+    },
+    {
+      "path": "docs/research2_progress_ko.md",
+      "size": 11109,
+      "sha256": "0c3bfff3b12f55ffc3e2d14e23deaca485cb806862d5eb30cb7ad3ae3398ddaf",
+      "git_blob": "590bca175bd8b0f5c801c6747994fa6da23ed300",
+      "destination": "docs/cryptanalysis_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/research2_proofs_ko.md",
+      "size": 7883,
+      "sha256": "c68d4fcfcc4917ca1909a372dd52f616a575fb201cfa9e303bc4f5a8f566171d",
+      "git_blob": "f1468699076731562f7ce9fde2403a06773ff20c",
+      "destination": "docs/analysis/local-proofs_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/research2_report_ko.md",
+      "size": 11499,
+      "sha256": "b6739721b9c3d9d1239751a95647c0420b03466e1dcaa117565c450465fd68d1",
+      "git_blob": "2060df1c15440ff45234e26cd99aee148082a651",
+      "destination": "docs/cryptanalysis_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/research2_schedule_ko.md",
+      "size": 3089,
+      "sha256": "01ec176b32e13c61d03602d3e6a7265a9ac4df799fdaa5ae8854888204b68bfc",
+      "git_blob": "c75ad1ec7c80b8f8f201f99396722db78318634a",
+      "destination": "docs/analysis/schedule_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/research2_spec_ko.md",
+      "size": 49416,
+      "sha256": "fbd7c71566c547d6f8948febac628236b0bfe01f1d9d33d8481a73f96c42b5fb",
+      "git_blob": "34437217b49412d874fc058bbf8db595c8540a72",
+      "destination": "docs/research-methodology_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/research3_progress_ko.md",
+      "size": 11000,
+      "sha256": "df1eed95d9bd5b453217060e07a0ff96a3ac759b1fe3335c39b149c2c7f75e76",
+      "git_blob": "a47b85f5dddac3cbe1be6a096f4d3b887c02005c",
+      "destination": "docs/cryptanalysis_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/research3_proofs_ko.md",
+      "size": 22738,
+      "sha256": "be606e3b925dfb3f7968f46bfa0ea294e428897f158d532cb9f3bf413b9674aa",
+      "git_blob": "295403336a160fcfba903cbe57e84a7dc9de90be",
+      "destination": "docs/cryptanalysis_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/research3_report_ko.md",
+      "size": 7932,
+      "sha256": "e99f2205e9ba85615e424ccb153119a2c2bd4fa911bbded67da10aced80d2e58",
+      "git_blob": "d71b0e03bdaff70d6565f29e78713fe8bfe0a51b",
+      "destination": "docs/cryptanalysis_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/research3_spec_ko.md",
+      "size": 45357,
+      "sha256": "e917d3e62422eb26a5634c4b8a7f9abd966f0c789037f321fbef974c8a72f06f",
+      "git_blob": "7181678d707f22e5e2cb46d6583e41d1138a9e2a",
+      "destination": "docs/research-methodology_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/security_ko.md",
+      "size": 3031,
+      "sha256": "da226c4d2db32d65068ed60ab10f8206c97c2ce49015b94fae6a17036720c112",
+      "git_blob": "13bcad50d73825262f347e55d914cd0d26191939",
+      "destination": "docs/security_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/spec_ko.md",
+      "size": 41786,
+      "sha256": "840b0fbb9f1052a9f3dff61ef909352bc356359fcf41dbe9919647b97ebc1c8a",
+      "git_blob": "61231cebdfada7ef3c9cbe1a25f0eb2df709c2ea",
+      "destination": "docs/spec_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "docs/validation_ko.md",
+      "size": 6525,
+      "sha256": "9cadcdfd8aff61622f6c842e773596175eaef725f023df37940aa01658233c42",
+      "git_blob": "1be558e80f900bce0fe1ce347b6086e958869039",
+      "destination": "docs/validation_ko.md",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "consolidated"
+    },
+    {
+      "path": "examples/consumer/CMakeLists.txt",
+      "size": 293,
+      "sha256": "131b39eea935de828dae407994f258d4544c69801b2dc5207b149761e7458cb4",
+      "git_blob": "0c328983f7b94cefa3c20db25a75da74376c44dd",
+      "destination": "examples/consumer/CMakeLists.txt",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "examples/consumer/main.c",
+      "size": 785,
+      "sha256": "7cd5ea06e59163d6979e09e7b391cfc72b4b7ae127b4625dc252000ee400b6c5",
+      "git_blob": "ebbc9b9aaae7573aa180060785b46c97994e1780",
+      "destination": "examples/consumer/main.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "include/dualform.h",
+      "size": 1172,
+      "sha256": "7199df6315876ae096a65c9ef19de22286cc05aff83168225ade19b6ca4a37be",
+      "git_blob": "6d56287794814f3639d2505314f362a9628cd2ee",
+      "destination": "include/dualform.h",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "research/check_worker.py",
+      "size": 1554,
+      "sha256": "2f19cb941b465dc1cc9ab9e371ec35f7212eddb616f208bce28e5ac39f7b3f5f",
+      "git_blob": "61befad68aabd6d338331d704b30ec4ae6e8dc9d",
+      "destination": "tests/research/test_baseline_worker.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/common.py",
+      "size": 1725,
+      "sha256": "b2977410cb4f3051f69036710375f091442d2dec14531099df2646de5ad655b4",
+      "git_blob": "14c1b9420f43668b29af742fbed785d6a82f288c",
+      "destination": "research/common/provenance.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/compact_results.py",
+      "size": 947,
+      "sha256": "ffe41b64b33ef85749c1b28fdce13c4ab211f5ea2119300a0e92b13e1ff46b27",
+      "git_blob": "8088ca1687e6275c3f23c5bc0d21983558c1374b",
+      "destination": "research/evidence/compact_results.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/experiments.py",
+      "size": 8278,
+      "sha256": "bb80782760783d6541cd947baa21aea86b74dca178333919df76c8d9df034043",
+      "git_blob": "f9894bb296f2a27ab67442dfee880bbb24273bf8",
+      "destination": "research/structural/baseline_relations.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/accounting.py",
+      "size": 993,
+      "sha256": "d4969f04ccb9e105a2cde8ec4277181bde67909cfe09baeea6a3570de84e1a07",
+      "git_blob": "e54c1efed3dadffeb7bdeb37f4b0a425714ee773",
+      "destination": "research/common/accounting.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/attacks.py",
+      "size": 1643,
+      "sha256": "21f9af4a39d78842c844a9e10b96512c4e51202a4ed15c8db57f438f8d1ab45a",
+      "git_blob": "515cc8fa89a4a0cfc9fb87f37a016cab50e80cdc",
+      "destination": "research/key_schedule/transcript_recovery.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/carry.py",
+      "size": 2470,
+      "sha256": "2c1b2ac68161f78cb89dea4d5fdc5f1f8fd01ee80b1b3ebb98f0eba1728951d1",
+      "git_blob": "fcaad079fbf8be0ff7b0298a4f04a0fa2852be01",
+      "destination": "research/algebraic/carry.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/carry_check.c",
+      "size": 1520,
+      "sha256": "35d396ab31505c265f9a7d9b74f8b5fa04c597e8f149d1a8ca44f6c45c96d138",
+      "git_blob": "43f25894a586fe822d0f4fd356a89e7267eba9a8",
+      "destination": "research/algebraic/carry_check.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/phase2/checkpoints.py",
+      "size": 5987,
+      "sha256": "7583291b2fec1f87623d98b497c572be6f33d00d584ec815d7ed114ebf60ea38",
+      "git_blob": "36c9bc66d596a0c38e7126a66cef728a27067b2b",
+      "destination": "research/common/checkpoints.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/chosen.py",
+      "size": 2862,
+      "sha256": "d716733b28950d629f1b517a62a76ef8981bfb462013ab85e09afb054a8eb91a",
+      "git_blob": "ae0030c3987a2af3f986b33baa9b8ee329570dad",
+      "destination": "research/tweak_schedule/chosen.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/components.py",
+      "size": 3371,
+      "sha256": "eefc5877322166d735d723f0e3c7c951cb59d210c8ffeffd9fcbef3d3865e541",
+      "git_blob": "75264a3114ae314412bb43e153170f6c165b130a",
+      "destination": "research/algebraic/components.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/definitions.json",
+      "size": 5375,
+      "sha256": "3520a858eebbfc99d0a49799cf7074aceff9f8a4cd55dc01e7df68ccbc89f2a4",
+      "git_blob": "b43bcded233ae7124674cc45f79357e58a14d5c3",
+      "destination": "research/experiments/registrations/transcript/definitions.json",
+      "source_archived": true,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/phase2/export.py",
+      "size": 1377,
+      "sha256": "5830ea4adb454452e530d0225f8b0f5ea48b553a43bf141cbe2e4aae95973243",
+      "git_blob": "e39d5c4c391278ae9b620545ca1c4ccc69d69b86",
+      "destination": "research/evidence/export.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/extra_hypotheses.json",
+      "size": 513,
+      "sha256": "09a60577b92da6a394c9abdd446a25116048562fcb47f2fea319a8523194e2a9",
+      "git_blob": "5200032a6b1535118505ad4dd9e13e1208fc6e27",
+      "destination": "research/experiments/registrations/transcript/extra_hypotheses.json",
+      "source_archived": true,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/phase2/higher_order.py",
+      "size": 5161,
+      "sha256": "3b4a0a192fe0a24f53df8a12cf78f227c96b5da131514ecc522cbfd821019f5a",
+      "git_blob": "329e1852f3631f00157ac5144d1ab9be5a5df9f2",
+      "destination": "research/algebraic/integrals.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/models.py",
+      "size": 4304,
+      "sha256": "09d5fa5a4ae0f56f2171ca3a2471365ce8a5a47f1e28c352875604ac63a7a06e",
+      "git_blob": "c610346f2581758e9a7aa5b2f7fa76df9ae72745",
+      "destination": "research/structural/bitvectors.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/observations.py",
+      "size": 1361,
+      "sha256": "8ce9b23c42f2c684a6d4156a747e9e3e80e6895a4869d7c13b49757bb9a8c4f9",
+      "git_blob": "771ec7a464052038afe50dac451cbe1c027cad75",
+      "destination": "research/differential/observations.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/peeling.py",
+      "size": 2441,
+      "sha256": "620ab7e18f968c2c899eef7d750376e66857c2d29f6fbe1a827bf04969c4d4e4",
+      "git_blob": "cb0f3b325d713bd20bf5bb151feaf138c8e13420",
+      "destination": "research/key_schedule/peeling.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/recovery.py",
+      "size": 2823,
+      "sha256": "1da903ad863e7b8687c5b0685c01c1c3a0877bbcf4210a995299b25d15f9f214",
+      "git_blob": "2336765d82e30cf7b20223fcddff9e6a8f55ed9a",
+      "destination": "research/key_schedule/recovery_fixtures.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/replay.c",
+      "size": 773,
+      "sha256": "5df1815325bb8605f1a07060214e70a863edd6f1309c3160ba89ab747e387f11",
+      "git_blob": "7740d9c982219ef790a1cb6eefd7b1017e49cba5",
+      "destination": "research/structural/replay.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/phase2/requirements.txt",
+      "size": 19,
+      "sha256": "4bb07f85bfdeaabba65e8deb117ecc222d748651ed5526284666f4bb3e6450bd",
+      "git_blob": "fc79af716e452f7bae5043ae498b02e092ffbdd6",
+      "destination": "research/experiments/dependencies/transcript.txt",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/phase2/run.py",
+      "size": 3390,
+      "sha256": "55d67384a7da55d97b9c05f3f23b7f22a6d0f5ce4738f9339c7469f52cc4e6d1",
+      "git_blob": "cbde5b480dc07cf671ca0b7b8d9328c8aec6ef7c",
+      "destination": "research/experiments/transcript_suite.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/screening.py",
+      "size": 3350,
+      "sha256": "29d55caa205fcd951797304bc5fda49540b6f1e869746285e73463d48ebe0879",
+      "git_blob": "022ea9f6477512731506539bb90a31f83c2aeffb",
+      "destination": "research/differential/screening.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/smoke.py",
+      "size": 1359,
+      "sha256": "ef80a49336c0e4b94d38552081b0df60f23296a1f733bfe89711e74d64851db7",
+      "git_blob": "8c47c9364bdd3f5ab13bcaab6f9304ca139c4fc9",
+      "destination": "tests/research/transcript_smoke.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/solver_job.py",
+      "size": 2726,
+      "sha256": "f94e90ed6bea408d37f68e22291f0562d6b6959352a5e1cb1d0c5e24a77c0d9f",
+      "git_blob": "b1b6521f516c98df15dc1bd3f2969000b49da511",
+      "destination": "research/key_schedule/solver_job.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/solver_search.py",
+      "size": 4220,
+      "sha256": "253af6e4e386c567020023bfc65899fc0ac41c30793ed4f08b8a4eac287e7d81",
+      "git_blob": "f049384e7b5c34febe997ff4bd9cabfa1203002d",
+      "destination": "research/key_schedule/solver_search.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/support.py",
+      "size": 2100,
+      "sha256": "cc4b419ffb3020d3142c040497a8b31eca258e496d637f323d243ce0f0ce26eb",
+      "git_blob": "9933958de8ba2105f07a824b1a2f27e1028cdc21",
+      "destination": "research/common/exact_runtime.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/validation.py",
+      "size": 3311,
+      "sha256": "b314872d42d19a5a428adc25a80c6b0e280aa517b3a6dcb774a04b333fdc4c12",
+      "git_blob": "b5e9297e9af958aa4e7b2f607856c046e75292e9",
+      "destination": "research/differential/validation.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase2/worker.c",
+      "size": 7754,
+      "sha256": "aa195633f335a375fd210bd5c4b5ebd1a008d661ef9366c6b807ddc249586fd2",
+      "git_blob": "1f2c9a6a4e1fc12850a2e56ee2a596cefd80c63d",
+      "destination": "research/differential/worker.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/phase3/archive.py",
+      "size": 687,
+      "sha256": "1bdafd0985bec075a887f04ab471bdea7d47065dd5c707b8dfa5e32393c5b7c3",
+      "git_blob": "b77b1fb9eb4b23b5ca2865936c02340299797a25",
+      "destination": "research/evidence/export_structure.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/artifacts.py",
+      "size": 2225,
+      "sha256": "5bbe1063f707c2ccb37e8dfd6e0163d27a8852393bd8f46c322de31207f0ad47",
+      "git_blob": "4735f7c98401e13eb34939dfcf991a2d3e3640f4",
+      "destination": "research/evidence/verify_structure.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/baseline.py",
+      "size": 2128,
+      "sha256": "f1e754b00bbe98cb100f71a331ac7bba15d49c9cdbfb6c1010f7cf6a7bbe1c08",
+      "git_blob": "4a826e6ec984071ee895320ade2664c6501a7d7e",
+      "destination": "research/evidence/verify_baseline.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/bounds.py",
+      "size": 5269,
+      "sha256": "55ba6eba54cb02f23de530dc58e4244744d5c1c711ff381a3fea14b47a1e7843",
+      "git_blob": "c41efd792395705292a0c6df159904cbbfb5178b",
+      "destination": "research/structural/bounds.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/carry_bound.c",
+      "size": 1498,
+      "sha256": "2d0ea40dd98bb6858f52c85e92e2433032bcf3758088dfac3eb21618533c5131",
+      "git_blob": "248ae8582ffa79f91357b8d3730cc177d4753796",
+      "destination": "research/algebraic/carry_bound.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/phase3/complete.py",
+      "size": 3760,
+      "sha256": "1a8a4af282255ade70619ebb60b81da1a3d53f960d34ea7701907762d1ec5060",
+      "git_blob": "e706b94457a8d3b938ef6c98fccde7e56bbfd16f",
+      "destination": "research/evidence/complete_run.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/contract.py",
+      "size": 1733,
+      "sha256": "9ef9ef55a98a4655fa5caf36ebb56c0c55bd97ae8256e4ae7b5ca6b4977c6fab",
+      "git_blob": "a28dd7bd7ab7913574c70633bc0645b4b8d6fa2a",
+      "destination": "tests/research/checkpoint_contract.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/costs.py",
+      "size": 4409,
+      "sha256": "1f291f686359e2af2d8046eb96f3af7ea9e025210e866d42e7b972eccc146caa",
+      "git_blob": "9b91a2413eb99cb70e7a3e659f4ba48b36945ee4",
+      "destination": "research/key_schedule/costs.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/counting-plan.json",
+      "size": 451,
+      "sha256": "7f96a510ef34930534377777ba4ad64a36fcd440ec4fa902bb1087fdbf50ebd0",
+      "git_blob": "62a7b7fbe32e9eefb9621a4008426061e3dd4769",
+      "destination": "research/experiments/registrations/structure/counting-plan.json",
+      "source_archived": true,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/phase3/cube_worker.c",
+      "size": 2715,
+      "sha256": "95a554377f229085a3214fb91031de82b5352c93678c5a4ac55868de0dcc2ed5",
+      "git_blob": "483ead080e84df45976266d3aa448a238f867abe",
+      "destination": "research/algebraic/cube_worker.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/cubes.py",
+      "size": 3074,
+      "sha256": "e81243add8f44730cd0727a52db4234cb71a8b0351ce5a3a2bf97bc4a1c71572",
+      "git_blob": "461c9d27e40e2ad921ed8ba8861437c5ab3f5603",
+      "destination": "research/algebraic/cubes.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/definitions.json",
+      "size": 2349,
+      "sha256": "4665eab9101d79f156bcf1bef79b80ed8ff9311fb6951cc96f59056ecbb24720",
+      "git_blob": "69bc615cfb486c8d181aecb3ef3393872e8635ef",
+      "destination": "research/experiments/registrations/structure/definitions.json",
+      "source_archived": true,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/phase3/dependencies.py",
+      "size": 2433,
+      "sha256": "9f4b2425eb454d5ca5576bf5477068148f47709b31fecd708b422257c4284926",
+      "git_blob": "ccd0b68da081dc3486540181fca181a8aa9a9bc5",
+      "destination": "research/algebraic/carry_dependencies.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/diffusion.py",
+      "size": 2094,
+      "sha256": "0712d53b87b3fd4e9ab96969302daa2392d27b9af3575af94fcfc66e455dcd1f",
+      "git_blob": "0a484e1d6564683475509991f20b9123967e826f",
+      "destination": "research/structural/diffusion.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/holdout-candidates.json",
+      "size": 708,
+      "sha256": "56b51e21be16671ee5b4fbfcc14581a87acdeee1c3ec01d121dc7b48146ea376",
+      "git_blob": "678814b6f6b4d18019b1c263b1b3d7231d8e10f8",
+      "destination": "research/experiments/registrations/structure/holdout-candidates.json",
+      "source_archived": true,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/phase3/holdout.py",
+      "size": 1129,
+      "sha256": "c52e0f6d774b69f96604548429fa6bb29d7666055294f1c2b6d8fc7d38afad78",
+      "git_blob": "71fa6841b28aa18fe1672609cd4ccb93244252cb",
+      "destination": "research/differential/holdout.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/identities.py",
+      "size": 1131,
+      "sha256": "d41629287440732921c107464cdd8ee37f6bcb43acbee575ddf5bcc29ed86a5d",
+      "git_blob": "88f27e3dd8c323023008b2447cd56d760a43b9b8",
+      "destination": "research/structural/identities.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/independent_counts.py",
+      "size": 1757,
+      "sha256": "acdaf876ebcfc0e6fe1e77099ce1bfa6bb85f5a665f0df0d638dd455d56c2cea",
+      "git_blob": "f2b87bd32d782221b86658fe08aa9fbe36861b28",
+      "destination": "research/differential/independent_counts.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/long_worker.c",
+      "size": 3232,
+      "sha256": "340331dbcfb403ae3c8d463184845abd53964a2f40dc04a3c281846067338433",
+      "git_blob": "301ceb73b1100e911f4079a59303ef61bd2434a4",
+      "destination": "research/differential/long_worker.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/longer-candidates.json",
+      "size": 26068,
+      "sha256": "5a4070c1c30188eaea5277f8ba6a5d54b24f9638f38976c0c0ee456f5e755766",
+      "git_blob": "62c135c4fbad2a89c6f92063765688a75e29dc9d",
+      "destination": "research/experiments/registrations/structure/longer-candidates.json",
+      "source_archived": true,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/phase3/longer.py",
+      "size": 3733,
+      "sha256": "4fcf58d6db2c68dbfdb46569532b0d42795a9c4a0ba09c47968452e238b5d850",
+      "git_blob": "34b113dca188e3fb17468d69c596d12486f43f93",
+      "destination": "research/differential/longer.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/parity_bound.py",
+      "size": 2667,
+      "sha256": "80c3a606886e4dc4522cf211eedf26982b6419c1cd28fe6bcab8720debd3b1a1",
+      "git_blob": "6e504ba5da288d01bc5d861907b25a43b36a544c",
+      "destination": "research/linear/parity_bound.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/probability.py",
+      "size": 3920,
+      "sha256": "4f04782ec62710652b1468cc4a876974d65f04e6b2511d2d1a8be63a5e06d4d3",
+      "git_blob": "a27a76f84dcc3f092b5de00f5e447f4f98ff9a74",
+      "destination": "research/differential/probability.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/propagation.py",
+      "size": 5566,
+      "sha256": "4c8d4d884efac68fab387f994006f32d150aa133f5f16319877b0a3bee421778",
+      "git_blob": "2393c5d4e1f119db1f88632c304c0344ef12dd25",
+      "destination": "research/structural/propagation.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/reduced_job.py",
+      "size": 5116,
+      "sha256": "55d1a6aa50dda90e0a4e2a996a0f01cb6efb25c7bc91b308695ee816b85ad072",
+      "git_blob": "9aecdd21060c9d66f5aab0e7d1444dbfb2d725e5",
+      "destination": "research/key_schedule/reduced_job.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/reduced_recovery.py",
+      "size": 4506,
+      "sha256": "f8dfba9732177e2136becb20dc23c6f42640014bfceb37452497a60805010ce1",
+      "git_blob": "20a672cb70f430035be31d35ffe287b406c7ac71",
+      "destination": "research/key_schedule/reduced_recovery.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/reduced_search.py",
+      "size": 5027,
+      "sha256": "c1c90f2a0664d3955db632e5349dc8de60cd8ca9c9384ff56ff1db62c7d7e2ea",
+      "git_blob": "3f58f6230bc439360ff533be562616d5dafebf99",
+      "destination": "research/key_schedule/reduced_search.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/register_longer.py",
+      "size": 3974,
+      "sha256": "83c860d04a50386f77b13db46445a000c327119dc2d301d3114178fdcc03f9bb",
+      "git_blob": "f2108649a9f326d874f61010c23a6a6be619661a",
+      "destination": "research/differential/register_longer.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/replay_counts.c",
+      "size": 2286,
+      "sha256": "05214a2ecad224a1a106bbff8b6e7c0ddd6e9f18f7a48de44178830d66397c16",
+      "git_blob": "98c1f5661476601760fb9d30714c022c0c87b978",
+      "destination": "research/differential/replay_counts.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/run.py",
+      "size": 3060,
+      "sha256": "42935630249d1b238010fc9c22fc903e71c057cada5cfec9136bb893e64f3e6f",
+      "git_blob": "555bddb63f95b5f2f0d9ee6f6d7d1e46f0525ad5",
+      "destination": "research/experiments/structure_suite.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/samples.py",
+      "size": 2778,
+      "sha256": "7f6b969acb52a29f9734644da942356666880b690cd5a055e52c8f5ffafe67d2",
+      "git_blob": "f408853ae98b99a8df7b8d719fa00cff5c12d471",
+      "destination": "research/differential/samples.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/schedule.py",
+      "size": 1458,
+      "sha256": "a19ef9f4b91d1fdcae5e2394f79c8b8cccb177bf8783bc96890b2265b686dfcb",
+      "git_blob": "d5f6bbba3b4c828b7ba6ea8ff5aeaa4f6bd60e31",
+      "destination": "research/tweak_schedule/sampling.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/schedule_algebra.py",
+      "size": 1174,
+      "sha256": "bd3cd06ca5e5658c6813d440e2cbc6c41e3f37f83887e6806b3f11d5af7fe10d",
+      "git_blob": "4cdf165aedf068173db2a0e708a624abfcc3d224",
+      "destination": "research/tweak_schedule/algebra.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/schedule_worker.c",
+      "size": 3403,
+      "sha256": "9e8d3404528a93c966b295d3f83125977d3cb941d6131d3aee4d0b9918fbdde0",
+      "git_blob": "68d1ff779fc2f65857a22566f3693d136a8f1989",
+      "destination": "research/tweak_schedule/worker.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/signatures.py",
+      "size": 1731,
+      "sha256": "f0360dab4ad00c0b7a16342c00b1f1b15561d0535b5f4b5dcd1c70df0d16c187",
+      "git_blob": "2c58ae9112389e763e6c4f318534577886a9ed5c",
+      "destination": "research/key_schedule/signatures.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/smoke.py",
+      "size": 1562,
+      "sha256": "15ac892c268afd24c6afb5abf2cc31d6e1876aa4f87feea0cc60079a6e0127ff",
+      "git_blob": "6492c4ece283f89ff22b676760d588989af5a23b",
+      "destination": "tests/research/structure_smoke.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/support3.py",
+      "size": 2192,
+      "sha256": "421228264d2d03198646ec4f3f3148d294f5577d6032f3695bdbc0d62c2c6884",
+      "git_blob": "e34b5b88bc5777f1f77ac7f1dcc0de2d9e570f0e",
+      "destination": "research/common/structure_runtime.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/worker.c",
+      "size": 5974,
+      "sha256": "e2be7c2dc3b1bea2e5f9833f7dc83be06946c172cbf4972cf93a1a436e5ec453",
+      "git_blob": "8b50cf3008128f506f15396b354b4b09b71b6bf7",
+      "destination": "research/structural/worker.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/phase3/worker3.h",
+      "size": 624,
+      "sha256": "a35cd7cb8eca418d3e7b358f4ace9e282ba7c8d326345069aec376d30a7976a0",
+      "git_blob": "2905c0e93ec9893639ad245dd00baea032478edd",
+      "destination": "research/common/structure_worker.h",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/baseline-full.json",
+      "size": 150688,
+      "sha256": "435cbc9f49e4493bc05c80582313e34de908ffc02b4032509c85fbc25c7f6830",
+      "git_blob": "094b8da02878db679b20901237c10e1829db21ef",
+      "destination": "research/results/validation/baseline-full.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/context-reuse-trial-full.json",
+      "size": 150687,
+      "sha256": "78e3b20a2ec9dac0ad0ccff74ce5420ee8ffc51cfcf17e080e0572c9b461b6ba",
+      "git_blob": "e9529e4e119e21e659acdd0992329db9a82426b4",
+      "destination": "research/results/validation/context-reuse-trial-full.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/final-full.json",
+      "size": 150691,
+      "sha256": "27bcf7067b98524e78acba5b79e7f08987e070a93de3128ba1062e90ab229752",
+      "git_blob": "c3c8484a29bc77ab72c20771215de4c22d57d9e2",
+      "destination": "research/results/validation/final-full.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/baseline_reproduction.json",
+      "size": 2017,
+      "sha256": "b617e448165305fefcf581560a80b83a17521f6a4d257485d5bfb8e155c93f4f",
+      "git_blob": "4376fa0695246fdaef65871419ebf9825e0d83b3",
+      "destination": "research/results/validation/baseline_reproduction.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/carry_exact.json",
+      "size": 907,
+      "sha256": "fbebe831b1d6c75f148445c12ceab7bdedb8f6c69c18de367e7841a10e7c1a0f",
+      "git_blob": "e3171f6a06f1d4061756f4b74d780db79ed66345",
+      "destination": "research/results/algebraic/carry_exact.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/chosen-tweak.json.gz",
+      "size": 42469,
+      "sha256": "7bbd802b2e840b9491d2498ab97199ca97e5f06d8d9137f3d9da196c85daf14d",
+      "git_blob": "489c2eb61cf47d5edaba174b842968042089597f",
+      "destination": "research/results/tweak_schedule/chosen-tweak.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/chosen-tweak.json.manifest.json",
+      "size": 954,
+      "sha256": "a8a2e98712bf7a0ef0e01e7b336e32530e558713d67bc9b47dfddde612458a5a",
+      "git_blob": "9deec34b0665c3069afcb2170cbc8e80b3c0fd8b",
+      "destination": "research/results/tweak_schedule/chosen-tweak.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/components.json",
+      "size": 8601,
+      "sha256": "0d875a7097107f20ad940fd4603c25d591bdfb886f7c7c53b3213eeb8ec8a309",
+      "git_blob": "cde6bc964490a9a19088f1606efeb4ce5859e4e7",
+      "destination": "research/results/algebraic/components.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/costs.json",
+      "size": 867,
+      "sha256": "8e08c7ceca4b9d3d3cbea4121adc487c7db7532fabfd627980382d71a5854b4d",
+      "git_blob": "b990f9683dff4c9dd2fc4ba609edcafa85ca61f8",
+      "destination": "research/results/key_schedule/costs.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/discovery.json.gz",
+      "size": 603680,
+      "sha256": "fee7b733d08f9f1b7d642208e529c2876c1baebcf0565c0ef1392161df90650d",
+      "git_blob": "81b11c5c3cd980e26fad044e6a9c54fd89d1bf3d",
+      "destination": "research/results/differential/discovery.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/discovery.json.manifest.json",
+      "size": 950,
+      "sha256": "509e6b41b356e2e9a4701263246922e195778b7e48eeead594b957204c94e005",
+      "git_blob": "91d7347e595caa5910c9fd4bf111d809fde5a531",
+      "destination": "research/results/differential/discovery.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/frozen-candidates.json",
+      "size": 3937,
+      "sha256": "e423ed8ab811517f890414418fee471259e8694699052c3b73069b3d6a6a226a",
+      "git_blob": "77fd64ee09986fda056773168daa923881f60921",
+      "destination": "research/results/validation/frozen-candidates.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/independent_checks.json",
+      "size": 2554,
+      "sha256": "2342384cf99771cbe0782be0e6cd25190cf7b5fc6c5e83135acd9d4abf837609",
+      "git_blob": "0d0a73fde6099dfbfaf094adee56adf8ef6a55c7",
+      "destination": "research/results/validation/independent_checks.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/integral-extra.json.gz",
+      "size": 4001,
+      "sha256": "080f2cebd09cd2832afd95ba474d940ef8849abe4688e080180421f02e8d9d85",
+      "git_blob": "d367b9668e3c5d24624f3e21619666a40a45999c",
+      "destination": "research/results/algebraic/integral-extra.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/integral-extra.json.manifest.json",
+      "size": 956,
+      "sha256": "6f09da78438e51c5e93202edceb8b8c57201c276b5776a8fa610cade94a7c3ed",
+      "git_blob": "f51f345ab98c3421a8fdd6605694cd7377fb53ce",
+      "destination": "research/results/algebraic/integral-extra.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/integral.json.gz",
+      "size": 99948,
+      "sha256": "acb4965598ff9fb33c857f96c7efc3a7b2b2bfd82f014dad26928c725416d8af",
+      "git_blob": "e83e5096963500fe663dd521d788e95f33184aeb",
+      "destination": "research/results/algebraic/integral.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/integral.json.manifest.json",
+      "size": 946,
+      "sha256": "985dde05017ce4da2fa416242237c1978dc37133b753aa80e60bfa2a87e7f2aa",
+      "git_blob": "a209d282c08fad25a2527ea2cd3fad44b79a7a10",
+      "destination": "research/results/algebraic/integral.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/models.json",
+      "size": 963,
+      "sha256": "6af9bf729420e2f98df1c39b8c06c32d4cae8be7868747a27a8394791982997d",
+      "git_blob": "45a798004b40eb59ae80e0031770afd607848ca7",
+      "destination": "research/results/structural/models.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/peeling.json",
+      "size": 836,
+      "sha256": "d28579af06340967f7e5438141a3fdf17417d80b16044dc61e47a354d5070aec",
+      "git_blob": "7dbc5c7b117b8d2a68c66cef8f4a154ae957db2b",
+      "destination": "research/results/key_schedule/peeling.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/production_isolation.json",
+      "size": 456,
+      "sha256": "bd0cf49b555210e5762d877173556631f9e5a8369cc9ded6d0e2f37bb56d7406",
+      "git_blob": "4f8eaa03b04d2507fa85bd12f019daebf7e2093c",
+      "destination": "research/results/validation/production_isolation.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/recovery3.json",
+      "size": 3304,
+      "sha256": "2edf439ca88c54e3d39224f9175692edd508b21f711c178a4ff16115e477ee43",
+      "git_blob": "f1eed2e62e872823500563e29057bdff6c22620e",
+      "destination": "research/results/key_schedule/recovery3.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/roundwise.json",
+      "size": 71305,
+      "sha256": "69d9a9cb2ae6c27dab085d3846b1541d12fcd835200af3531aaf2023ca5faddf",
+      "git_blob": "c53edf251e731001c228d8123cd8b73c594f96b0",
+      "destination": "research/results/differential/roundwise.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/solver.json",
+      "size": 76467,
+      "sha256": "0d949e8839f1c79e46f2d0618c0b76a81a1a51b5e953b87556bb8fa9f5225563",
+      "git_blob": "45b0d84151531ea987c9fab6518b087a43cfb82a",
+      "destination": "research/results/key_schedule/solver.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/standard-run.json.gz",
+      "size": 780342,
+      "sha256": "d51f52ebb94e85dd119d5d061a70073e8289e85f290dd474cf4ab26fda7a53d5",
+      "git_blob": "141652f2ce6a5cc626aed773afcdd26f759e074a",
+      "destination": "research/results/validation/standard-run.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/standard-run.json.manifest.json",
+      "size": 4246,
+      "sha256": "c085078621b0639c8a38ceb9f1e0295f1e81b044079a83a53c51c1c11c56f952",
+      "git_blob": "87336b80e196c5db7ec7e7251ece92e77583b7e9",
+      "destination": "research/results/validation/standard-run.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase2/validation.json",
+      "size": 69146,
+      "sha256": "1f4a26df6b640c27f3a3bb2b7f932f24d1598f12568bb09a062c029b512b489d",
+      "git_blob": "3e603e3a2639cd926b18b2f6f9c7a7ab60e30016",
+      "destination": "research/results/validation/validation.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/baseline-verification.json",
+      "size": 832,
+      "sha256": "0ff9648da784c360c65e11c4a7edcde378c966aa4dfa70f0f88e34019865ddef",
+      "git_blob": "0c22a05684379682e55f6a6b5086b02bf2f41702",
+      "destination": "research/results/validation/baseline-verification.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/bounds.json",
+      "size": 66529,
+      "sha256": "c8c526fed3ff91a1c17fab1fc44a64534c91376542b5dffb0c653bd3cf08f05d",
+      "git_blob": "5fc2dbad88a3da3362709e13282a06f8bc82fc0c",
+      "destination": "research/results/structural/bounds.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/ci-history.json",
+      "size": 34717,
+      "sha256": "cc67664a22b99a32191f897dd4e1a8544ea89c228748d191c249539b1a51f535",
+      "git_blob": "76cb470450bebcf9804f42507997a366bc67fe11",
+      "destination": "research/results/validation/ci-history.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/costs.json",
+      "size": 4705,
+      "sha256": "550a850a26492fd0393f78e8ace3f3536d4cdc8cd07c2e1f514f11b09464c07c",
+      "git_blob": "a1686b8030fa91ec806e288ff77bfbfe1949efe5",
+      "destination": "research/results/key_schedule/structure/costs.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/cubes.json.gz",
+      "size": 90727,
+      "sha256": "f519f6c43c27caf07dba7f6d72b1fa83108509e55b749471e84cc2bcb411d82b",
+      "git_blob": "69ce2926e06f01ca17ec85062387db4492594a7d",
+      "destination": "research/results/algebraic/cubes.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/cubes.json.manifest.json",
+      "size": 1040,
+      "sha256": "fc4d6d2d4bad9219925cabf728306bd9fcc08c4e54790a25d5f76e3d411b2366",
+      "git_blob": "bb7b68633f0fd0927463dc8d8658cd9d464b7bc3",
+      "destination": "research/results/algebraic/cubes.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/dependencies.json",
+      "size": 1810,
+      "sha256": "ef244bebb5d0242b7a94a866a7dd20be976a217f04d492283f8d1978ba974112",
+      "git_blob": "ac2639be78808d6e041b3e7d4c714427fb519520",
+      "destination": "research/results/key_schedule/dependencies.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/diffusion.json",
+      "size": 7517,
+      "sha256": "d84b2983bf28b13dbba6bb9733bff3c678bf54017814b4c085628d7758ef70f6",
+      "git_blob": "dfec01a4c486b802814c39cfe6967b04de770e32",
+      "destination": "research/results/structural/diffusion.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/holdout.json.gz",
+      "size": 5181,
+      "sha256": "ed6ca3ecef42dc9d328d6df5ab17be4209c16ccd8445cbae0623b9609bc56183",
+      "git_blob": "e8885ad7fb71865916464d67b34c5f7111f9084f",
+      "destination": "research/results/differential/holdout.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/holdout.json.manifest.json",
+      "size": 1042,
+      "sha256": "84c428533046220a7ee87b979c5827c7da738ae6f834d87524e71e6b72d968bc",
+      "git_blob": "215b6f8ef0ae8a8afae4c89ddb3d2556b2bcb0b2",
+      "destination": "research/results/differential/holdout.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/identities.json",
+      "size": 36333,
+      "sha256": "a212bfa7bb6e7b8a4332e116751bb4de99c6d83e75c9dda8948bc4e503c38177",
+      "git_blob": "d701e7284ef0f68f466337969456a438359b6e18",
+      "destination": "research/results/structural/identities.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/longer-selection.json",
+      "size": 1518,
+      "sha256": "d10dc951709548cda03e03e45db92fb3f047fcaf944504c07225c7524fd5cc49",
+      "git_blob": "a2c34b902b8a1924130270defdd2459f8358ae09",
+      "destination": "research/results/differential/longer-selection.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/longer.json.gz",
+      "size": 44139,
+      "sha256": "ccfd2320f49498dacd8c584c5e247ab34745879d2ae224f739d1adbccd964f88",
+      "git_blob": "a7649cad82150dec37c015f291c0ba4307b9a3d8",
+      "destination": "research/results/differential/longer.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/longer.json.manifest.json",
+      "size": 1042,
+      "sha256": "d01011c6a6d742f151f4ad24a46e25dae01d70fc07a68bc2791c981510a0fc90",
+      "git_blob": "4d1a664574392ce2cf0e07fadfa9b5b2b43f8a9b",
+      "destination": "research/results/differential/longer.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/parity-bound.json",
+      "size": 5958,
+      "sha256": "21f7fd0a9221da0ecbfb36e0ed961983118610e8aef057b2737af3b835a49534",
+      "git_blob": "4bf824c33d15f76751915d59bdc57a449febe98d",
+      "destination": "research/results/differential/parity-bound.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/preserved-baseline.json",
+      "size": 6051,
+      "sha256": "5838e0fb73aead8a5683bb83897c1819ee9d09320a11ee0485f0a52d83e80e45",
+      "git_blob": "bf8a91e738190d42566667f1fa22b14a392bdb81",
+      "destination": "research/results/validation/preserved-baseline.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/probability.json",
+      "size": 34688,
+      "sha256": "1f3f1c27fe798df3a58ff5a65e4b565ecc1bc419b6b9b502d4f2f6b17de27f5b",
+      "git_blob": "692d0587159abb005ab84c7185bcf06ec9430b4d",
+      "destination": "research/results/differential/probability.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/propagation.json",
+      "size": 1846,
+      "sha256": "21a8613e43b03cdeab0057e8f1e3d4c2362ec8d432d64847c21ab5559850c085",
+      "git_blob": "6c54133bc3e053ae8d9d512526208a4c9f19efe2",
+      "destination": "research/results/structural/propagation.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/recovery3-reduced.json.gz",
+      "size": 38041,
+      "sha256": "54319989e0f4211e968756c89c679e5d561ac337912026ec1b16574b62914b0c",
+      "git_blob": "1d6039a00b04208b4c3eb490df48be06ff822798",
+      "destination": "research/results/key_schedule/recovery3-reduced.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/recovery3-reduced.json.manifest.json",
+      "size": 1064,
+      "sha256": "82f18071792024e8fa849decf577076cc6d0a7d88905154a2687b35045820339",
+      "git_blob": "df426e4f3b754792956a11cd469e307ac647b4e4",
+      "destination": "research/results/key_schedule/recovery3-reduced.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/reduced-model-verification.json",
+      "size": 1508,
+      "sha256": "71e4c3bb8bd4ebb6935791d30efc81f2bfe75cadf0bd43d1a94c0794ce0ef5e4",
+      "git_blob": "e19ebd308b805754ecaf6d9ed8fefbe970852b38",
+      "destination": "research/results/key_schedule/reduced-model-verification.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/reduced-search.json.gz",
+      "size": 5026,
+      "sha256": "3399d8baf2005eb937d3c039fe072b163b03e58ef13b949a40650ac9e7aafd27",
+      "git_blob": "102cc2ff936e8ff71bb277c282ee92813a41d8d7",
+      "destination": "research/results/key_schedule/reduced-search.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/reduced-search.json.manifest.json",
+      "size": 1056,
+      "sha256": "8e07b1a1ca5ae1d813f34aef589f860c1c63e9d4a9044f791f6e79b8f642a9d5",
+      "git_blob": "56d72522cc045cdf173daa40549fa84791954c98",
+      "destination": "research/results/key_schedule/reduced-search.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/samples.json.gz",
+      "size": 30372,
+      "sha256": "31e96cf15c616f87a7395cc56f2ccdcf88a685cab6f1960351fae2cea87ddd7a",
+      "git_blob": "c483b5e1d6484f2a04853224b5b88fb806f9aeee",
+      "destination": "research/results/differential/samples.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/samples.json.manifest.json",
+      "size": 1043,
+      "sha256": "e3b710218176a35cb3b1a38605b167803f7e99d474e6e8e7a7a97e5a15b6f1f0",
+      "git_blob": "d43f05eed99ad6a5a2a6a9c5f0569cfe67f66816",
+      "destination": "research/results/differential/samples.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/schedule-algebra.json",
+      "size": 351,
+      "sha256": "9bb0d6577fc1fc01e9b622c0ac98a4e286d2b6f37d902fbc02acc168f3bd92fe",
+      "git_blob": "6af4e888fe1747c38cf0016c984d826aa045b493",
+      "destination": "research/results/tweak_schedule/schedule-algebra.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/schedule.json.gz",
+      "size": 11662,
+      "sha256": "08ec228035d25f063762a19dfb3aca6d97f7871e71415ca228450e1996a0ad7e",
+      "git_blob": "67c15f0877222a1a7c114a70b381422d678e4e2a",
+      "destination": "research/results/tweak_schedule/schedule.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/schedule.json.manifest.json",
+      "size": 1045,
+      "sha256": "dbb332f8c5417fa5420216cda8a67ed44c65cf74c324819882947650acf1a31e",
+      "git_blob": "7cc826a29a11182432f138fa7461f0b86263baf2",
+      "destination": "research/results/tweak_schedule/schedule.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/signatures.json",
+      "size": 21367,
+      "sha256": "b736ca720947ee66759024da993b1d3b095fec741353ed08de783afed374e71f",
+      "git_blob": "7c207cae73eb0b0a4fd7a7ede18107a147123e27",
+      "destination": "research/results/key_schedule/signatures.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/standard-run.json.gz",
+      "size": 243530,
+      "sha256": "c7ebeead45ba67e760f2818dbb8d07495474d4083945ce4412a04d13a1d4444f",
+      "git_blob": "ebb114bd9a1bc2e0cc7215536836cc47c218a770",
+      "destination": "research/results/validation/structure/standard-run.json.gz",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/standard-run.json.manifest.json",
+      "size": 6446,
+      "sha256": "cb9ad17dd4a8ee79d40325e5b6177b8bd549aea1e7ac7871fcf5965f37663e30",
+      "git_blob": "e28fe2bbecb98d51255cef8ccdc74c50c18d8d06",
+      "destination": "research/results/validation/structure/standard-run.json.manifest.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/results/phase3/verification.json",
+      "size": 1415,
+      "sha256": "96a7cafd08ecf02dbe31dc4994ba2b9c497c8967742e98ec9ecd1f3b2156288c",
+      "git_blob": "d8e541553ccce64be9e61de1accffd28b3a0d95f",
+      "destination": "research/results/validation/verification.json",
+      "source_archived": false,
+      "kind": "evidence",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/run.py",
+      "size": 2964,
+      "sha256": "e87562e6c52d6526d348e77928000ea98cec971e622740f79e2844a1ec388d56",
+      "git_blob": "436c10e6ffba7f40d92b3b000ddb4398b32e2e95",
+      "destination": "research/experiments/baseline_suite.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "research/timer.h",
+      "size": 583,
+      "sha256": "aad6355b363b1330c64341add1100187b9ab544a6e83b0317865b6302cb8b23d",
+      "git_blob": "98c2d14021c247d763d990955984216766177fbc",
+      "destination": "research/common/timer.h",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "relocated"
+    },
+    {
+      "path": "research/worker.c",
+      "size": 3271,
+      "sha256": "113d76c20c9c253c7f8d54eec8d633013aaa99c65907e334f3280befac4a71e6",
+      "git_blob": "1487b58e95953af063cbf4c3ee8b2c9aec57c816",
+      "destination": "research/common/baseline_worker.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "relocated"
+    },
+    {
+      "path": "src/df_memory.h",
+      "size": 464,
+      "sha256": "040d1efc173a2e7fb10e828ea907dd557431442f42a395e07ef3c3b1adc0b552",
+      "git_blob": "ee074079dac5746e55076ecf4a83e05f6afb8419",
+      "destination": "src/df_memory.h",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "src/dualform.c",
+      "size": 3804,
+      "sha256": "0c27f22c0e736a3ae7732f1ba6ddca730ed483561f4559c9ea27fecb3f8ce4b8",
+      "git_blob": "7de08a7ca8d0228ca46694ad233e1b18979c0c28",
+      "destination": "src/dualform.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "src/dualform_core.c",
+      "size": 1509,
+      "sha256": "1e8127741baa3f4d2e0e614d2772d563244a7ed121d33ee5616bcdae3d121fc0",
+      "git_blob": "4c8c26d6e52c4c284275c578556ab2fa0000f68b",
+      "destination": "src/dualform_core.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "src/dualform_internal.h",
+      "size": 1187,
+      "sha256": "12e156839e5974c21f35779e7559120b4bfc9eecf50fed47bd525021f1727448",
+      "git_blob": "d02441764df4c6b45d102ab4e6c2fb4e58556a8a",
+      "destination": "src/dualform_internal.h",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "src/shake256.c",
+      "size": 669,
+      "sha256": "aa091fa81675a14cf21268cd8d1074dfbe7b04d41bd6f2b606f69a6996faa1c4",
+      "git_blob": "85618e31a3cd82ea0eed952bfe756772680e8cb9",
+      "destination": "src/shake256.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "src/shake256.h",
+      "size": 247,
+      "sha256": "e94c211a5400f6d25973ba81a677e0528e2249313c50360ffd888bce821d9503",
+      "git_blob": "dfc58dffc295118e67b015bda127ef955db6f3d3",
+      "destination": "src/shake256.h",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/check_configurations.py",
+      "size": 2561,
+      "sha256": "286ff0f6e406e21c23a994c5b41922546c4161eacf334cb0288efd18038823fa",
+      "git_blob": "9dda020e2aa16dce3d2ee6ebff0b2372c3a1a1dc",
+      "destination": "tests/check_configurations.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "tests/check_differential.py",
+      "size": 1104,
+      "sha256": "9e57f636ebb7cc37cdb60a5e7db9f9a2c9f3d9aacf63ce6e555b25f2fae37496",
+      "git_blob": "84bfbc9412f34cf22d91651f92c78b185f9c7e86",
+      "destination": "tests/check_differential.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/check_install.py",
+      "size": 2173,
+      "sha256": "699bc2f6649e3dbbf787e4514179a3c19112952094c4e9c479f8360cf357d3b1",
+      "git_blob": "a5fcfe4bbd7f29a02740358836f277a943f82162",
+      "destination": "tests/check_install.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "tests/check_phase2_reproduction.py",
+      "size": 1860,
+      "sha256": "0969abc1a3e97b78a830aa646cec27abbd3073ee55e84292bfd09cc0706c1db8",
+      "git_blob": "2932fe12acf8d367ef1455254307a5c820236b59",
+      "destination": "tests/check_phase2_reproduction.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "tests/check_vectors.py",
+      "size": 964,
+      "sha256": "0123868ff4ffd0bc5ed6cd1416038008a7796a602ed5176639d675907ff717f6",
+      "git_blob": "e57806dae098518a6beb0c57511c33d63b49ffbd",
+      "destination": "tests/check_vectors.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/compare_research.py",
+      "size": 1062,
+      "sha256": "30b6fa5174169133ccedee81f6a057e1a19e170feeadee843e3828906e700a0b",
+      "git_blob": "6172a4279015a0b1459be41bb1de5dc9cae34a49",
+      "destination": "tests/compare_research.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "tests/failure_hooks.c",
+      "size": 573,
+      "sha256": "fb45fc930ccfb860accc7ec7ff48d190afe1a075811c167821fe3a93f5f51655",
+      "git_blob": "6cb1a639fbbb4ba8d56faf482e7b00ab5756ff25",
+      "destination": "tests/failure_hooks.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/reference.py",
+      "size": 2432,
+      "sha256": "ffbbab5e7b70356fc5d9c7224da56bbafb9489ec0859fe7880b6e4a4b8884ae8",
+      "git_blob": "b9fb1938f1c87e34941c2bbc3c98e94d76bb5ec6",
+      "destination": "tests/reference.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/research_helpers.h",
+      "size": 1071,
+      "sha256": "bae9e91d44e519e92c9cf4f750e3764f3e34035fb6f75e4255de0be87a8d1a14",
+      "git_blob": "74a8426757eda3b067691012ca98a545904bcbcc",
+      "destination": "tests/research_helpers.h",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_bench_accounting.c",
+      "size": 693,
+      "sha256": "2f49984bce1f42489973325f83d9b1734e9aaa84e6d154b8482005dae8592f8a",
+      "git_blob": "1197559ab324b1c5acc909b1c50c57c90f36fa87",
+      "destination": "tests/test_bench_accounting.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_bench_schema.py",
+      "size": 880,
+      "sha256": "69677c2654dd5cd690705ff4c75efad50de43f76785d6bb5bcc38a5162dc9b6a",
+      "git_blob": "235021a53121a6a44e0a21426a4ea1b95282845c",
+      "destination": "tests/test_bench_schema.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_buffers.c",
+      "size": 2266,
+      "sha256": "f35d00f4a7b9cc6f509dd1ae6fa86d05c48eb9db331181f703f104aeefc5722c",
+      "git_blob": "248f0f965a7f9c8751b47d72914db4dc1c66cc15",
+      "destination": "tests/test_buffers.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_encrypt.c",
+      "size": 1341,
+      "sha256": "431fa3c2f2391133c1e4c1ae4c239097dc5a93c2d67c6739c5b811674bbe9b5c",
+      "git_blob": "92e5a2011adfec0474f8c4abf72f3a596ebed887",
+      "destination": "tests/test_encrypt.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_failures.c",
+      "size": 1430,
+      "sha256": "7e81b34480d82930e4673bfcac9e2d67514cd5375fcc47d04b5974afd2c00e7c",
+      "git_blob": "af08c9bd221be36a58055a64d9ca07e5e0fd181b",
+      "destination": "tests/test_failures.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_key.c",
+      "size": 892,
+      "sha256": "8e49d593b5d57a63e9d4e47417fb80522b1e2314f472c449a65961ef68f3c972",
+      "git_blob": "54d8fd4553156469d418de1d942b72627d405ce2",
+      "destination": "tests/test_key.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_lifetime.c",
+      "size": 644,
+      "sha256": "f9138756d5d484aec9a6ce5976f4bd67101bac7df6d3fb449ac571db74d2519b",
+      "git_blob": "ba421613e86f4749b38f37432ff9ef6c15e5c09c",
+      "destination": "tests/test_lifetime.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_phase2_checkpoints.py",
+      "size": 2245,
+      "sha256": "62fb24c8d9e116a27089bbf089f9e216ece9e9528df77580def7de43ad06334a",
+      "git_blob": "d91943b2b40a91f615650d09d67d6c3209ea3561",
+      "destination": "tests/research/test_transcript_checkpoints.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "tests/test_phase2_findings.py",
+      "size": 2430,
+      "sha256": "13e9c638eb9a15f2f8156aaf05fbb35f7472d9bd11a7cdca52565ad88a98b292",
+      "git_blob": "537a44492088b264d5f8ae053478e4e01b75bc2a",
+      "destination": "tests/research/test_transcript_findings.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "tests/test_phase2_recovery.py",
+      "size": 933,
+      "sha256": "6958ac244145b75949f01cb11e5679c99771dafd27ed8fc969e834dc422d31ca",
+      "git_blob": "288a65209145df46b510d9debc4468dd3717399f",
+      "destination": "tests/research/test_transcript_recovery.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "tests/test_phase2_statistics.py",
+      "size": 1773,
+      "sha256": "4dc049a11d2e91c8f225758ecec1dd4fbde0592c732d8fd6843a9cfd991fdc7a",
+      "git_blob": "88c75189c6d90ee7c3608e051ab6d8e5f7eb1fc9",
+      "destination": "tests/research/test_transcript_statistics.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "tests/test_phase2_worker.py",
+      "size": 1123,
+      "sha256": "ba0f9f3678d397540877f7ac6903a8df3d03a0a74e2ce5ad3ec35a37d7771f5d",
+      "git_blob": "7cd3b75229b4f68900e1e208e70bb65669fdb7ac",
+      "destination": "tests/research/test_transcript_worker.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "tests/test_prepared.c",
+      "size": 999,
+      "sha256": "f54054e981e20ea84c06717c4bfdc11ac50117f03d9118f7610e3ee7358bc5ce",
+      "git_blob": "cc295896559b7477f9320198674cd4affb865991",
+      "destination": "tests/test_prepared.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_primitives.c",
+      "size": 627,
+      "sha256": "cd8a6baaad22bd5c59c4a10ae7ac5d633558836b073ad157be693eb1be989e5f",
+      "git_blob": "f7ff2cf03f54507735dc1e4a5f8832235443b0df",
+      "destination": "tests/test_primitives.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_research_budget.py",
+      "size": 1749,
+      "sha256": "5c4160379733e53c7f8d0ea00537c367dfadbc974eaa1722e866b7a9d9466cfc",
+      "git_blob": "39d63ba53a822db76e67c08400b6e48501727646",
+      "destination": "tests/test_research_budget.py",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "refactored"
+    },
+    {
+      "path": "tests/test_rounds.c",
+      "size": 828,
+      "sha256": "908791ce3cbd7739353d825c4eb8458b10038c4ad624aff66f6703f5916ac514",
+      "git_blob": "4b456455e61999dd5ef62b0f1bac21f39ea1469c",
+      "destination": "tests/test_rounds.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_shake.c",
+      "size": 631,
+      "sha256": "b4a5a51df843c47dcfd9022cf96f0f230255607104c5e2547637779aeeb9c3b9",
+      "git_blob": "103ba4e62266af5f0cdf6c7f8f297a831e6d16ca",
+      "destination": "tests/test_shake.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_substitute.c",
+      "size": 414,
+      "sha256": "387cedf2d8fd5ea4c5e69fb8f38dda32fe61b929c0fd2206815b6f647699e0c9",
+      "git_blob": "80ed7cdc5b73548a804190f6d5364a3ab67cf40b",
+      "destination": "tests/test_substitute.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_tweak.c",
+      "size": 607,
+      "sha256": "84bb7b45a7aaac6e2a9044582de135e0c85f19b476c8458eb07832882e1c1af8",
+      "git_blob": "f857918e232c510f93bcd21108f71c7e1f752265",
+      "destination": "tests/test_tweak.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/test_width.c",
+      "size": 351,
+      "sha256": "54b7c34ca04fc769b609f15d4b8d0299a1a41d47f0fae2297f9934124fb60ace",
+      "git_blob": "7f94d1a3916481bdb1ea78800a9ff1362a0ac985",
+      "destination": "tests/test_width.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/vector_runner.c",
+      "size": 1688,
+      "sha256": "19908311a6ff27bb29792ce52138ea25ddc38b7c2523d73f91b68838c94362ce",
+      "git_blob": "5124f2a5b3f842058d32d6039af055a4f6e71e31",
+      "destination": "tests/vector_runner.c",
+      "source_archived": true,
+      "kind": "source",
+      "disposition": "unchanged"
+    },
+    {
+      "path": "tests/vectors.json",
+      "size": 1228,
+      "sha256": "394c03de660ca7fd50a24a3af12bb5cf03782a855a7a0854c1bd1cbf017eee13",
+      "git_blob": "f1df6c7f053f141cab257102c441fcb10f2979ea",
+      "destination": "tests/vectors.json",
+      "source_archived": true,
+      "kind": "evidence",
+      "disposition": "unchanged"
+    }
+  ]
+}

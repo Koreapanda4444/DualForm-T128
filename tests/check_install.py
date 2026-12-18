@@ -1,3 +1,11 @@
+
+# Allow direct script execution and qualified package imports from any working directory.
+import sys as _sys
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]
+if str(_REPO_ROOT) not in _sys.path:
+    _sys.path.insert(0, str(_REPO_ROOT))
+from research.common.layout import resolve as _relocate, glob_paths as _glob_paths, command_arg as _command_arg, copy_group as _copy_group
 import argparse
 import subprocess
 import tempfile
@@ -5,20 +13,20 @@ import shutil
 from pathlib import Path
 p=argparse.ArgumentParser();p.add_argument('--build',required=True);p.add_argument('--config',default='Release');p.add_argument('--cmake',default='cmake');p.add_argument('--ctest',default='ctest');p.add_argument('--openssl-root',required=True)
 a=p.parse_args()
-source=Path(__file__).resolve().parents[1]
+source=_REPO_ROOT
 cache={}
-for line in (Path(a.build)/'CMakeCache.txt').read_text(encoding='utf-8').splitlines():
+for line in _relocate(Path(a.build) / 'CMakeCache.txt').read_text(encoding='utf-8').splitlines():
     if line and not line.startswith(('#','//')) and ':' in line and '=' in line:
         name,value=line.split('=',1);cache[name.split(':',1)[0]]=value
 with tempfile.TemporaryDirectory(prefix='install-check-',dir=a.build) as temp:
     stage=Path(temp)/'stage';prefix=Path(temp)/'relocated';consumer=Path(temp)/'consumer'
     def run(*cmd):subprocess.run(cmd,check=True)
-    run(a.cmake,'--install',a.build,'--prefix',str(stage),'--config',a.config)
+    run(a.cmake,'--install',a.build,'--prefix',str(_command_arg(stage)),'--config',a.config)
     stage.rename(prefix)
-    assert sorted(x.relative_to(prefix).as_posix() for x in prefix.rglob('*.h'))==[cache['CMAKE_INSTALL_INCLUDEDIR']+'/dualform.h']
-    assert not list(prefix.rglob('*internal*')) and not list(prefix.rglob('*research*'))
+    assert sorted((x.relative_to(prefix).as_posix() for x in _glob_paths(prefix, '*.h', recursive=True)))==[cache['CMAKE_INSTALL_INCLUDEDIR']+'/dualform.h']
+    assert not list(_glob_paths(prefix, '*internal*', recursive=True)) and not list(_glob_paths(prefix, '*research*', recursive=True))
     copied_source=Path(temp)/'source'
-    shutil.copytree(source/'examples/consumer',copied_source)
+    _copy_group(source/'examples/consumer',copied_source)
     platform_args=[]
     if cache.get('CMAKE_GENERATOR'):platform_args+=['-G',cache['CMAKE_GENERATOR']]
     for flag,name in (('-A','CMAKE_GENERATOR_PLATFORM'),('-T','CMAKE_GENERATOR_TOOLSET')):
@@ -26,7 +34,7 @@ with tempfile.TemporaryDirectory(prefix='install-check-',dir=a.build) as temp:
     for name in ('CMAKE_C_COMPILER','CMAKE_TOOLCHAIN_FILE','VCPKG_TARGET_TRIPLET','OPENSSL_ROOT_DIR'):
         if cache.get(name):platform_args+=['-D'+name+'='+cache[name]]
     if a.openssl_root:platform_args+=['-DOPENSSL_ROOT_DIR='+a.openssl_root]
-    run(a.cmake,'-S',str(copied_source),'-B',str(consumer),'-DCMAKE_PREFIX_PATH='+str(prefix),'-DCMAKE_BUILD_TYPE='+a.config,*platform_args)
-    run(a.cmake,'--build',str(consumer),'--config',a.config)
-    run(a.ctest,'--test-dir',str(consumer),'-C',a.config,'--output-on-failure')
+    run(a.cmake,'-S',str(_command_arg(copied_source)),'-B',str(_command_arg(consumer)),'-DCMAKE_PREFIX_PATH='+str(_command_arg(prefix)),'-DCMAKE_BUILD_TYPE='+a.config,*platform_args)
+    run(a.cmake,'--build',str(_command_arg(consumer)),'--config',a.config)
+    run(a.ctest,'--test-dir',str(_command_arg(consumer)),'-C',a.config,'--output-on-failure')
 print('Installed public header/package/library consumed by an independent CMake project; KAT passed')
