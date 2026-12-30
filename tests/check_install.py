@@ -31,7 +31,7 @@ with tempfile.TemporaryDirectory(prefix='install-check-',dir=a.build) as temp:
     if cache.get('CMAKE_GENERATOR'):platform_args+=['-G',cache['CMAKE_GENERATOR']]
     for flag,name in (('-A','CMAKE_GENERATOR_PLATFORM'),('-T','CMAKE_GENERATOR_TOOLSET')):
         if cache.get(name):platform_args+=[flag,cache[name]]
-    for name in ('CMAKE_C_COMPILER','CMAKE_TOOLCHAIN_FILE','VCPKG_TARGET_TRIPLET','OPENSSL_ROOT_DIR'):
+    for name in ('CMAKE_C_COMPILER','CMAKE_TOOLCHAIN_FILE','VCPKG_TARGET_TRIPLET','OPENSSL_ROOT_DIR','CMAKE_C_FLAGS','CMAKE_EXE_LINKER_FLAGS'):
         if cache.get(name):platform_args+=['-D'+name+'='+cache[name]]
     if a.openssl_root:platform_args+=['-DOPENSSL_ROOT_DIR='+a.openssl_root]
     run(a.cmake,'-S',str(_command_arg(copied_source)),'-B',str(_command_arg(consumer)),'-DCMAKE_PREFIX_PATH='+str(_command_arg(prefix)),'-DCMAKE_BUILD_TYPE='+a.config,*platform_args)
