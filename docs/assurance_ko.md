@@ -81,3 +81,9 @@ sanitizer로 계측한 static 라이브러리를 일반 link 옵션의 소비자
 ## API 경계 행렬
 
 `test_api_matrix`는 encrypt/decrypt 각각33개 입력 offset×33개 출력 offset, 합2178개의 실제 버퍼 배치를 검사한다. 정확한 in-place와 인접 비중첩은 정상 출력, 부분 중첩은 전체 버퍼 보존을 기대한다. SIZE_MAX 길이와 capacity의 의미를 분리하고, 실제로 쓰는16B 바깥 canary를 확인한다. 내부 컨텍스트와의 중첩은 별도 white-box 검사로 원본 보존을 확인한다. 기존 NULL·용량·모든 실패 gate 주입 검사는 그대로 유지한다.
+
+## 동시 호출 계약과 시험
+
+생산 객체는 생성 뒤 불변이다. 각 block 호출은 지역 변수와 별도 입출력만 쓰며 전역 가변 데이터는 테스트용 failure hook 외 생산 경로에 없다. `test_concurrency`는 생산 라이브러리에 링크하여8개 thread의4096개 공유 prepared-context 왕복과128개 동시 준비/해제를 실행한다. 단일 thread에서 미리 계산한2048개 암호문과도 비교한다. 테스트 전용 가변 hook을 병렬 라이브러리로 사용하지 않는다.
+
+불변 key/tweak 컨텍스트를 공유할 때도 해제·사용 중 객체 변경·같은 출력 버퍼 쓰기는 호출자가 동기화한다. OpenSSL은 thread-enabled build가 필요하며, 전역 provider 재설정/cleanup을 다른 호출과 경쟁시키지 않는다. [OpenSSL thread 문서](https://docs.openssl.org/3.0/man7/openssl-threads/)의 객체별 동기화 한계를 따른다. 실제 TSan 결과와 외부 OpenSSL 비계측 영역의 한계는 별도로 기록한다.
