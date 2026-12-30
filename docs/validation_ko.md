@@ -46,7 +46,7 @@ Linux GCC/Clang에서 `-DCRYPTO_ENABLE_SANITIZERS=ON`으로 별도 Debug 빌드 
 
 [워크플로](../.github/workflows)는 제품·설치·연구 회귀를 검사한다. 개별 실행의 통과 상태는 그commit의 GitHub Actions에서 확인한다. 역사적 측정/검증 기록은 source commit과 함께 증거 archive에 보존되며 현재 HEAD의 실행으로 표현하지 않는다.
 
-## 통합 배치의 실제 검증
+## 이전 통합 배치의 검증 기록
 
 Linux x86-64·GCC14.2·OpenSSL3.5.10·Python3.12.16에서 다음을 실행했다.
 
@@ -64,3 +64,42 @@ Linux x86-64·GCC14.2·OpenSSL3.5.10·Python3.12.16에서 다음을 실행했다
 ## 구현 검증의 증거 수준
 
 기능 시험·모델 증명·외부 의존성과 미검증 범위는 [구현 검증](assurance_ko.md)의 주장 분류를 따른다. 유한 C/Python 대조나 sanitizer 무진단은 전 입력의 C 프로그램 증명이 아니다.
+
+## 기능적 정확성의 재현
+
+아래 명령은 검증 대상 Git SHA로 checkout한 소스에서 실행한다. 새 빌드 경로를 사용하며, 저장소의 연구 실행 옵션은 끈다. 실제 커밋·도구 버전·명령·원시 결과는 단계별 제출 검증 자료에 기록한다. 같은 기능 결과를 재현하는 절차이며 모든 환경에서 같은 바이너리 바이트·실행 시간을 생성한다는 주장은 아니다.
+
+```sh
+python -m pip install -r tests/formal/requirements.txt
+cmake -S . -B build-correctness -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=OFF -DCRYPTO_VERIFY_FORMAL=ON
+cmake --build build-correctness --config Release --parallel 4
+ctest --test-dir build-correctness -C Release --output-on-failure
+cmake --build build-correctness --config Release --target check-differential check-library-configurations
+```
+
+`check-differential`은 이름과 달리 공격 실험이 아니라 C/Python의 동일 입력 기능 대조다. 1024개 key/tweak/plaintext 조합,24576개 서브키,25600개 prefix와 양방향 복원 결과를 확인한다. `CRYPTO_VERIFY_FORMAL`은 기본OFF이고, 고정된 선택 의존성은 `z3-solver==5.4.1.0`이다. 모델 질의는 UNSAT만 통과하며 SAT·unknown·timeout은 실패다. 실제 C 소스 전체의 기계적 동치 증명으로 해석하지 않는다.
+
+2026-12-30 로컬 검증 환경은 Linux x86-64, GCC14.2.0, CMake/CTest4.5.1, OpenSSL3.5.10, Python3.12.16, Z3 5.4.1이다. 외부 OpenSSL·compiler·solver의 내부 구현과 호출자 메모리 유효성은 신뢰 경계에 남는다.
+
+## 분리된 sanitizer와 최적화 검사
+
+선택 실행기의 JUnit 기록에는 CTest3.21 이상이 필요하다. 각 모드는 다른 새 하위 디렉터리에 구성되며 모든 명령·진단·개별 시험 상태가 남는다.
+
+```sh
+python tests/check_sanitizers.py --root build-memory --mode address
+python tests/check_sanitizers.py --root build-memory --mode undefined
+python tests/check_sanitizers.py --root build-memory --mode leak
+python tests/check_sanitizers.py --root build-memory --mode thread
+python tests/check_optimizations.py --root build-opt-gcc --compiler gcc
+python tests/check_optimizations.py --root build-opt-clang --compiler clang
+```
+
+결과 JSON의 PASS/FAIL/BLOCKED를 읽는다. 로컬 실행기는 알려진 runtime 차단을 BLOCKED로 기록하고 작업 계속을 위해 종료0을 사용할 수 있으므로 종료 코드만으로 통과를 판단하지 않는다. address 모드는 명시적으로 `detect_leaks=0`이며 누수 검사가 아니다. leak 모드와 원격 CI는 누수 검출을 켜고 별도 판정한다. 실제 메모리/UB/race/누수 진단은 FAIL이다. 외부 OpenSSL 바이너리 전체가 sanitizer로 계측된 것은 아니다.
+
+최적화 실행기는 O0/O1/O2/O3/Os와 선택 LTO의 실제 CTest·고정 KAT·동일 입력 C/Python 대조를 수행한다. 기존 결과 경로 재사용은 거부한다. Clang bitcode archive를 설치 검사할 때도 부모와 같은 IPO 및 링크 설정을 전달한다. 실패한 구성을 건너뛰어 성공으로 표시하지 않는다.
+
+CI는 기존 `ci.yml` 하나에서 Linux GCC/Clang Debug·Release, native Linux ARM64 Debug·Release, Windows MSVC, macOS Apple Clang, 별도 ASan/UBSan/LSan/TSan, 선택적 모델 검증과 최적화를 실행한다. native ARM64 job은 `platform.machine()`을 실제로 검사한다. 워크플로 파일 존재나 교차 컴파일 성공을 실제 실행 통과와 혼동하지 않는다. 원격 job·소스 SHA·로그와 로컬 환경 제한은 따로 보존한다.
+
+## 변경 금지 자료의 바이트 확인
+
+`docs/assurance-baseline.json`은 4차 검증 시작점의 규범 명세, 공개 헤더, 생산 소스, Python reference, 고정 벡터 및 역사적 결과의93개 SHA-256을 고정한다. 기존 `evidence_relocation` 시험은 저장 증거/생산 코어/규범 절과 변조 거부를 검사한다. 제출 자료의 기준~최종 Git diff로 전체 `research/`의 원본 보존도 별도로 확인한다. 해시 일치는 내용의 보존 근거이며 저장된 연구 결론의 새로운 검증이나 재실행을 뜻하지 않는다.
