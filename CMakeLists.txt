@@ -284,3 +284,6 @@ if(BUILD_TESTING)
     COMMAND ${CMAKE_CTEST_COMMAND} --test-dir ${CMAKE_CURRENT_BINARY_DIR} -C $<CONFIG> -L implementation --output-on-failure
     VERBATIM)
 endif()
+if(BUILD_TESTING)
+  df_test(test_serialization)
+endif()
