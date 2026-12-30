@@ -269,3 +269,6 @@ if(BUILD_TESTING)
       --root ${CMAKE_CURRENT_BINARY_DIR}/library-configuration-tests --source ${CMAKE_CURRENT_SOURCE_DIR} --cmake ${CMAKE_COMMAND} --assurance-only
     VERBATIM)
 endif()
+if(BUILD_TESTING)
+  df_test(test_api_surface)
+endif()
