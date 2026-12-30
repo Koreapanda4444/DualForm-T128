@@ -12,6 +12,8 @@ jobs:
           - {os: ubuntu-latest, cc: gcc, build_type: Release}
           - {os: ubuntu-latest, cc: clang, build_type: Debug}
           - {os: ubuntu-latest, cc: clang, build_type: Release}
+          - {os: ubuntu-24.04-arm, cc: gcc, build_type: Debug}
+          - {os: ubuntu-24.04-arm, cc: gcc, build_type: Release}
           - {os: macos-latest, cc: clang, build_type: Release}
           - {os: windows-latest, cc: cl, build_type: Release}
     runs-on: ${{ matrix.os }}
@@ -20,6 +22,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Verify native ARM64
+        if: contains(matrix.os, '-arm')
+        shell: bash
+        run: python -c "import platform; print(platform.platform(), platform.machine()); assert platform.machine().lower() in ('aarch64', 'arm64')"
       - name: Linux toolchain
         if: runner.os == 'Linux'
         shell: bash
