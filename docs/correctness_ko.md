@@ -35,3 +35,11 @@ LE64(b)=Σ_{i=0}^7 b_i·2^(8i)로 정의한다. 각 b_i<256이므로 합은2^64 
 ## 정렬과 실제 바이트 시험
 
 `test_serialization`은32/64비트의 각 바이트 위치256값을8개 정렬 offset에서 검사한다(24576개 저장/읽기 사례). 쓰기 대상 바깥 canary를 확인하고 기대 little-endian 바이트 배열과 직접 대조한다. 다섯 word 패턴×256회전수×두 폭의2560개 회전은 단일 비트 회전 반복의 별도 계산과 대조한다. 표본 시험과 위 모든 값에 대한 직렬화 정리는 서로 다른 근거다.
+
+## 도구 선정
+
+Lean4/Rocq, Why3/Frama-C/CBMC와 고정 폭 SMT 모델을 검토했다. 저장소에는 전자의 proof 환경·C/OpenSSL 모델이 없으며 해당 실행 파일도 현재 환경에 설치되어 있지 않다. 실제 C 전체를 증명하려면 OpenSSL·할당·호출자 메모리의 모델과 별도 C 의미론 대응이 필요하다.
+
+이번 범위는 이미 저장소가 사용하는 버전의 Z3 `5.4.1.0`으로 명시적인 고정 폭 기능 모델을 검증하는 최소 구성으로 정했다. [공식 bit-vector 설명](https://microsoft.github.io/z3guide/docs/theories/Bitvectors/)의 모듈러 비트벡터를 사용한다. 연구 실행기나 공격 모델을 import하지 않는다. 새 verifier는 `tests/formal`에 두고 기본 라이브러리에 의존성을 추가하지 않는다.
+
+solver의 UNSAT 판정은 해당 모델·가정 하의 반례 부재다. 독립 proof certificate checker나 C 소스 전체의 기계적 동치 증명으로 표시하지 않는다.
