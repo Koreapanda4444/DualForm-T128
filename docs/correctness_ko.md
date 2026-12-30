@@ -43,3 +43,15 @@ Lean4/Rocq, Why3/Frama-C/CBMC와 고정 폭 SMT 모델을 검토했다. 저장�
 이번 범위는 이미 저장소가 사용하는 버전의 Z3 `5.4.1.0`으로 명시적인 고정 폭 기능 모델을 검증하는 최소 구성으로 정했다. [공식 bit-vector 설명](https://microsoft.github.io/z3guide/docs/theories/Bitvectors/)의 모듈러 비트벡터를 사용한다. 연구 실행기나 공격 모델을 import하지 않는다. 새 verifier는 `tests/formal`에 두고 기본 라이브러리에 의존성을 추가하지 않는다.
 
 solver의 UNSAT 판정은 해당 모델·가정 하의 반례 부재다. 독립 proof certificate checker나 C 소스 전체의 기계적 동치 증명으로 표시하지 않는다.
+
+## 기계 판정과 신뢰 경계
+
+`tests/formal/verify.py`는32/64비트 직렬화 양방향, C형 바이트 shift/LE 대응, 전 회전수의 회전식, 비overflow 동일16B 영역의 겹침, 한 단계 및24단계 양방향 복원을 검사한다. Boolean 치환 모델/표 치환, E, 32비트 G/64비트 축소 명세의 동치도 포함하여17개 반례 질의가 모두 UNSAT였다.
+
+회전·주소 계산과 함수 대응은 명시적 bit-vector 연산이며, 라운드는 임의 결정적64비트 함수에 대해 검사한다. F 자체의 역함수를 공리로 넣지 않는다. C Boolean 식을 옮긴 모델과 규범 치환표를 별도 표현으로 둔다. 모델을 옮기는 사람·Python/Z3 API·Z3의 UNSAT 판정은 신뢰 대상이다. 독립 certificate checker는 사용하지 않았다.
+
+`tests/formal/correspondence.py`는 실제 생산 라이브러리에 링크한 얇은 runner와 기존 Python reference, SMT 모델의1024개 word·3072개 함수값을 대조했다. 입력 공간 전체의 C 소스 동치성, 컴파일러 의미론, OpenSSL 내부 구현, 임의 메모리 포인터, 스케줄 할당 실패의 전 상태 공간을 기계 증명한 것은 아니다. C/Python의1024개 컨텍스트·25prefix 비교도 별도의 유한 정합성 근거다.
+
+별도의 sorry/admit/Admitted나 그와 같은 미완성 proof를 성공으로 취급하지 않는다. 모든 질의는 결과가 UNSAT일 때만 통과하고 SAT·unknown·timeout은 실패한다. 타입/길이 보존은 고정 폭 타입에 의한 모델 속성으로 분류하며 실제 할당 영역의 유효성을 대신하지 않는다.
+
+기계 검증의 결과 파일에는 도구 버전·질의 SHA-256·이름·실행 시간과 적용 가정을 남긴다. 원시 질의와 실행 로그는 build 디렉터리 및 제출 ZIP에 두어 기본 소스 저장소에 대량 로그를 추가하지 않는다.
