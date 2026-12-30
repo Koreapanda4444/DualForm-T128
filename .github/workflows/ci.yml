@@ -43,3 +43,15 @@ jobs:
       - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=OFF -DCRYPTO_BUILD_BENCHMARKS=ON -DCRYPTO_ENABLE_SANITIZERS=ON
       - run: cmake --build build --parallel 4
       - run: ctest --test-dir build --output-on-failure
+
+  formal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r tests/formal/requirements.txt
+      - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=OFF -DCRYPTO_VERIFY_FORMAL=ON
+      - run: cmake --build build --parallel 4
+      - run: ctest --test-dir build -L formal --output-on-failure

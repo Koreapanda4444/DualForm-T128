@@ -55,3 +55,14 @@ solver의 UNSAT 판정은 해당 모델·가정 하의 반례 부재다. 독립 
 별도의 sorry/admit/Admitted나 그와 같은 미완성 proof를 성공으로 취급하지 않는다. 모든 질의는 결과가 UNSAT일 때만 통과하고 SAT·unknown·timeout은 실패한다. 타입/길이 보존은 고정 폭 타입에 의한 모델 속성으로 분류하며 실제 할당 영역의 유효성을 대신하지 않는다.
 
 기계 검증의 결과 파일에는 도구 버전·질의 SHA-256·이름·실행 시간과 적용 가정을 남긴다. 원시 질의와 실행 로그는 build 디렉터리 및 제출 ZIP에 두어 기본 소스 저장소에 대량 로그를 추가하지 않는다.
+
+## 재현
+
+```sh
+python3 -m pip install -r tests/formal/requirements.txt
+cmake -S . -B build-proof -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=OFF -DCRYPTO_VERIFY_FORMAL=ON
+cmake --build build-proof --parallel 4
+ctest --test-dir build-proof -L formal --output-on-failure
+```
+
+`verify-correctness` target은 모델만 검사한다. C 대응 시험은 BUILD_TESTING의 runner를 사용한다. 옵션 기본값은OFF다. 라이브러리 전용 BUILD_TESTING=OFF 구성은 Python/solver가 없어도 가능하며 자동 설치나 네트워크 다운로드를 하지 않는다. solver 질의당120초·512MiB 한도와 CTest300초 한도를 두고 시간 한도를 증명 통과로 처리하지 않는다.

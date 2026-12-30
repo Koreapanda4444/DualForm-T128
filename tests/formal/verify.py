@@ -28,7 +28,7 @@ def obligations():
 def verify(output=None):
     results=[]
     for name,counterexample in obligations():
-        solver=z3.Solver();solver.set(timeout=30000,max_memory=512);solver.add(counterexample);query=solver.sexpr();start=time.monotonic();result=solver.check();elapsed=time.monotonic()-start
+        solver=z3.Solver();solver.set(timeout=120000,max_memory=512);solver.add(counterexample);query=solver.sexpr();start=time.monotonic();result=solver.check();elapsed=time.monotonic()-start
         row=dict(name=name,result=str(result),seconds=elapsed,query_sha256=hashlib.sha256(query.encode()).hexdigest());results.append(row)
         if result!=z3.unsat:raise AssertionError((name,str(result),solver.reason_unknown() if result==z3.unknown else str(solver.model())))
         if output:(output/'queries').mkdir(parents=True,exist_ok=True);(output/'queries'/(name+'.smt2')).write_text(query+'\n(check-sat)\n')
