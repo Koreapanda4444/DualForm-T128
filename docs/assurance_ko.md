@@ -22,3 +22,19 @@
 | 소거·소유권 해제 | free 함수·`OPENSSL_cleanse` | `test_failures`, `test_lifetime` |
 
 생성 함수는 성공 때만 처음 NULL인 출력 슬롯에 소유 객체를 대입한다. 블록 함수는 성공 시 정확히16B를 쓰고 capacity의 나머지는 보존한다. 오류 우선순위는 API가 보장하지 않는다. 대응 검토에서 알고리즘 또는 공개 헤더의 불일치는 발견하지 않았다.
+
+## 기존 시험 범위와 중복 제거
+
+기본 공개 기능 시험을 `implementation` CTest label로 분류했다. `check-functional`은 이 label만 선택하며 연구 옵션이 켜진 다른 빌드의 공격 실험을 기능 회귀로 혼동하지 않는다.
+
+| 범위 | 기존 근거 | 남은 검증 |
+| --- | --- | --- |
+| 고정 벡터·결정성 | `fixed_vectors`, `python_reference` | 벡터 바이트 보존 |
+| 독립 기능 대조 | `check-differential`,1024조합×25prefix | 형식 모델과 대조 분리 |
+| 오류·출력 보존 | `test_buffers`, `test_failures` | 극단 size_t·별칭·실패 뒤 재시도 |
+| 부모 해제·컨텍스트 소거 | `test_lifetime`, failure hooks | 호출자 원본 버퍼 변조·다중 자식 |
+| 설치/외부 연동 | `installed_consumer`, library 구성 검사 | dependency OFF·경로 공백 |
+| 동시 읽기 | API 문서 계약 | 실제 병렬 실행·TSan |
+| 전체 입력 공간의 역함수 | 유한 왕복 시험 | 별도 수학적·모델 기계 증명 |
+
+이미 충족한 기존 시험을 복제하지 않는다. 새 시험은 우측에 남은 계약을 대상으로 한다.
