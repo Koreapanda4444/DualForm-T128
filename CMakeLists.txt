@@ -317,3 +317,6 @@ if(BUILD_TESTING AND CMAKE_SYSTEM_NAME STREQUAL "Linux" AND CMAKE_C_COMPILER_ID 
   set_property(TARGET test_cleanse PROPERTY LINK_LIBRARIES dualform_testing)
   target_link_options(test_cleanse PRIVATE -Wl,--wrap=OPENSSL_cleanse)
 endif()
+if(BUILD_TESTING)
+  df_test(test_api_matrix)
+endif()

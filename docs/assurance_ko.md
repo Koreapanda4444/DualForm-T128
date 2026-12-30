@@ -77,3 +77,7 @@ sanitizer로 계측한 static 라이브러리를 일반 link 옵션의 소비자
 기존 release hook은 해제되는 객체의 모든 바이트가0인지 검사한다. Linux GNU linker의 `--wrap=OPENSSL_cleanse`를 사용한 `test_cleanse`는 실제 OpenSSL 소거 후 바이트를 확인하고 정상·모든 주입 실패 경로의8/16/192B 임시 버퍼 호출을 관측한다. Release 최적화 구성에서 실행하며, OpenSSL 구현을 새 소거 함수로 대체하지 않는다.
 
 이 GNU linker 관측 시험은 지원 플랫폼에서만 등록한다. 다른 플랫폼의 객체 소거는 기존 failure hook으로 검사한다. 관측된 메모리 영역 외 레지스터·스택 복사본·swap·외부 EVP 내부 상태의 전 소거를 증명하지 않는다. 블록 루프의 지역 정수 복사본까지 명시적으로 소거한다고 주장하지 않는다.
+
+## API 경계 행렬
+
+`test_api_matrix`는 encrypt/decrypt 각각33개 입력 offset×33개 출력 offset, 합2178개의 실제 버퍼 배치를 검사한다. 정확한 in-place와 인접 비중첩은 정상 출력, 부분 중첩은 전체 버퍼 보존을 기대한다. SIZE_MAX 길이와 capacity의 의미를 분리하고, 실제로 쓰는16B 바깥 canary를 확인한다. 내부 컨텍스트와의 중첩은 별도 white-box 검사로 원본 보존을 확인한다. 기존 NULL·용량·모든 실패 gate 주입 검사는 그대로 유지한다.
