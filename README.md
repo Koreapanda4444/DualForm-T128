@@ -51,5 +51,6 @@ Tools and results are organized by subject under `research/`; shared execution a
 
 - [Normative specification](docs/spec_ko.md) · [API](docs/api_ko.md) · [Implementation](docs/implementation_ko.md)
 - [Functional correctness](docs/correctness_ko.md) · [Implementation assurance](docs/assurance_ko.md)
+- [Phase four report](docs/phase4_final_ko.md) · [Assessment and limits](docs/phase4_assessment_ko.md)
 - [Cryptanalysis](docs/cryptanalysis_ko.md) · [Security assessment](docs/security_ko.md)
 - [Methodology](docs/research-methodology_ko.md) · [Build and verification](docs/validation_ko.md) · [Performance](docs/performance_ko.md)
