@@ -26,7 +26,7 @@ for flag,name in (('-A','CMAKE_GENERATOR_PLATFORM'),('-T','CMAKE_GENERATOR_TOOLS
 for name in ('CMAKE_C_COMPILER','CMAKE_TOOLCHAIN_FILE','VCPKG_TARGET_TRIPLET','OPENSSL_ROOT_DIR'):
     if cache.get(name):platform_args+=['-D'+name+'='+cache[name]]
 configs={
- 'library-only':['-DBUILD_TESTING=OFF','-DCMAKE_DISABLE_FIND_PACKAGE_Python3=TRUE','-DCMAKE_INSTALL_INCLUDEDIR=include/dualform'],
+ 'library-only':['-DBUILD_TESTING=OFF','-DCRYPTO_BUILD_RESEARCH=OFF','-DCRYPTO_BUILD_BENCHMARKS=OFF','-DCRYPTO_VERIFY_FORMAL=OFF','-DCMAKE_DISABLE_FIND_PACKAGE_Python3=TRUE','-DCMAKE_INSTALL_INCLUDEDIR=include/dualform'],
  'research-only':['-DBUILD_TESTING=OFF','-DCRYPTO_BUILD_RESEARCH=ON'],
  'bench-only':['-DBUILD_TESTING=OFF','-DCRYPTO_BUILD_BENCHMARKS=ON']}
 if a.assurance_only:configs.pop('research-only')

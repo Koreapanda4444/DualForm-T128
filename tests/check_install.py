@@ -19,13 +19,22 @@ for line in _relocate(Path(a.build) / 'CMakeCache.txt').read_text(encoding='utf-
     if line and not line.startswith(('#','//')) and ':' in line and '=' in line:
         name,value=line.split('=',1);cache[name.split(':',1)[0]]=value
 with tempfile.TemporaryDirectory(prefix='install-check-',dir=a.build) as temp:
-    stage=Path(temp)/'stage';prefix=Path(temp)/'relocated';consumer=Path(temp)/'consumer'
+    stage=Path(temp)/'initial prefix';prefix=Path(temp)/'relocated prefix';consumer=Path(temp)/'consumer build'
     def run(*cmd):subprocess.run(cmd,check=True)
     run(a.cmake,'--install',a.build,'--prefix',str(_command_arg(stage)),'--config',a.config)
     stage.rename(prefix)
     assert sorted((x.relative_to(prefix).as_posix() for x in _glob_paths(prefix, '*.h', recursive=True)))==[cache['CMAKE_INSTALL_INCLUDEDIR']+'/dualform.h']
     assert not list(_glob_paths(prefix, '*internal*', recursive=True)) and not list(_glob_paths(prefix, '*research*', recursive=True))
-    copied_source=Path(temp)/'source'
+    allowed={'dualform.h','libdualform.a','dualform.lib','DualFormConfig.cmake','DualFormConfigVersion.cmake','DualFormTargets.cmake'}
+    allowed.update('DualFormTargets-'+mode+'.cmake' for mode in ('debug','release','relwithdebinfo','minsizerel','noconfig'))
+    files=sorted(x.relative_to(prefix).as_posix() for x in prefix.rglob('*') if x.is_file())
+    assert files and all(Path(name).name in allowed for name in files),files
+    for config in prefix.rglob('*.cmake'):
+        text=config.read_text(encoding='utf-8').replace('\\','/').casefold()
+        assert source.as_posix().casefold() not in text
+        assert Path(a.build).resolve().as_posix().casefold() not in text
+    print('Installed manifest:',files,flush=True)
+    copied_source=Path(temp)/'consumer source'
     _copy_group(source/'examples/consumer',copied_source)
     platform_args=[]
     if cache.get('CMAKE_GENERATOR'):platform_args+=['-G',cache['CMAKE_GENERATOR']]
