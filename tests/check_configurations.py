@@ -11,7 +11,7 @@ import argparse
 import subprocess
 import sys
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('--root',type=Path,required=True);p.add_argument('--source',type=Path,required=True);p.add_argument('--cmake',default='cmake')
+p=argparse.ArgumentParser();p.add_argument('--root',type=Path,required=True);p.add_argument('--source',type=Path,required=True);p.add_argument('--cmake',default='cmake');p.add_argument('--assurance-only',action='store_true')
 a=p.parse_args()
 parent_cache=a.root.parent/'CMakeCache.txt'
 cache={}
@@ -29,6 +29,7 @@ configs={
  'library-only':['-DBUILD_TESTING=OFF','-DCMAKE_DISABLE_FIND_PACKAGE_Python3=TRUE','-DCMAKE_INSTALL_INCLUDEDIR=include/dualform'],
  'research-only':['-DBUILD_TESTING=OFF','-DCRYPTO_BUILD_RESEARCH=ON'],
  'bench-only':['-DBUILD_TESTING=OFF','-DCRYPTO_BUILD_BENCHMARKS=ON']}
+if a.assurance_only:configs.pop('research-only')
 for name,flags in configs.items():
     build=a.root/name
     subprocess.run([a.cmake,'-S',str(_command_arg(a.source)),'-B',str(_command_arg(build)),'-DCMAKE_BUILD_TYPE=Release',*platform_args,*flags],check=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
@@ -40,4 +41,4 @@ for name,flags in configs.items():
     if name=='research-only':subprocess.run([a.cmake,'--build',str(_command_arg(build)),'--config','Release','--target','research-smoke'],check=True)
 r=subprocess.run([a.cmake,'-S',str(_command_arg(a.source)),'-B',str(_command_arg(a.root/'missing-python')),*platform_args,'-DBUILD_TESTING=ON','-DCMAKE_DISABLE_FIND_PACKAGE_Python3=TRUE'],capture_output=True,text=True)
 assert r.returncode!=0 and 'Python3' in r.stdout+r.stderr
-print('Library-only without Python, research-only, bench-only and required-Python failure validated')
+print('Library-only without Python, '+('' if a.assurance_only else 'research-only, ')+'bench-only and required-Python failure validated')

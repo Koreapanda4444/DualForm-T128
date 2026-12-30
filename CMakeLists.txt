@@ -262,3 +262,10 @@ if(BUILD_TESTING)
     ${CMAKE_CURRENT_SOURCE_DIR}/tests/test_evidence_layout.py)
   set_tests_properties(evidence_relocation PROPERTIES TIMEOUT 60)
 endif()
+
+if(BUILD_TESTING)
+  add_custom_target(check-library-configurations
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/tests/check_configurations.py
+      --root ${CMAKE_CURRENT_BINARY_DIR}/library-configuration-tests --source ${CMAKE_CURRENT_SOURCE_DIR} --cmake ${CMAKE_COMMAND} --assurance-only
+    VERBATIM)
+endif()
