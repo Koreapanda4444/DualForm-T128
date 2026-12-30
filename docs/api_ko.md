@@ -35,3 +35,11 @@ ctest --test-dir build-consumer -C Release --output-on-failure
 외부 CMake 프로젝트에서 `find_package(DualForm CONFIG REQUIRED)`와 `target_link_libraries(your_target PRIVATE DualForm::dualform)`를 사용합니다. OpenSSL 3.x는 외부 의존성이며 패키지가 탐색합니다. 라이브러리 전용 빌드에는 Python이 필요하지 않습니다. 연구·테스트 헤더와 실행 파일은 설치하지 않습니다.
 
 설치 헤더의 export 경로는 `CMAKE_INSTALL_INCLUDEDIR`를 따른다. `check-configurations`는 `include/dualform`으로 변경한 Python 없는 라이브러리 설치물을 이동한 뒤 독립 소비자 KAT를 검사한다. 설치 소비자 시험은 연구 헤더를 복사하지 않고 공개 예제만 별도 소스 디렉터리로 복사한다.
+
+## 인자 표현의 정확한 의미
+
+모든 길이·용량과 `*_BYTES`는 바이트 수이며 문자열의 NUL 길이를 포함하지 않는다. hex 문자는 API의 wire 표현이 아니므로 호출자가 먼저 실제 바이트로 변환해야 한다. 16B 입력은 모든 비트 패턴이 허용되고 별도 padding은 없다. status의0만 성공이며 다른 값은 선언된 오류다.
+
+`out_ctx`는 NULL로 초기화한 포인터 객체의 주소다. 초기화되지 않은 슬롯이나 이미 해제된 객체를 검사하는 API가 아니다. 반환된 opaque 객체를 `memcpy`로 복제하거나 내용을 변경하지 않는다. 성공한 준비 컨텍스트만 부모 없이 사용할 수 있으며, 새 준비에는 유효한 기본 컨텍스트가 필요하다. 할당 실패나 OpenSSL 실패 때 errno의 특정 값을 보장하지 않는다.
+
+길이·용량 인자는 객체 크기를 증명하지 않는다. 살아 있는 객체와 접근 가능한 영역, 해제 동기화는 호출자가 제공한다. 이 명확화는 기존 사양의 연산·고정 벡터·오류 우선순위를 변경하지 않는다.
