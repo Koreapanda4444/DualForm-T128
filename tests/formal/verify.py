@@ -20,6 +20,9 @@ def obligations():
     for name,value in [('step_decrypt_encrypt',backward(forward(s,k,f),k,f)),('step_encrypt_decrypt',forward(backward(s,k,f),k,f))]:rows.append((name,z3.Or(*[a!=b for a,b in zip(s,value)])))
     keys=[z3.BitVec(f'k{i}',64) for i in range(24)];functions=[z3.Function(f'F{i}',z3.BitVecSort(64),z3.BitVecSort(64)) for i in range(24)]
     for name,value in [('24_round_decrypt_encrypt',decrypt(encrypt(s,keys,functions),keys,functions)),('24_round_encrypt_decrypt',encrypt(decrypt(s,keys,functions),keys,functions))]:rows.append((name,z3.Or(*[a!=b for a,b in zip(s,value)])))
+    from model import c_substitute,spec_substitute,even_model,odd_model,odd_wide_spec
+    x=z3.BitVec('function_input',64)
+    rows.extend([('Boolean_substitution_matches_table',c_substitute(x)!=spec_substitute(x)),('even_function_matches_spec',even_model(x)!=even_model(x,spec_substitute)),('odd_32bit_matches_wide_spec',odd_model(x)!=odd_wide_spec(x))])
     return rows
 
 def verify(output=None):
