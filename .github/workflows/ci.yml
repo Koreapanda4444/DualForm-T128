@@ -95,3 +95,25 @@ jobs:
       - run: ctest --test-dir build -R '^test_concurrency$' --output-on-failure
         env:
           TSAN_OPTIONS: halt_on_error=1:exitcode=66
+
+  optimization:
+    strategy:
+      fail-fast: false
+      matrix:
+        cc: [gcc, clang]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python tests/check_optimizations.py --root optimization-tests --compiler ${{ matrix.cc }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: optimization-${{ matrix.cc }}
+          path: |
+            optimization-tests/**/*.log
+            optimization-tests/**/result.json
+            optimization-tests/**/ctest.xml
+            optimization-tests/results.json

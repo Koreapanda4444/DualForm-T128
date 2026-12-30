@@ -337,3 +337,10 @@ if(BUILD_TESTING)
   df_test(test_concurrency)
   target_link_libraries(test_concurrency PRIVATE Threads::Threads)
 endif()
+if(BUILD_TESTING)
+  add_custom_target(check-optimizations
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/tests/check_optimizations.py
+      --root ${CMAKE_CURRENT_BINARY_DIR}/optimization-tests --source ${CMAKE_CURRENT_SOURCE_DIR}
+      --compiler ${CMAKE_C_COMPILER}
+    VERBATIM)
+endif()
