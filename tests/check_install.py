@@ -40,14 +40,15 @@ with tempfile.TemporaryDirectory(prefix='install-check-',dir=a.build) as temp:
     if cache.get('CMAKE_GENERATOR'):platform_args+=['-G',cache['CMAKE_GENERATOR']]
     for flag,name in (('-A','CMAKE_GENERATOR_PLATFORM'),('-T','CMAKE_GENERATOR_TOOLSET')):
         if cache.get(name):platform_args+=[flag,cache[name]]
-    consumer_flags={name:cache.get(name,'') for name in ('CMAKE_C_FLAGS','CMAKE_EXE_LINKER_FLAGS')}
+    flag_names=('CMAKE_C_FLAGS','CMAKE_EXE_LINKER_FLAGS','CMAKE_C_FLAGS_'+a.config.upper(),'CMAKE_EXE_LINKER_FLAGS_'+a.config.upper())
+    consumer_flags={name:cache.get(name,'') for name in flag_names}
     if cache.get('CRYPTO_ENABLE_SANITIZERS')=='ON':
         mode=cache['CRYPTO_SANITIZER_SET']
         assert mode in ('address,undefined','address','undefined','leak','thread')
         consumer_flags['CMAKE_C_FLAGS']+=' -fsanitize='+mode+' -fno-sanitize-recover=all -fno-omit-frame-pointer '+('-fPIE' if mode=='thread' else '-fno-pie')
         consumer_flags['CMAKE_EXE_LINKER_FLAGS']+=' -fsanitize='+mode+' '+('-pie' if mode=='thread' else '-no-pie')
     platform_args+=['-D'+name+'='+value for name,value in consumer_flags.items() if value]
-    for name in ('CMAKE_C_COMPILER','CMAKE_TOOLCHAIN_FILE','VCPKG_TARGET_TRIPLET','OPENSSL_ROOT_DIR'):
+    for name in ('CMAKE_C_COMPILER','CMAKE_TOOLCHAIN_FILE','VCPKG_TARGET_TRIPLET','OPENSSL_ROOT_DIR','CMAKE_INTERPROCEDURAL_OPTIMIZATION'):
         if cache.get(name):platform_args+=['-D'+name+'='+cache[name]]
     if a.openssl_root:platform_args+=['-DOPENSSL_ROOT_DIR='+a.openssl_root]
     run(a.cmake,'-S',str(_command_arg(copied_source)),'-B',str(_command_arg(consumer)),'-DCMAKE_PREFIX_PATH='+str(_command_arg(prefix)),'-DCMAKE_BUILD_TYPE='+a.config,*platform_args)

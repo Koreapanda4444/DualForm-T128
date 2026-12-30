@@ -58,3 +58,5 @@ ctest --test-dir build-consumer -C Release --output-on-failure
 동시 준비에는 thread-enabled OpenSSL이 필요하다. 실행 중 provider 재설정이나 전역 cleanup과 라이브러리 호출이 경쟁하지 않게 한다. 생산 컨텍스트의 동시 읽기 계약과 테스트 전용 failure hook의 가변 상태를 구분한다. 실제 검증과 플랫폼별 한계는 [구현 검증](assurance_ko.md), 수학적·모델 정확성의 범위는 [정확성](correctness_ko.md)에 있다.
 
 설치 시험은 원래 prefix를 공백이 있는 다른 경로로 이동하고, 별도의 공백 경로에 복사한 소비자 소스에서 다시 구성·링크·고정 KAT를 실행한다. 공개 헤더 하나와 정적 라이브러리·CMake package 파일만 설치되는지, export 파일에 원본 소스/빌드 경로가 남는지 검사한다. Python 탐색을 금지한 라이브러리 전용 구성에서도 연구·측정·형식 검증 옵션을 모두 끈 채 같은 연동을 확인한다.
+
+선택적 LTO로 만든 정적 archive는 해당 compiler의 bitcode를 포함할 수 있으므로 호환되는 toolchain과 IPO/LTO 링크 설정이 필요하다. 설치 검사기는 구성별 컴파일·링크 옵션과 `CMAKE_INTERPROCEDURAL_OPTIMIZATION`을 소비자에도 전달한다. 일반 기본 설치물은 LTO나 sanitizer runtime을 요구하지 않는다.
