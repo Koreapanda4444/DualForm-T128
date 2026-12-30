@@ -87,3 +87,11 @@ sanitizer로 계측한 static 라이브러리를 일반 link 옵션의 소비자
 생산 객체는 생성 뒤 불변이다. 각 block 호출은 지역 변수와 별도 입출력만 쓰며 전역 가변 데이터는 테스트용 failure hook 외 생산 경로에 없다. `test_concurrency`는 생산 라이브러리에 링크하여8개 thread의4096개 공유 prepared-context 왕복과128개 동시 준비/해제를 실행한다. 단일 thread에서 미리 계산한2048개 암호문과도 비교한다. 테스트 전용 가변 hook을 병렬 라이브러리로 사용하지 않는다.
 
 불변 key/tweak 컨텍스트를 공유할 때도 해제·사용 중 객체 변경·같은 출력 버퍼 쓰기는 호출자가 동기화한다. OpenSSL은 thread-enabled build가 필요하며, 전역 provider 재설정/cleanup을 다른 호출과 경쟁시키지 않는다. [OpenSSL thread 문서](https://docs.openssl.org/3.0/man7/openssl-threads/)의 객체별 동기화 한계를 따른다. 실제 TSan 결과와 외부 OpenSSL 비계측 영역의 한계는 별도로 기록한다.
+
+## 분리된 메모리 검사
+
+`CRYPTO_ENABLE_SANITIZERS=ON`과 `CRYPTO_SANITIZER_SET`으로 address/undefined/leak/thread 및 기존 address,undefined 조합을 선택한다. UB 진단의 회복 실행을 끄며 각 모드를 별도로 판정한다. 로컬 `tests/check_sanitizers.py`는 로그와 PASS/FAIL/BLOCKED를 보존한다. 알려진 ptrace/주소 매핑 runtime 실패만 환경 BLOCKED로 분류하고, 실제 메모리/UB/race/누수 진단은 FAIL이다.
+
+로컬 address 모드는 `detect_leaks=0`이며 누수 검증으로 표시하지 않는다. 원격 address 검사는 누수 검출을 켜고, leak 전용 job도 따로 실행한다. thread job은 실제 병렬 시험을 TSan으로 실행한다. 일반 라이브러리 설치 시험과 계측 구성은 구분한다. 계측 구성에도 설치 소비자 시험을 등록하고 같은 sanitizer의 컴파일·링크 옵션을 전달한다.
+
+선택 실행기는 CTest 3.21 이상의 JUnit 출력으로 실제 실행 수와 각 시험의 PASS/FAIL/BLOCKED/SKIP을 보존한다. 결과가 없거나 시험이0개이면 성공으로 처리하지 않는다. 알려진 runtime 제약도 해당 실패 시험별로 분류하며, 같은 실행에 실제 진단이나 assertion 실패가 있으면 FAIL을 우선한다.

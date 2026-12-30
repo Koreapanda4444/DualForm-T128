@@ -5,7 +5,13 @@ from pathlib import Path
 import reference as ref
 v=json.loads(Path(__file__).with_name('vectors.json').read_text())
 lines=''.join(f"{x['key']} {x['tweak']} {x['plaintext']}\n" for x in v)
-r=subprocess.run([sys.argv[1]],input=lines,text=True,capture_output=True,check=True)
+try:
+    r=subprocess.run([sys.argv[1]],input=lines,text=True,capture_output=True,check=True)
+except subprocess.CalledProcessError as error:
+    # Preserve the runner's sanitizer diagnostics instead of only its exit code.
+    sys.stderr.write(error.stdout or '')
+    sys.stderr.write(error.stderr or '')
+    raise
 results=[json.loads(line) for line in r.stdout.splitlines()]
 assert len(results)==len(v)
 for x,y in zip(v,results):

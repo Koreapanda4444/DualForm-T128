@@ -34,15 +34,23 @@ jobs:
       - run: ctest --test-dir build -C Release --output-on-failure
       - run: cmake --build build --config Release --target check-differential check-library-configurations
   sanitize:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [address, undefined, leak]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=OFF -DCRYPTO_BUILD_BENCHMARKS=ON -DCRYPTO_ENABLE_SANITIZERS=ON
+      - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=OFF -DCRYPTO_BUILD_BENCHMARKS=ON -DCRYPTO_ENABLE_SANITIZERS=ON -DCRYPTO_SANITIZER_SET=${{ matrix.mode }}
       - run: cmake --build build --parallel 4
       - run: ctest --test-dir build --output-on-failure
+        env:
+          ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+          UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+          LSAN_OPTIONS: exitcode=23
 
   formal:
     runs-on: ubuntu-latest
@@ -55,3 +63,16 @@ jobs:
       - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=OFF -DCRYPTO_VERIFY_FORMAL=ON
       - run: cmake --build build --parallel 4
       - run: ctest --test-dir build -L formal --output-on-failure
+
+  thread:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTING=ON -DCRYPTO_BUILD_RESEARCH=OFF -DCRYPTO_ENABLE_SANITIZERS=ON -DCRYPTO_SANITIZER_SET=thread
+      - run: cmake --build build --target test_concurrency --parallel 4
+      - run: ctest --test-dir build -R '^test_concurrency$' --output-on-failure
+        env:
+          TSAN_OPTIONS: halt_on_error=1:exitcode=66
